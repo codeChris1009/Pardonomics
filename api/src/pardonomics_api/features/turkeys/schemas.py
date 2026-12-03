@@ -58,6 +58,9 @@ class TurkeyYear(TurkeySummary):
     pair_style: str
     verified_by: str
     notes: str
+    field_sources: dict[str, str] = Field(
+        description="Official source that filled each field in automatically added years"
+    )
     ceremony: Ceremony
     speech: Speech
     dinner: Dinner

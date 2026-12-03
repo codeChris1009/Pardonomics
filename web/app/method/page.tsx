@@ -16,8 +16,21 @@ export default function MethodPage() {
   return (
     <>
       <PageHeader kicker="Methodology" title="方法與資料來源">
-        每個數字都能追溯到公開來源, 人工整理的資料放在 repo 的 data/curated, 每次建置都會交叉核對, 不一致就失敗
+        每個數字都能追溯到公開來源, 資料放在 repo 的 data/curated, 每次建置都會交叉核對, 不一致就失敗
       </PageHeader>
+
+      <Section title="每年全自動更新" lead="1987 到 2026 年是人工核實; 之後每年只從官方來源自動收錄, 依優先序取值, 通過驗證閘門才上線">
+        <Card className="text-sm leading-relaxed text-ink-2">
+          <ol className="space-y-2">
+            <li>1 官方數據: GovInfo 總統文件彙編 (逐字稿、典禮日期), AFBF 自家發布的感恩節晚餐調查</li>
+            <li>2 官方典藏: American Presidency Project (GovInfo 尚未收錄時的逐字稿)</li>
+            <li>3 官方新聞: White House 新聞稿, National Turkey Federation 新聞稿 (名字、產地、體重、退休去處)</li>
+          </ol>
+          <p className="mt-3">
+            同優先序來源分歧、數值超出合理範圍或任何檢查失敗時, 這次什麼都不寫, 網站維持上一版; 官方來源沒寫的欄位留空, 不猜; 每年火雞頁會標出每個欄位的出處
+          </p>
+        </Card>
+      </Section>
       <ol className="grid gap-4 md:grid-cols-3">
         {STEPS.map((s, i) => (
           <li key={s.name}>

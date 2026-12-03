@@ -21,6 +21,19 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 const THEME_ZH: Record<string, string> = { food: "食物", patriotic: "愛國", human: "人名", other: "其他", unnamed: "無名" };
 
+const FIELD_ZH: Record<string, string> = {
+  pardoned_name: "名字",
+  alternate_name: "候補名字",
+  pardoned_weight_lb: "體重",
+  alternate_weight_lb: "候補體重",
+  origin: "產地",
+  state: "州",
+  producer: "生產者",
+  destination: "退休去處",
+  name_theme: "名字主題",
+  pair_style: "配對方式",
+};
+
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <>
@@ -66,6 +79,29 @@ export default async function YearPage({ params }: Params) {
             <Row label="名字主題">{THEME_ZH[r.name_theme] ?? r.name_theme}</Row>
             <Row label="核實來源">{r.verified_by}</Row>
           </dl>
+          {Object.keys(r.field_sources).length > 0 && (
+            <div className="mt-4 border-t border-line pt-3">
+              <h3 className="text-xs font-semibold text-ink-2">自動收錄出處 (官方來源優先)</h3>
+              <dl className="mt-2 grid grid-cols-2 gap-y-1 text-xs">
+                {Object.entries(r.field_sources).map(([field, id]) => {
+                  const src = meta.sources.find((s) => s.id === id);
+                  return (
+                    <Row key={field} label={FIELD_ZH[field] ?? field}>
+                      {src ? (
+                        <a href={src.url} className="press underline decoration-line underline-offset-2 hover:decoration-feather" target="_blank" rel="noreferrer">
+                          {id}
+                        </a>
+                      ) : id === "rule" ? (
+                        "自動規則"
+                      ) : (
+                        id
+                      )}
+                    </Row>
+                  );
+                })}
+              </dl>
+            </div>
+          )}
         </Card>
         <Card>
           <h2 className="text-sm font-semibold">典禮與演講</h2>

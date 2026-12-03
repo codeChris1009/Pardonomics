@@ -78,6 +78,7 @@ export const YearRowSchema = z.object({
   pair_style: z.string(),
   verified_by: z.string(),
   notes: z.string(),
+  field_sources: z.record(z.string(), z.string()),
   ceremony_date: z.string().nullable(),
   ceremony_type: z.string().nullable(),
   transcript_url: z.string().nullable(),
