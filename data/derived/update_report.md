@@ -1,12 +1,17 @@
-# Pardonomics update report (2026-12-03)
+# Pardonomics automatic update: season 2026 (2026-12-03)
 
-## Turkeys (Wikipedia revid 1388621933)
-No new years.
+## Sources
+- govinfo: 0 values
+- app: 0 values
+- whitehouse: 5 values
+- ntf: 0 values
+- afbf: 4 values
 
-## Ceremony transcripts (American Presidency Project)
-No new transcripts.
+## Problems (nothing written)
+None.
 
-## AFBF Thanksgiving dinner survey
-Up to date.
+## Changes
+- turkeys.producer 2026 = 'Deans Gap Farm' (filled; whitehouse https://www.whitehouse.gov/releases/2026/11/voting-begins-for-the-2026-national-thanksgiving-turkey-pardon-ceremony/)
 
-_Thanksgiving 2026: 2026-11-26_
+## Kept values that other sources disagree with
+None.

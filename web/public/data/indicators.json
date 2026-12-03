@@ -8,13 +8,13 @@
   "question_zh": "感恩節後買進 標普 500, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "spx:tw",
   "n": 40,
-  "effect": 0.002133,
+  "effect": 0.002148,
   "effect_label": "超額報酬",
-  "p": 0.381962,
+  "p": 0.385761,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 75% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000699,
+   "baseline": 0.000684,
    "points": [
     {
      "year": 1987,
@@ -219,13 +219,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.002832,
    "hit": 0.75,
-   "baseline_mean": 0.000699,
-   "baseline_hit": 0.555646
+   "baseline_mean": 0.000684,
+   "baseline_hit": 0.555692
   }
  },
  {
@@ -237,13 +237,13 @@
   "question_zh": "感恩節後買進 標普 500, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "spx:1m",
   "n": 39,
-  "effect": 0.007246,
+  "effect": 0.007257,
   "effect_label": "超額報酬",
-  "p": 0.289771,
+  "p": 0.289171,
   "summary_zh": "感恩節後 1 個月 平均 +1.5% (上漲 79% 的年份), 同年隨機一天買進平均 +0.8% (上漲 64%), GobbleAlpha +0.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.007925,
+   "baseline": 0.007914,
    "points": [
     {
      "year": 1987,
@@ -443,12 +443,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.015171,
    "hit": 0.794872,
-   "baseline_mean": 0.007925,
+   "baseline_mean": 0.007914,
    "baseline_hit": 0.638066
   }
  },
@@ -667,7 +667,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.027324,
@@ -891,7 +891,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.058186,
@@ -909,13 +909,13 @@
   "question_zh": "感恩節後買進 標普 500, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "spx:12m",
   "n": 39,
-  "effect": -0.000708,
+  "effect": -0.000722,
   "effect_label": "超額報酬",
-  "p": 0.975102,
+  "p": 0.969503,
   "summary_zh": "感恩節後 12 個月 平均 +9.8% (上漲 79% 的年份), 同年隨機一天買進平均 +9.9% (上漲 79%), GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.099148,
+   "baseline": 0.099161,
    "points": [
     {
      "year": 1987,
@@ -1115,13 +1115,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.098439,
    "hit": 0.794872,
-   "baseline_mean": 0.099148,
-   "baseline_hit": 0.791433
+   "baseline_mean": 0.099161,
+   "baseline_hit": 0.791454
   }
  },
  {
@@ -1133,13 +1133,13 @@
   "question_zh": "感恩節後買進 那斯達克綜合, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "nasdaq:tw",
   "n": 40,
-  "effect": 0.005976,
+  "effect": 0.00598,
   "effect_label": "超額報酬",
-  "p": 0.050395,
+  "p": 0.049795,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.7% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 57%), GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001111,
+   "baseline": 0.001107,
    "points": [
     {
      "year": 1987,
@@ -1344,12 +1344,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
-  "grade": "weak",
+  "q": 0.699186,
+  "grade": "fragile",
   "extra": {
    "mean": 0.007087,
    "hit": 0.875,
-   "baseline_mean": 0.001111,
+   "baseline_mean": 0.001107,
    "baseline_hit": 0.567987
   }
  },
@@ -1362,13 +1362,13 @@
   "question_zh": "感恩節後買進 那斯達克綜合, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "nasdaq:1m",
   "n": 39,
-  "effect": 0.006189,
+  "effect": 0.006145,
   "effect_label": "超額報酬",
-  "p": 0.514949,
+  "p": 0.518948,
   "summary_zh": "感恩節後 1 個月 平均 +1.7% (上漲 72% 的年份), 同年隨機一天買進平均 +1.1% (上漲 63%), GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.010799,
+   "baseline": 0.010843,
    "points": [
     {
      "year": 1987,
@@ -1568,12 +1568,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.016988,
    "hit": 0.717949,
-   "baseline_mean": 0.010799,
+   "baseline_mean": 0.010843,
    "baseline_hit": 0.632404
   }
  },
@@ -1586,13 +1586,13 @@
   "question_zh": "感恩節後買進 那斯達克綜合, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "nasdaq:3m",
   "n": 39,
-  "effect": 0.011552,
+  "effect": 0.01155,
   "effect_label": "超額報酬",
   "p": 0.445355,
   "summary_zh": "感恩節後 3 個月 平均 +4.4% (上漲 74% 的年份), 同年隨機一天買進平均 +3.2% (上漲 68%), GobbleAlpha +1.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.032425,
+   "baseline": 0.032426,
    "points": [
     {
      "year": 1987,
@@ -1792,12 +1792,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.043977,
    "hit": 0.74359,
-   "baseline_mean": 0.032425,
+   "baseline_mean": 0.032426,
    "baseline_hit": 0.675453
   }
  },
@@ -1810,13 +1810,13 @@
   "question_zh": "感恩節後買進 那斯達克綜合, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "nasdaq:6m",
   "n": 39,
-  "effect": 0.005707,
+  "effect": 0.005708,
   "effect_label": "超額報酬",
-  "p": 0.763724,
+  "p": 0.763524,
   "summary_zh": "感恩節後 6 個月 平均 +7.1% (上漲 77% 的年份), 同年隨機一天買進平均 +6.6% (上漲 72%), GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.065793,
+   "baseline": 0.065791,
    "points": [
     {
      "year": 1987,
@@ -2016,12 +2016,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.0715,
    "hit": 0.769231,
-   "baseline_mean": 0.065793,
+   "baseline_mean": 0.065791,
    "baseline_hit": 0.721657
   }
  },
@@ -2034,13 +2034,13 @@
   "question_zh": "感恩節後買進 那斯達克綜合, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "nasdaq:12m",
   "n": 39,
-  "effect": -0.000605,
+  "effect": -0.000651,
   "effect_label": "超額報酬",
   "p": 0.985301,
   "summary_zh": "感恩節後 12 個月 平均 +13.9% (上漲 79% 的年份), 同年隨機一天買進平均 +14.0% (上漲 78%), GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.139527,
+   "baseline": 0.139573,
    "points": [
     {
      "year": 1987,
@@ -2240,13 +2240,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.138922,
    "hit": 0.794872,
-   "baseline_mean": 0.139527,
-   "baseline_hit": 0.78146
+   "baseline_mean": 0.139573,
+   "baseline_hit": 0.781438
   }
  },
  {
@@ -2258,13 +2258,13 @@
   "question_zh": "感恩節後買進 道瓊工業, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "dji:tw",
   "n": 35,
-  "effect": 0.002448,
+  "effect": 0.002472,
   "effect_label": "超額報酬",
-  "p": 0.313569,
+  "p": 0.311169,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 66% 的年份), 同年隨機一天買進平均 +0.1% (上漲 55%), GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000533,
+   "baseline": 0.000509,
    "points": [
     {
      "year": 1992,
@@ -2444,13 +2444,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.002981,
    "hit": 0.657143,
-   "baseline_mean": 0.000533,
-   "baseline_hit": 0.549895
+   "baseline_mean": 0.000509,
+   "baseline_hit": 0.549947
   }
  },
  {
@@ -2462,13 +2462,13 @@
   "question_zh": "感恩節後買進 道瓊工業, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "dji:1m",
   "n": 34,
-  "effect": 0.005446,
+  "effect": 0.005432,
   "effect_label": "超額報酬",
-  "p": 0.455354,
+  "p": 0.456754,
   "summary_zh": "感恩節後 1 個月 平均 +1.3% (上漲 74% 的年份), 同年隨機一天買進平均 +0.8% (上漲 63%), GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.007549,
+   "baseline": 0.007563,
    "points": [
     {
      "year": 1992,
@@ -2643,12 +2643,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.012994,
    "hit": 0.735294,
-   "baseline_mean": 0.007549,
+   "baseline_mean": 0.007563,
    "baseline_hit": 0.631936
   }
  },
@@ -2842,7 +2842,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.020671,
@@ -2860,13 +2860,13 @@
   "question_zh": "感恩節後買進 道瓊工業, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "dji:6m",
   "n": 34,
-  "effect": 0.00414,
+  "effect": 0.004141,
   "effect_label": "超額報酬",
-  "p": 0.742726,
+  "p": 0.742926,
   "summary_zh": "感恩節後 6 個月 平均 +4.9% (上漲 71% 的年份), 同年隨機一天買進平均 +4.5% (上漲 73%), GobbleAlpha +0.4%",
   "chart": {
    "type": "bars",
-   "baseline": 0.045321,
+   "baseline": 0.045319,
    "points": [
     {
      "year": 1992,
@@ -3041,12 +3041,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.049461,
    "hit": 0.705882,
-   "baseline_mean": 0.045321,
+   "baseline_mean": 0.045319,
    "baseline_hit": 0.725499
   }
  },
@@ -3059,13 +3059,13 @@
   "question_zh": "感恩節後買進 道瓊工業, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "dji:12m",
   "n": 34,
-  "effect": -0.006882,
+  "effect": -0.006901,
   "effect_label": "超額報酬",
-  "p": 0.658534,
+  "p": 0.660334,
   "summary_zh": "感恩節後 12 個月 平均 +8.7% (上漲 79% 的年份), 同年隨機一天買進平均 +9.4% (上漲 80%), GobbleAlpha -0.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.093886,
+   "baseline": 0.093905,
    "points": [
     {
      "year": 1992,
@@ -3240,13 +3240,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.087004,
    "hit": 0.794118,
-   "baseline_mean": 0.093886,
-   "baseline_hit": 0.798736
+   "baseline_mean": 0.093905,
+   "baseline_hit": 0.798759
   }
  },
  {
@@ -3258,13 +3258,13 @@
   "question_zh": "感恩節後買進 羅素 2000, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "rut:tw",
   "n": 40,
-  "effect": 0.004922,
+  "effect": 0.00492,
   "effect_label": "超額報酬",
-  "p": 0.09979,
+  "p": 0.09879,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.6% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.00085,
+   "baseline": 0.000852,
    "points": [
     {
      "year": 1987,
@@ -3469,13 +3469,13 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {
    "mean": 0.005772,
    "hit": 0.875,
-   "baseline_mean": 0.00085,
-   "baseline_hit": 0.559481
+   "baseline_mean": 0.000852,
+   "baseline_hit": 0.559526
   }
  },
  {
@@ -3487,13 +3487,13 @@
   "question_zh": "感恩節後買進 羅素 2000, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "rut:1m",
   "n": 39,
-  "effect": 0.013153,
+  "effect": 0.013156,
   "effect_label": "超額報酬",
-  "p": 0.165583,
+  "p": 0.165383,
   "summary_zh": "感恩節後 1 個月 平均 +2.0% (上漲 77% 的年份), 同年隨機一天買進平均 +0.7% (上漲 61%), GobbleAlpha +1.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.006795,
+   "baseline": 0.006792,
    "points": [
     {
      "year": 1987,
@@ -3693,12 +3693,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.774295,
   "grade": "noise",
   "extra": {
    "mean": 0.019948,
    "hit": 0.769231,
-   "baseline_mean": 0.006795,
+   "baseline_mean": 0.006792,
    "baseline_hit": 0.612372
   }
  },
@@ -3711,13 +3711,13 @@
   "question_zh": "感恩節後買進 羅素 2000, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "rut:3m",
   "n": 39,
-  "effect": 0.020934,
+  "effect": 0.020942,
   "effect_label": "超額報酬",
-  "p": 0.165583,
+  "p": 0.165383,
   "summary_zh": "感恩節後 3 個月 平均 +4.5% (上漲 74% 的年份), 同年隨機一天買進平均 +2.5% (上漲 63%), GobbleAlpha +2.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.02454,
+   "baseline": 0.024533,
    "points": [
     {
      "year": 1987,
@@ -3917,12 +3917,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.774295,
   "grade": "noise",
   "extra": {
    "mean": 0.045474,
    "hit": 0.74359,
-   "baseline_mean": 0.02454,
+   "baseline_mean": 0.024533,
    "baseline_hit": 0.630919
   }
  },
@@ -3935,13 +3935,13 @@
   "question_zh": "感恩節後買進 羅素 2000, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "rut:6m",
   "n": 39,
-  "effect": 0.017417,
+  "effect": 0.01743,
   "effect_label": "超額報酬",
-  "p": 0.324968,
+  "p": 0.324568,
   "summary_zh": "感恩節後 6 個月 平均 +6.8% (上漲 77% 的年份), 同年隨機一天買進平均 +5.1% (上漲 67%), GobbleAlpha +1.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.050799,
+   "baseline": 0.050786,
    "points": [
     {
      "year": 1987,
@@ -4141,12 +4141,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.068216,
    "hit": 0.769231,
-   "baseline_mean": 0.050799,
+   "baseline_mean": 0.050786,
    "baseline_hit": 0.666149
   }
  },
@@ -4159,13 +4159,13 @@
   "question_zh": "感恩節後買進 羅素 2000, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "rut:12m",
   "n": 39,
-  "effect": -0.006429,
+  "effect": -0.006283,
   "effect_label": "超額報酬",
-  "p": 0.764924,
+  "p": 0.773323,
   "summary_zh": "感恩節後 12 個月 平均 +9.3% (上漲 72% 的年份), 同年隨機一天買進平均 +9.9% (上漲 71%), GobbleAlpha -0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.099256,
+   "baseline": 0.09911,
    "points": [
     {
      "year": 1987,
@@ -4365,13 +4365,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.092827,
    "hit": 0.717949,
-   "baseline_mean": 0.099256,
-   "baseline_hit": 0.713737
+   "baseline_mean": 0.09911,
+   "baseline_hit": 0.713767
   }
  },
  {
@@ -4383,28 +4383,28 @@
   "question_zh": "感恩節後買進 荷美爾 (Jennie-O 火雞), 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "hrl:tw",
   "n": 40,
-  "effect": 0.001872,
+  "effect": 0.001895,
   "effect_label": "超額報酬",
-  "p": 0.582142,
+  "p": 0.578342,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 52% 的年份), 同年隨機一天買進平均 +0.1% (上漲 51%), GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001042,
+   "baseline": 0.001019,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.005681
+     "value": -0.005682
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.098684
+     "value": 0.098685
     },
     {
      "year": 1989,
      "label": "(無名)",
-     "value": 0.01938
+     "value": 0.019381
     },
     {
      "year": 1990,
@@ -4419,7 +4419,7 @@
     {
      "year": 1992,
      "label": "(無名)",
-     "value": -0.010639
+     "value": -0.010637
     },
     {
      "year": 1993,
@@ -4434,7 +4434,7 @@
     {
      "year": 1995,
      "label": "(無名)",
-     "value": -0.005209
+     "value": -0.005208
     },
     {
      "year": 1996,
@@ -4454,17 +4454,17 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": 0.05255
+     "value": 0.052551
     },
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.040133
+     "value": -0.040134
     },
     {
      "year": 2001,
      "label": "Liberty",
-     "value": -0.029996
+     "value": -0.029997
     },
     {
      "year": 2002,
@@ -4484,7 +4484,7 @@
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.068533
+     "value": -0.068532
     },
     {
      "year": 2006,
@@ -4504,17 +4504,17 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": -0.01804
+     "value": -0.018039
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.008138
+     "value": 0.008139
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.00451
+     "value": -0.004511
     },
     {
      "year": 2012,
@@ -4529,12 +4529,12 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.034294
+     "value": 0.034295
     },
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.051739
+     "value": 0.051738
     },
     {
      "year": 2016,
@@ -4564,17 +4564,17 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": -0.010174
+     "value": -0.010173
     },
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": 0.002434
+     "value": 0.002435
     },
     {
      "year": 2023,
      "label": "Liberty",
-     "value": 0.00832
+     "value": 0.008321
     },
     {
      "year": 2024,
@@ -4594,13 +4594,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.002914,
    "hit": 0.525,
-   "baseline_mean": 0.001042,
-   "baseline_hit": 0.505514
+   "baseline_mean": 0.001019,
+   "baseline_hit": 0.505564
   }
  },
  {
@@ -4612,9 +4612,9 @@
   "question_zh": "感恩節後買進 荷美爾 (Jennie-O 火雞), 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "hrl:1m",
   "n": 39,
-  "effect": 0.018726,
+  "effect": 0.018727,
   "effect_label": "超額報酬",
-  "p": 0.056794,
+  "p": 0.056994,
   "summary_zh": "感恩節後 1 個月 平均 +2.9% (上漲 72% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +1.9%",
   "chart": {
    "type": "bars",
@@ -4638,7 +4638,7 @@
     {
      "year": 1990,
      "label": "(無名)",
-     "value": 0.222221
+     "value": 0.222222
     },
     {
      "year": 1991,
@@ -4663,7 +4663,7 @@
     {
      "year": 1995,
      "label": "(無名)",
-     "value": 0.015624
+     "value": 0.015625
     },
     {
      "year": 1996,
@@ -4678,7 +4678,7 @@
     {
      "year": 1998,
      "label": "(無名)",
-     "value": 0.01188
+     "value": 0.011881
     },
     {
      "year": 1999,
@@ -4693,12 +4693,12 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.080413
+     "value": 0.080414
     },
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.005329
+     "value": 0.005328
     },
     {
      "year": 2003,
@@ -4708,17 +4708,17 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": -0.018501
+     "value": -0.0185
     },
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.00061
+     "value": -0.000611
     },
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.002112
+     "value": 0.002113
     },
     {
      "year": 2007,
@@ -4728,7 +4728,7 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.162994
+     "value": 0.162993
     },
     {
      "year": 2009,
@@ -4738,7 +4738,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.057778
+     "value": 0.057779
     },
     {
      "year": 2011,
@@ -4793,12 +4793,12 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": 0.112482
+     "value": 0.112483
     },
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.071618
+     "value": -0.071617
     },
     {
      "year": 2023,
@@ -4818,7 +4818,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {
    "mean": 0.028999,
@@ -4836,18 +4836,18 @@
   "question_zh": "感恩節後買進 荷美爾 (Jennie-O 火雞), 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "hrl:3m",
   "n": 39,
-  "effect": 0.018801,
+  "effect": 0.018792,
   "effect_label": "超額報酬",
-  "p": 0.222978,
+  "p": 0.223378,
   "summary_zh": "感恩節後 3 個月 平均 +4.9% (上漲 69% 的年份), 同年隨機一天買進平均 +3.0% (上漲 63%), GobbleAlpha +1.9%",
   "chart": {
    "type": "bars",
-   "baseline": 0.03009,
+   "baseline": 0.030098,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.151707
+     "value": 0.151708
     },
     {
      "year": 1988,
@@ -4892,7 +4892,7 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": 0.015425
+     "value": 0.015426
     },
     {
      "year": 1997,
@@ -4952,7 +4952,7 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.253941
+     "value": 0.25394
     },
     {
      "year": 2009,
@@ -4967,7 +4967,7 @@
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.032897
+     "value": 0.032898
     },
     {
      "year": 2012,
@@ -4977,12 +4977,12 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.047798
+     "value": 0.047797
     },
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.115718
+     "value": 0.115719
     },
     {
      "year": 2015,
@@ -5002,7 +5002,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": -0.045995
+     "value": -0.045996
     },
     {
      "year": 2019,
@@ -5017,7 +5017,7 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": 0.116716
+     "value": 0.116717
     },
     {
      "year": 2022,
@@ -5032,7 +5032,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": -0.091167
+     "value": -0.091166
     },
     {
      "year": 2025,
@@ -5042,12 +5042,12 @@
    ]
   },
   "latest": null,
-  "q": 0.918589,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {
    "mean": 0.048891,
    "hit": 0.692308,
-   "baseline_mean": 0.03009,
+   "baseline_mean": 0.030098,
    "baseline_hit": 0.628499
   }
  },
@@ -5060,13 +5060,13 @@
   "question_zh": "感恩節後買進 荷美爾 (Jennie-O 火雞), 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "hrl:6m",
   "n": 39,
-  "effect": -0.001687,
+  "effect": -0.001688,
   "effect_label": "超額報酬",
-  "p": 0.927907,
+  "p": 0.928307,
   "summary_zh": "感恩節後 6 個月 平均 +5.7% (上漲 72% 的年份), 同年隨機一天買進平均 +5.9% (上漲 65%), GobbleAlpha -0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.058831,
+   "baseline": 0.058832,
    "points": [
     {
      "year": 1987,
@@ -5076,17 +5076,17 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.212987
+     "value": 0.212985
     },
     {
      "year": 1989,
      "label": "(無名)",
-     "value": 0.039108
+     "value": 0.039107
     },
     {
      "year": 1990,
      "label": "(無名)",
-     "value": 0.263898
+     "value": 0.2639
     },
     {
      "year": 1991,
@@ -5096,7 +5096,7 @@
     {
      "year": 1992,
      "label": "(無名)",
-     "value": -0.08306
+     "value": -0.083059
     },
     {
      "year": 1993,
@@ -5106,7 +5106,7 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.010731
+     "value": 0.01073
     },
     {
      "year": 1995,
@@ -5146,12 +5146,12 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.053193
+     "value": 0.053192
     },
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.171091
+     "value": 0.17109
     },
     {
      "year": 2004,
@@ -5186,12 +5186,12 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.178636
+     "value": 0.178637
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.055207
+     "value": 0.055208
     },
     {
      "year": 2012,
@@ -5201,12 +5201,12 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.068594
+     "value": 0.068593
     },
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.118665
+     "value": 0.118666
     },
     {
      "year": 2015,
@@ -5226,7 +5226,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": -0.122074
+     "value": -0.122073
     },
     {
      "year": 2019,
@@ -5266,12 +5266,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.057144,
    "hit": 0.717949,
-   "baseline_mean": 0.058831,
+   "baseline_mean": 0.058832,
    "baseline_hit": 0.648346
   }
  },
@@ -5284,28 +5284,28 @@
   "question_zh": "感恩節後買進 荷美爾 (Jennie-O 火雞), 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "hrl:12m",
   "n": 39,
-  "effect": -0.001409,
+  "effect": -0.001607,
   "effect_label": "超額報酬",
-  "p": 0.945505,
-  "summary_zh": "感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.7% (上漲 71%), GobbleAlpha -0.1%",
+  "p": 0.934907,
+  "summary_zh": "感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.7% (上漲 71%), GobbleAlpha -0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.116904,
+   "baseline": 0.117102,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.037994
+     "value": -0.037993
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.613528
+     "value": 0.613527
     },
     {
      "year": 1989,
      "label": "(無名)",
-     "value": -0.014643
+     "value": -0.014644
     },
     {
      "year": 1990,
@@ -5325,7 +5325,7 @@
     {
      "year": 1993,
      "label": "(無名)",
-     "value": 0.133311
+     "value": 0.13331
     },
     {
      "year": 1994,
@@ -5345,12 +5345,12 @@
     {
      "year": 1997,
      "label": "(無名)",
-     "value": 0.038157
+     "value": 0.038156
     },
     {
      "year": 1998,
      "label": "(無名)",
-     "value": 0.3888
+     "value": 0.388801
     },
     {
      "year": 1999,
@@ -5360,12 +5360,12 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": 0.416345
+     "value": 0.416344
     },
     {
      "year": 2001,
      "label": "Liberty",
-     "value": -0.072923
+     "value": -0.072924
     },
     {
      "year": 2002,
@@ -5405,7 +5405,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.311977
+     "value": 0.311976
     },
     {
      "year": 2010,
@@ -5415,7 +5415,7 @@
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.099725
+     "value": 0.099724
     },
     {
      "year": 2012,
@@ -5425,7 +5425,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.190414
+     "value": 0.190413
     },
     {
      "year": 2014,
@@ -5440,17 +5440,17 @@
     {
      "year": 2016,
      "label": "Tater",
-     "value": -0.006975
+     "value": -0.006976
     },
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": 0.352833
+     "value": 0.352834
     },
     {
      "year": 2018,
      "label": "Peas",
-     "value": -0.040471
+     "value": -0.04047
     },
     {
      "year": 2019,
@@ -5465,7 +5465,7 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": 0.169209
+     "value": 0.16921
     },
     {
      "year": 2022,
@@ -5490,13 +5490,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.115495,
    "hit": 0.641026,
-   "baseline_mean": 0.116904,
-   "baseline_hit": 0.70872
+   "baseline_mean": 0.117102,
+   "baseline_hit": 0.708648
   }
  },
  {
@@ -5508,13 +5508,13 @@
   "question_zh": "感恩節後買進 泰森食品, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "tsn:tw",
   "n": 40,
-  "effect": 0.003216,
+  "effect": 0.003197,
   "effect_label": "超額報酬",
-  "p": 0.468153,
+  "p": 0.477952,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.5% (上漲 55% 的年份), 同年隨機一天買進平均 +0.2% (上漲 50%), GobbleAlpha +0.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001767,
+   "baseline": 0.001787,
    "points": [
     {
      "year": 1987,
@@ -5564,12 +5564,12 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.015037
+     "value": -0.015038
     },
     {
      "year": 1997,
      "label": "(無名)",
-     "value": -0.012261
+     "value": -0.012262
     },
     {
      "year": 1998,
@@ -5599,7 +5599,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.000734
+     "value": 0.000733
     },
     {
      "year": 2004,
@@ -5619,12 +5619,12 @@
     {
      "year": 2007,
      "label": "May",
-     "value": -0.011334
+     "value": -0.011333
     },
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.077046
+     "value": 0.077047
     },
     {
      "year": 2009,
@@ -5634,7 +5634,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": -0.000617
+     "value": -0.000618
     },
     {
      "year": 2011,
@@ -5704,7 +5704,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": 0.018717
+     "value": 0.018716
     },
     {
      "year": 2025,
@@ -5719,13 +5719,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.004983,
    "hit": 0.55,
-   "baseline_mean": 0.001767,
-   "baseline_hit": 0.501123
+   "baseline_mean": 0.001787,
+   "baseline_hit": 0.50097
   }
  },
  {
@@ -5737,13 +5737,13 @@
   "question_zh": "感恩節後買進 泰森食品, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "tsn:1m",
   "n": 39,
-  "effect": -0.000893,
+  "effect": -0.000851,
   "effect_label": "超額報酬",
-  "p": 0.950305,
+  "p": 0.951505,
   "summary_zh": "感恩節後 1 個月 平均 +1.0% (上漲 62% 的年份), 同年隨機一天買進平均 +1.1% (上漲 55%), GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.010925,
+   "baseline": 0.010883,
    "points": [
     {
      "year": 1987,
@@ -5763,7 +5763,7 @@
     {
      "year": 1990,
      "label": "(無名)",
-     "value": 0.020937
+     "value": 0.020936
     },
     {
      "year": 1991,
@@ -5773,12 +5773,12 @@
     {
      "year": 1992,
      "label": "(無名)",
-     "value": 0.015957
+     "value": 0.015958
     },
     {
      "year": 1993,
      "label": "(無名)",
-     "value": -0.010417
+     "value": -0.010416
     },
     {
      "year": 1994,
@@ -5788,12 +5788,12 @@
     {
      "year": 1995,
      "label": "(無名)",
-     "value": 0.144281
+     "value": 0.14428
     },
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.018726
+     "value": -0.018727
     },
     {
      "year": 1997,
@@ -5803,12 +5803,12 @@
     {
      "year": 1998,
      "label": "(無名)",
-     "value": -0.097108
+     "value": -0.097109
     },
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.029941
+     "value": -0.029942
     },
     {
      "year": 2000,
@@ -5823,17 +5823,17 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": -0.068219
+     "value": -0.06822
     },
     {
      "year": 2003,
      "label": "Stars",
-     "value": -0.086357
+     "value": -0.086358
     },
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.064415
+     "value": 0.064414
     },
     {
      "year": 2005,
@@ -5848,7 +5848,7 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.047929
+     "value": 0.04793
     },
     {
      "year": 2008,
@@ -5858,12 +5858,12 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.004847
+     "value": 0.004846
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.071149
+     "value": 0.07115
     },
     {
      "year": 2011,
@@ -5888,12 +5888,12 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.085311
+     "value": 0.085312
     },
     {
      "year": 2016,
      "label": "Tater",
-     "value": 0.070442
+     "value": 0.070443
     },
     {
      "year": 2017,
@@ -5943,12 +5943,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.010032,
    "hit": 0.615385,
-   "baseline_mean": 0.010925,
+   "baseline_mean": 0.010883,
    "baseline_hit": 0.547583
   }
  },
@@ -5961,13 +5961,13 @@
   "question_zh": "感恩節後買進 泰森食品, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "tsn:3m",
   "n": 39,
-  "effect": -0.002002,
+  "effect": -0.001979,
   "effect_label": "超額報酬",
-  "p": 0.949305,
+  "p": 0.949905,
   "summary_zh": "感恩節後 3 個月 平均 +2.8% (上漲 59% 的年份), 同年隨機一天買進平均 +3.0% (上漲 55%), GobbleAlpha -0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.030216,
+   "baseline": 0.030193,
    "points": [
     {
      "year": 1987,
@@ -5992,17 +5992,17 @@
     {
      "year": 1991,
      "label": "(無名)",
-     "value": -0.045821
+     "value": -0.04582
     },
     {
      "year": 1992,
      "label": "(無名)",
-     "value": 0.053635
+     "value": 0.053636
     },
     {
      "year": 1993,
      "label": "(無名)",
-     "value": -0.088
+     "value": -0.087999
     },
     {
      "year": 1994,
@@ -6022,12 +6022,12 @@
     {
      "year": 1997,
      "label": "(無名)",
-     "value": 0.004688
+     "value": 0.004689
     },
     {
      "year": 1998,
      "label": "(無名)",
-     "value": -0.097108
+     "value": -0.097109
     },
     {
      "year": 1999,
@@ -6042,7 +6042,7 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.095917
+     "value": 0.095916
     },
     {
      "year": 2002,
@@ -6057,7 +6057,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.009629
+     "value": 0.009628
     },
     {
      "year": 2005,
@@ -6067,12 +6067,12 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.218806
+     "value": 0.218807
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.016505
+     "value": 0.016506
     },
     {
      "year": 2008,
@@ -6087,7 +6087,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.133076
+     "value": 0.133077
     },
     {
      "year": 2011,
@@ -6097,7 +6097,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.250468
+     "value": 0.250469
     },
     {
      "year": 2013,
@@ -6112,12 +6112,12 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.315492
+     "value": 0.315493
     },
     {
      "year": 2016,
      "label": "Tater",
-     "value": 0.081908
+     "value": 0.081909
     },
     {
      "year": 2017,
@@ -6132,7 +6132,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": -0.210901
+     "value": -0.2109
     },
     {
      "year": 2020,
@@ -6167,13 +6167,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.028215,
    "hit": 0.589744,
-   "baseline_mean": 0.030216,
-   "baseline_hit": 0.552875
+   "baseline_mean": 0.030193,
+   "baseline_hit": 0.552977
   }
  },
  {
@@ -6185,13 +6185,13 @@
   "question_zh": "感恩節後買進 泰森食品, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "tsn:6m",
   "n": 39,
-  "effect": 0.054561,
+  "effect": 0.054567,
   "effect_label": "超額報酬",
   "p": 0.076592,
   "summary_zh": "感恩節後 6 個月 平均 +11.5% (上漲 67% 的年份), 同年隨機一天買進平均 +6.0% (上漲 58%), GobbleAlpha +5.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.060181,
+   "baseline": 0.060174,
    "points": [
     {
      "year": 1987,
@@ -6201,7 +6201,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.101458
+     "value": 0.101457
     },
     {
      "year": 1989,
@@ -6211,7 +6211,7 @@
     {
      "year": 1990,
      "label": "(無名)",
-     "value": 0.375247
+     "value": 0.375248
     },
     {
      "year": 1991,
@@ -6226,7 +6226,7 @@
     {
      "year": 1993,
      "label": "(無名)",
-     "value": -0.103092
+     "value": -0.103091
     },
     {
      "year": 1994,
@@ -6236,7 +6236,7 @@
     {
      "year": 1995,
      "label": "(無名)",
-     "value": 0.057595
+     "value": 0.057594
     },
     {
      "year": 1996,
@@ -6261,7 +6261,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.032577
+     "value": -0.032576
     },
     {
      "year": 2001,
@@ -6281,7 +6281,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.131471
+     "value": 0.13147
     },
     {
      "year": 2005,
@@ -6291,17 +6291,17 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.418779
+     "value": 0.41878
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.231032
+     "value": 0.231033
     },
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.959703
+     "value": 0.959702
     },
     {
      "year": 2009,
@@ -6311,7 +6311,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.124499
+     "value": 0.1245
     },
     {
      "year": 2011,
@@ -6336,7 +6336,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.306367
+     "value": 0.306368
     },
     {
      "year": 2016,
@@ -6351,7 +6351,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": 0.397027
+     "value": 0.397026
     },
     {
      "year": 2019,
@@ -6371,7 +6371,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.217094
+     "value": -0.217093
     },
     {
      "year": 2023,
@@ -6386,17 +6386,17 @@
     {
      "year": 2025,
      "label": "Gobble",
-     "value": 0.159446
+     "value": 0.159445
     }
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {
    "mean": 0.114741,
    "hit": 0.666667,
-   "baseline_mean": 0.060181,
+   "baseline_mean": 0.060174,
    "baseline_hit": 0.577812
   }
  },
@@ -6409,18 +6409,18 @@
   "question_zh": "感恩節後買進 泰森食品, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "tsn:12m",
   "n": 39,
-  "effect": -0.004756,
+  "effect": -0.004457,
   "effect_label": "超額報酬",
-  "p": 0.910909,
-  "summary_zh": "感恩節後 12 個月 平均 +11.1% (上漲 64% 的年份), 同年隨機一天買進平均 +11.5% (上漲 63%), GobbleAlpha -0.5%",
+  "p": 0.910509,
+  "summary_zh": "感恩節後 12 個月 平均 +11.1% (上漲 64% 的年份), 同年隨機一天買進平均 +11.5% (上漲 63%), GobbleAlpha -0.4%",
   "chart": {
    "type": "bars",
-   "baseline": 0.115333,
+   "baseline": 0.115034,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.077148
+     "value": 0.077149
     },
     {
      "year": 1988,
@@ -6430,12 +6430,12 @@
     {
      "year": 1989,
      "label": "(無名)",
-     "value": 0.237504
+     "value": 0.237503
     },
     {
      "year": 1990,
      "label": "(無名)",
-     "value": 0.27628
+     "value": 0.276281
     },
     {
      "year": 1991,
@@ -6450,7 +6450,7 @@
     {
      "year": 1993,
      "label": "(無名)",
-     "value": -0.055369
+     "value": -0.055368
     },
     {
      "year": 1994,
@@ -6490,12 +6490,12 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.054103
+     "value": 0.054104
     },
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.163982
+     "value": 0.163981
     },
     {
      "year": 2003,
@@ -6530,12 +6530,12 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.330232
+     "value": 0.330231
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.183214
+     "value": 0.183215
     },
     {
      "year": 2011,
@@ -6565,7 +6565,7 @@
     {
      "year": 2016,
      "label": "Tater",
-     "value": 0.37793
+     "value": 0.377931
     },
     {
      "year": 2017,
@@ -6575,7 +6575,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": 0.535891
+     "value": 0.53589
     },
     {
      "year": 2019,
@@ -6585,7 +6585,7 @@
     {
      "year": 2020,
      "label": "Corn",
-     "value": 0.312876
+     "value": 0.312877
     },
     {
      "year": 2021,
@@ -6615,13 +6615,13 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.110577,
    "hit": 0.641026,
-   "baseline_mean": 0.115333,
-   "baseline_hit": 0.632432
+   "baseline_mean": 0.115034,
+   "baseline_hit": 0.63247
   }
  },
  {
@@ -6633,13 +6633,13 @@
   "question_zh": "感恩節後買進 黃金期貨, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "gold:tw",
   "n": 27,
-  "effect": 0.001903,
+  "effect": 0.001893,
   "effect_label": "超額報酬",
-  "p": 0.541546,
+  "p": 0.543946,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.1% (上漲 54%), GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000881,
+   "baseline": 0.000891,
    "points": [
     {
      "year": 2000,
@@ -6779,12 +6779,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.002784,
    "hit": 0.62963,
-   "baseline_mean": 0.000881,
+   "baseline_mean": 0.000891,
    "baseline_hit": 0.542
   }
  },
@@ -6797,13 +6797,13 @@
   "question_zh": "感恩節後買進 黃金期貨, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "gold:1m",
   "n": 26,
-  "effect": 0.002679,
+  "effect": 0.00268,
   "effect_label": "超額報酬",
-  "p": 0.756524,
+  "p": 0.755924,
   "summary_zh": "感恩節後 1 個月 平均 +1.3% (上漲 62% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +0.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.009856,
+   "baseline": 0.009855,
    "points": [
     {
      "year": 2000,
@@ -6938,12 +6938,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.012535,
    "hit": 0.615385,
-   "baseline_mean": 0.009856,
+   "baseline_mean": 0.009855,
    "baseline_hit": 0.57062
   }
  },
@@ -6956,13 +6956,13 @@
   "question_zh": "感恩節後買進 黃金期貨, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "gold:3m",
   "n": 26,
-  "effect": 0.033072,
+  "effect": 0.033087,
   "effect_label": "超額報酬",
   "p": 0.014199,
   "summary_zh": "感恩節後 3 個月 平均 +6.3% (上漲 77% 的年份), 同年隨機一天買進平均 +3.0% (上漲 64%), GobbleAlpha +3.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.029941,
+   "baseline": 0.029926,
    "points": [
     {
      "year": 2000,
@@ -7097,12 +7097,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "fragile",
   "extra": {
    "mean": 0.063013,
    "hit": 0.769231,
-   "baseline_mean": 0.029941,
+   "baseline_mean": 0.029926,
    "baseline_hit": 0.64407
   }
  },
@@ -7115,13 +7115,13 @@
   "question_zh": "感恩節後買進 黃金期貨, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "gold:6m",
   "n": 26,
-  "effect": 0.015596,
+  "effect": 0.015599,
   "effect_label": "超額報酬",
-  "p": 0.356164,
+  "p": 0.356364,
   "summary_zh": "感恩節後 6 個月 平均 +7.8% (上漲 81% 的年份), 同年隨機一天買進平均 +6.2% (上漲 71%), GobbleAlpha +1.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.062138,
+   "baseline": 0.062135,
    "points": [
     {
      "year": 2000,
@@ -7256,12 +7256,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.077734,
    "hit": 0.807692,
-   "baseline_mean": 0.062138,
+   "baseline_mean": 0.062135,
    "baseline_hit": 0.711859
   }
  },
@@ -7274,13 +7274,13 @@
   "question_zh": "感恩節後買進 黃金期貨, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "gold:12m",
   "n": 26,
-  "effect": -0.011184,
+  "effect": -0.011178,
   "effect_label": "超額報酬",
-  "p": 0.581942,
+  "p": 0.582142,
   "summary_zh": "感恩節後 12 個月 平均 +11.8% (上漲 69% 的年份), 同年隨機一天買進平均 +12.9% (上漲 75%), GobbleAlpha -1.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.129334,
+   "baseline": 0.129329,
    "points": [
     {
      "year": 2000,
@@ -7415,12 +7415,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.11815,
    "hit": 0.692308,
-   "baseline_mean": 0.129334,
+   "baseline_mean": 0.129329,
    "baseline_hit": 0.7528
   }
  },
@@ -7433,13 +7433,13 @@
   "question_zh": "感恩節後買進 WTI 原油, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "oil:tw",
   "n": 38,
-  "effect": 0.000901,
+  "effect": 0.000905,
   "effect_label": "超額報酬",
   "p": 0.89811,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.2% (上漲 55% 的年份), 同年隨機一天買進平均 +0.1% (上漲 53%), GobbleAlpha +0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001269,
+   "baseline": 0.001265,
    "points": [
     {
      "year": 1987,
@@ -7634,12 +7634,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.00217,
    "hit": 0.552632,
-   "baseline_mean": 0.001269,
+   "baseline_mean": 0.001265,
    "baseline_hit": 0.532584
   }
  },
@@ -7652,13 +7652,13 @@
   "question_zh": "感恩節後買進 WTI 原油, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "oil:1m",
   "n": 39,
-  "effect": -0.02525,
+  "effect": -0.025262,
   "effect_label": "超額報酬",
-  "p": 0.121988,
+  "p": 0.122188,
   "summary_zh": "感恩節後 1 個月 平均 -1.7% (上漲 49% 的年份), 同年隨機一天買進平均 +0.8% (上漲 53%), GobbleAlpha -2.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.008194,
+   "baseline": 0.008206,
    "points": [
     {
      "year": 1987,
@@ -7858,12 +7858,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "noise",
   "extra": {
    "mean": -0.017056,
    "hit": 0.487179,
-   "baseline_mean": 0.008194,
+   "baseline_mean": 0.008206,
    "baseline_hit": 0.526651
   }
  },
@@ -7876,13 +7876,13 @@
   "question_zh": "感恩節後買進 WTI 原油, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "oil:3m",
   "n": 39,
-  "effect": -0.000973,
+  "effect": -0.000956,
   "effect_label": "超額報酬",
-  "p": 0.991501,
+  "p": 0.990901,
   "summary_zh": "感恩節後 3 個月 平均 +2.6% (上漲 64% 的年份), 同年隨機一天買進平均 +2.7% (上漲 55%), GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.026529,
+   "baseline": 0.026512,
    "points": [
     {
      "year": 1987,
@@ -8082,12 +8082,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.025556,
    "hit": 0.641026,
-   "baseline_mean": 0.026529,
+   "baseline_mean": 0.026512,
    "baseline_hit": 0.547423
   }
  },
@@ -8100,13 +8100,13 @@
   "question_zh": "感恩節後買進 WTI 原油, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "oil:6m",
   "n": 39,
-  "effect": 0.049134,
+  "effect": 0.049106,
   "effect_label": "超額報酬",
   "p": 0.163984,
   "summary_zh": "感恩節後 6 個月 平均 +9.9% (上漲 67% 的年份), 同年隨機一天買進平均 +5.0% (上漲 54%), GobbleAlpha +4.9%",
   "chart": {
    "type": "bars",
-   "baseline": 0.050064,
+   "baseline": 0.050092,
    "points": [
     {
      "year": 1987,
@@ -8306,12 +8306,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.774295,
   "grade": "noise",
   "extra": {
    "mean": 0.099198,
    "hit": 0.666667,
-   "baseline_mean": 0.050064,
+   "baseline_mean": 0.050092,
    "baseline_hit": 0.538521
   }
  },
@@ -8324,13 +8324,13 @@
   "question_zh": "感恩節後買進 WTI 原油, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "oil:12m",
   "n": 39,
-  "effect": 0.004973,
+  "effect": 0.004981,
   "effect_label": "超額報酬",
   "p": 0.871313,
   "summary_zh": "感恩節後 12 個月 平均 +10.3% (上漲 54% 的年份), 同年隨機一天買進平均 +9.8% (上漲 54%), GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.097737,
+   "baseline": 0.097728,
    "points": [
     {
      "year": 1987,
@@ -8530,12 +8530,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.102709,
    "hit": 0.538462,
-   "baseline_mean": 0.097737,
+   "baseline_mean": 0.097728,
    "baseline_hit": 0.544063
   }
  },
@@ -8548,13 +8548,13 @@
   "question_zh": "感恩節後買進 比特幣, 持有 感恩節週 (週二到黑色星期五), 有沒有贏過同年隨便挑一天買進?",
   "target": "btc:tw",
   "n": 13,
-  "effect": 0.009989,
+  "effect": 0.009984,
   "effect_label": "超額報酬",
-  "p": 0.526547,
+  "p": 0.527147,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.004253,
+   "baseline": 0.004258,
    "points": [
     {
      "year": 2014,
@@ -8624,12 +8624,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.014242,
    "hit": 0.692308,
-   "baseline_mean": 0.004253,
+   "baseline_mean": 0.004258,
    "baseline_hit": 0.539255
   }
  },
@@ -8642,13 +8642,13 @@
   "question_zh": "感恩節後買進 比特幣, 持有 1 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "btc:1m",
   "n": 12,
-  "effect": 0.060169,
+  "effect": 0.06015,
   "effect_label": "超額報酬",
-  "p": 0.306169,
+  "p": 0.306769,
   "summary_zh": "感恩節後 1 個月 平均 +11.3% (上漲 50% 的年份), 同年隨機一天買進平均 +5.3% (上漲 57%), GobbleAlpha +6.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.053105,
+   "baseline": 0.053124,
    "points": [
     {
      "year": 2014,
@@ -8713,12 +8713,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.113274,
    "hit": 0.5,
-   "baseline_mean": 0.053105,
+   "baseline_mean": 0.053124,
    "baseline_hit": 0.567168
   }
  },
@@ -8731,13 +8731,13 @@
   "question_zh": "感恩節後買進 比特幣, 持有 3 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "btc:3m",
   "n": 12,
-  "effect": 0.025793,
+  "effect": 0.025844,
   "effect_label": "超額報酬",
-  "p": 0.780522,
+  "p": 0.780122,
   "summary_zh": "感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.187764,
+   "baseline": 0.187712,
    "points": [
     {
      "year": 2014,
@@ -8802,12 +8802,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.213556,
    "hit": 0.583333,
-   "baseline_mean": 0.187764,
+   "baseline_mean": 0.187712,
    "baseline_hit": 0.590689
   }
  },
@@ -8820,13 +8820,13 @@
   "question_zh": "感恩節後買進 比特幣, 持有 6 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "btc:6m",
   "n": 12,
-  "effect": -0.046984,
+  "effect": -0.047021,
   "effect_label": "超額報酬",
   "p": 0.879912,
   "summary_zh": "感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.471902,
+   "baseline": 0.471939,
    "points": [
     {
      "year": 2014,
@@ -8891,12 +8891,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 0.424917,
    "hit": 0.666667,
-   "baseline_mean": 0.471902,
+   "baseline_mean": 0.471939,
    "baseline_hit": 0.650097
   }
  },
@@ -8909,13 +8909,13 @@
   "question_zh": "感恩節後買進 比特幣, 持有 12 個月, 有沒有贏過同年隨便挑一天買進?",
   "target": "btc:12m",
   "n": 12,
-  "effect": 0.058296,
+  "effect": 0.057683,
   "effect_label": "超額報酬",
-  "p": 0.758724,
-  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +130.2% (上漲 71%), GobbleAlpha +5.8%",
+  "p": 0.760724,
+  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +130.3% (上漲 71%), GobbleAlpha +5.8%",
   "chart": {
    "type": "bars",
-   "baseline": 1.302086,
+   "baseline": 1.302699,
    "points": [
     {
      "year": 2014,
@@ -8980,12 +8980,12 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {
    "mean": 1.360382,
    "hit": 0.583333,
-   "baseline_mean": 1.302086,
+   "baseline_mean": 1.302699,
    "baseline_hit": 0.709229
   }
  },
@@ -9000,7 +9000,7 @@
   "n": 25,
   "effect": 0.148842,
   "effect_label": "Spearman rho",
-  "p": 0.470953,
+  "p": 0.471953,
   "summary_zh": "體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)",
   "chart": {
    "type": "scatter",
@@ -9165,7 +9165,7 @@
    "percentile": 0.36,
    "rho": 0.148842
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -9180,7 +9180,7 @@
   "n": 25,
   "effect": 0.098065,
   "effect_label": "Spearman rho",
-  "p": 0.640636,
+  "p": 0.643136,
   "summary_zh": "體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)",
   "chart": {
    "type": "scatter",
@@ -9345,7 +9345,7 @@
    "percentile": 0.36,
    "rho": 0.098065
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -9360,7 +9360,7 @@
   "n": 31,
   "effect": -0.006544,
   "effect_label": "平均報酬差",
-  "p": 0.79792,
+  "p": 0.80432,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%",
   "chart": {
    "type": "groups",
@@ -9544,7 +9544,7 @@
    "group_mean": 0.021509,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -9559,7 +9559,7 @@
   "n": 31,
   "effect": -0.020703,
   "effect_label": "平均報酬差",
-  "p": 0.480752,
+  "p": 0.493051,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%",
   "chart": {
    "type": "groups",
@@ -9743,7 +9743,7 @@
    "group_mean": 0.058702,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -9758,7 +9758,7 @@
   "n": 31,
   "effect": 0.010818,
   "effect_label": "平均報酬差",
-  "p": 0.724728,
+  "p": 0.735126,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%",
   "chart": {
    "type": "groups",
@@ -9942,7 +9942,7 @@
    "group_mean": 0.026717,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -9957,7 +9957,7 @@
   "n": 31,
   "effect": -0.016317,
   "effect_label": "平均報酬差",
-  "p": 0.643036,
+  "p": 0.647435,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%",
   "chart": {
    "type": "groups",
@@ -10141,7 +10141,7 @@
    "group_mean": 0.036052,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -10156,7 +10156,7 @@
   "n": 37,
   "effect": 0.048203,
   "effect_label": "平均報酬差",
-  "p": 0.090791,
+  "p": 0.090591,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%",
   "chart": {
    "type": "groups",
@@ -10370,7 +10370,7 @@
    "group_mean": 0.013927,
    "overall_mean": 0.027324
   },
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {}
  },
@@ -10385,7 +10385,7 @@
   "n": 37,
   "effect": 0.050757,
   "effect_label": "平均報酬差",
-  "p": 0.109989,
+  "p": 0.106289,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%",
   "chart": {
    "type": "groups",
@@ -10599,7 +10599,7 @@
    "group_mean": 0.04425,
    "overall_mean": 0.058186
   },
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "noise",
   "extra": {}
  },
@@ -10614,7 +10614,7 @@
   "n": 31,
   "effect": 0.033667,
   "effect_label": "Spearman rho",
-  "p": 0.855114,
+  "p": 0.862814,
   "summary_zh": "字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)",
   "chart": {
    "type": "scatter",
@@ -10815,7 +10815,7 @@
    "percentile": 0.83871,
    "rho": 0.033667
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -10830,7 +10830,7 @@
   "n": 31,
   "effect": -0.211294,
   "effect_label": "Spearman rho",
-  "p": 0.255874,
+  "p": 0.237076,
   "summary_zh": "字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)",
   "chart": {
    "type": "scatter",
@@ -11031,7 +11031,7 @@
    "percentile": 0.83871,
    "rho": -0.211294
   },
-  "q": 0.941252,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {}
  },
@@ -11046,7 +11046,7 @@
   "n": 25,
   "effect": 0.010409,
   "effect_label": "平均報酬差",
-  "p": 0.736026,
+  "p": 0.731327,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%",
   "chart": {
    "type": "groups",
@@ -11200,7 +11200,7 @@
    "group_mean": 0.007722,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -11215,7 +11215,7 @@
   "n": 25,
   "effect": -0.014502,
   "effect_label": "平均報酬差",
-  "p": 0.665733,
+  "p": 0.660234,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%",
   "chart": {
    "type": "groups",
@@ -11369,7 +11369,7 @@
    "group_mean": 0.049667,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -11384,7 +11384,7 @@
   "n": 28,
   "effect": 0.033043,
   "effect_label": "平均報酬差",
-  "p": 0.267073,
+  "p": 0.260474,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%",
   "chart": {
    "type": "groups",
@@ -11553,7 +11553,7 @@
    "group_mean": 0.017717,
    "overall_mean": 0.027324
   },
-  "q": 0.948571,
+  "q": 0.925132,
   "grade": "noise",
   "extra": {}
  },
@@ -11568,7 +11568,7 @@
   "n": 28,
   "effect": -0.005543,
   "effect_label": "平均報酬差",
-  "p": 0.884612,
+  "p": 0.881712,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%",
   "chart": {
    "type": "groups",
@@ -11737,7 +11737,7 @@
    "group_mean": 0.058703,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -11752,7 +11752,7 @@
   "n": 38,
   "effect": 0.000287,
   "effect_label": "平均報酬差",
-  "p": 0.991001,
+  "p": 0.990801,
   "summary_zh": "大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%",
   "chart": {
    "type": "groups",
@@ -11971,7 +11971,7 @@
    "group_mean": 0.026119,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -11986,7 +11986,7 @@
   "n": 38,
   "effect": -0.002471,
   "effect_label": "平均報酬差",
-  "p": 0.936206,
+  "p": 0.932707,
   "summary_zh": "大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%",
   "chart": {
    "type": "groups",
@@ -12205,7 +12205,7 @@
    "group_mean": 0.052927,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -12220,7 +12220,7 @@
   "n": 37,
   "effect": -0.305891,
   "effect_label": "Spearman rho",
-  "p": 0.064194,
+  "p": 0.062394,
   "summary_zh": "笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)",
   "chart": {
    "type": "scatter",
@@ -12452,7 +12452,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {}
  },
@@ -12467,7 +12467,7 @@
   "n": 37,
   "effect": -0.266986,
   "effect_label": "Spearman rho",
-  "p": 0.109589,
+  "p": 0.106689,
   "summary_zh": "笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "chart": {
    "type": "scatter",
@@ -12699,7 +12699,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "noise",
   "extra": {}
  },
@@ -12714,7 +12714,7 @@
   "n": 37,
   "effect": -0.066856,
   "effect_label": "Spearman rho",
-  "p": 0.687831,
+  "p": 0.693631,
   "summary_zh": "演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)",
   "chart": {
    "type": "scatter",
@@ -12946,7 +12946,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -12961,7 +12961,7 @@
   "n": 37,
   "effect": -0.118065,
   "effect_label": "Spearman rho",
-  "p": 0.481652,
+  "p": 0.489751,
   "summary_zh": "演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)",
   "chart": {
    "type": "scatter",
@@ -13193,7 +13193,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -13208,7 +13208,7 @@
   "n": 37,
   "effect": -0.353485,
   "effect_label": "Spearman rho",
-  "p": 0.033197,
+  "p": 0.034897,
   "summary_zh": "每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)",
   "chart": {
    "type": "scatter",
@@ -13440,7 +13440,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "fragile",
   "extra": {}
  },
@@ -13455,7 +13455,7 @@
   "n": 37,
   "effect": -0.270033,
   "effect_label": "Spearman rho",
-  "p": 0.109589,
+  "p": 0.112389,
   "summary_zh": "每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "chart": {
    "type": "scatter",
@@ -13687,7 +13687,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "noise",
   "extra": {}
  },
@@ -13702,7 +13702,7 @@
   "n": 37,
   "effect": -0.039778,
   "effect_label": "平均報酬差",
-  "p": 0.118188,
+  "p": 0.120188,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%",
   "chart": {
    "type": "groups",
@@ -13911,7 +13911,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "noise",
   "extra": {}
  },
@@ -13926,7 +13926,7 @@
   "n": 37,
   "effect": -0.04743,
   "effect_label": "平均報酬差",
-  "p": 0.090991,
+  "p": 0.09789,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%",
   "chart": {
    "type": "groups",
@@ -14135,7 +14135,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {}
  },
@@ -14150,7 +14150,7 @@
   "n": 37,
   "effect": -0.045678,
   "effect_label": "Spearman rho",
-  "p": 0.793521,
+  "p": 0.785121,
   "summary_zh": "turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)",
   "chart": {
    "type": "scatter",
@@ -14382,7 +14382,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -14397,7 +14397,7 @@
   "n": 37,
   "effect": -0.091117,
   "effect_label": "Spearman rho",
-  "p": 0.589041,
+  "p": 0.586241,
   "summary_zh": "turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)",
   "chart": {
    "type": "scatter",
@@ -14629,7 +14629,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -14644,7 +14644,7 @@
   "n": 37,
   "effect": -0.088868,
   "effect_label": "Spearman rho",
-  "p": 0.594841,
+  "p": 0.609539,
   "summary_zh": "提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)",
   "chart": {
    "type": "scatter",
@@ -14881,7 +14881,7 @@
    "percentile": 0.72973,
    "rho": -0.088868
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -14896,7 +14896,7 @@
   "n": 37,
   "effect": -0.141455,
   "effect_label": "Spearman rho",
-  "p": 0.394561,
+  "p": 0.40396,
   "summary_zh": "提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)",
   "chart": {
    "type": "scatter",
@@ -15133,7 +15133,7 @@
    "percentile": 0.72973,
    "rho": -0.141455
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -15148,7 +15148,7 @@
   "n": 39,
   "effect": -0.011825,
   "effect_label": "平均報酬差",
-  "p": 0.611339,
+  "p": 0.59664,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 3 個月平均 +2.1%、上漲 68%; 民主黨 (20 年) 平均 +3.3%、上漲 65%, 差 -1.2%",
   "chart": {
    "type": "groups",
@@ -15372,7 +15372,7 @@
    "group_mean": 0.02126,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -15387,7 +15387,7 @@
   "n": 39,
   "effect": -0.003982,
   "effect_label": "平均報酬差",
-  "p": 0.881512,
+  "p": 0.879612,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%",
   "chart": {
    "type": "groups",
@@ -15611,7 +15611,7 @@
    "group_mean": 0.056144,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -15626,7 +15626,7 @@
   "n": 39,
   "effect": -0.032182,
   "effect_label": "平均報酬差",
-  "p": 0.207279,
+  "p": 0.211779,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%",
   "chart": {
    "type": "groups",
@@ -15850,7 +15850,7 @@
    "group_mean": 0.035576,
    "overall_mean": 0.027324
   },
-  "q": 0.889574,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {}
  },
@@ -15865,7 +15865,7 @@
   "n": 39,
   "effect": -0.057265,
   "effect_label": "平均報酬差",
-  "p": 0.047895,
+  "p": 0.046595,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%",
   "chart": {
    "type": "groups",
@@ -16089,7 +16089,7 @@
    "group_mean": 0.07287,
    "overall_mean": 0.058186
   },
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "fragile",
   "extra": {}
  },
@@ -16104,7 +16104,7 @@
   "n": 39,
   "effect": 0.016523,
   "effect_label": "平均報酬差",
-  "p": 0.544246,
+  "p": 0.545045,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%",
   "chart": {
    "type": "groups",
@@ -16328,7 +16328,7 @@
    "group_mean": 0.040034,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -16343,7 +16343,7 @@
   "n": 39,
   "effect": 0.038257,
   "effect_label": "平均報酬差",
-  "p": 0.205379,
+  "p": 0.207779,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%",
   "chart": {
    "type": "groups",
@@ -16567,7 +16567,7 @@
    "group_mean": 0.087615,
    "overall_mean": 0.058186
   },
-  "q": 0.889574,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {}
  },
@@ -16582,7 +16582,7 @@
   "n": 39,
   "effect": 0.022963,
   "effect_label": "平均報酬差",
-  "p": 0.381262,
+  "p": 0.374863,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%",
   "chart": {
    "type": "groups",
@@ -16806,7 +16806,7 @@
    "group_mean": 0.021436,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -16821,7 +16821,7 @@
   "n": 39,
   "effect": -0.003806,
   "effect_label": "平均報酬差",
-  "p": 0.90071,
+  "p": 0.89891,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%",
   "chart": {
    "type": "groups",
@@ -17045,7 +17045,7 @@
    "group_mean": 0.059162,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -17060,7 +17060,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.815418,
+  "p": 0.812219,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "chart": {
    "type": "groups",
@@ -17284,7 +17284,7 @@
    "group_mean": 0.028905,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -17299,7 +17299,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.392161,
+  "p": 0.384562,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "chart": {
    "type": "groups",
@@ -17523,7 +17523,7 @@
    "group_mean": 0.05166,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -17538,7 +17538,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.813019,
+  "p": 0.811219,
   "summary_zh": "大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "chart": {
    "type": "groups",
@@ -17762,7 +17762,7 @@
    "group_mean": 0.028905,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -17777,7 +17777,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.391861,
+  "p": 0.394461,
   "summary_zh": "大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "chart": {
    "type": "groups",
@@ -18001,7 +18001,7 @@
    "group_mean": 0.05166,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -18016,7 +18016,7 @@
   "n": 39,
   "effect": -0.03413,
   "effect_label": "平均報酬差",
-  "p": 0.130787,
+  "p": 0.137986,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%",
   "chart": {
    "type": "groups",
@@ -18240,7 +18240,7 @@
    "group_mean": 0.012447,
    "overall_mean": 0.027324
   },
-  "q": 0.709003,
+  "q": 0.74803,
   "grade": "noise",
   "extra": {}
  },
@@ -18255,7 +18255,7 @@
   "n": 39,
   "effect": -0.048829,
   "effect_label": "平均報酬差",
-  "p": 0.054695,
+  "p": 0.054595,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%",
   "chart": {
    "type": "groups",
@@ -18479,7 +18479,7 @@
    "group_mean": 0.036902,
    "overall_mean": 0.058186
   },
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {}
  },
@@ -18494,7 +18494,7 @@
   "n": 39,
   "effect": -0.016194,
   "effect_label": "Spearman rho",
-  "p": 0.921908,
+  "p": 0.924908,
   "summary_zh": "晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)",
   "chart": {
    "type": "scatter",
@@ -18743,7 +18743,7 @@
    "percentile": 0.794872,
    "rho": -0.016194
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -18758,7 +18758,7 @@
   "n": 39,
   "effect": 0.031984,
   "effect_label": "Spearman rho",
-  "p": 0.846315,
+  "p": 0.847015,
   "summary_zh": "晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)",
   "chart": {
    "type": "scatter",
@@ -19007,7 +19007,7 @@
    "percentile": 0.794872,
    "rho": 0.031984
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -19022,7 +19022,7 @@
   "n": 38,
   "effect": -0.025933,
   "effect_label": "Spearman rho",
-  "p": 0.876512,
+  "p": 0.877212,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)",
   "chart": {
    "type": "scatter",
@@ -19260,7 +19260,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -19275,7 +19275,7 @@
   "n": 38,
   "effect": 0.055258,
   "effect_label": "Spearman rho",
-  "p": 0.738826,
+  "p": 0.743226,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)",
   "chart": {
    "type": "scatter",
@@ -19513,7 +19513,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -19528,7 +19528,7 @@
   "n": 39,
   "effect": -0.080364,
   "effect_label": "Spearman rho",
-  "p": 0.624338,
+  "p": 0.623538,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)",
   "chart": {
    "type": "scatter",
@@ -19777,7 +19777,7 @@
    "percentile": 0.564103,
    "rho": -0.080364
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -19792,7 +19792,7 @@
   "n": 39,
   "effect": 0.043117,
   "effect_label": "Spearman rho",
-  "p": 0.790721,
+  "p": 0.785921,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.04 (n=39)",
   "chart": {
    "type": "scatter",
@@ -20041,7 +20041,7 @@
    "percentile": 0.564103,
    "rho": 0.043117
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -20056,7 +20056,7 @@
   "n": 38,
   "effect": -0.074078,
   "effect_label": "Spearman rho",
-  "p": 0.649235,
+  "p": 0.659534,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)",
   "chart": {
    "type": "scatter",
@@ -20299,7 +20299,7 @@
    "percentile": 0.815789,
    "rho": -0.074078
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -20314,7 +20314,7 @@
   "n": 38,
   "effect": -0.073859,
   "effect_label": "Spearman rho",
-  "p": 0.652535,
+  "p": 0.662434,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)",
   "chart": {
    "type": "scatter",
@@ -20557,7 +20557,7 @@
    "percentile": 0.815789,
    "rho": -0.073859
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -20572,7 +20572,7 @@
   "n": 39,
   "effect": -0.299798,
   "effect_label": "Spearman rho",
-  "p": 0.063794,
+  "p": 0.062194,
   "summary_zh": "P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)",
   "chart": {
    "type": "scatter",
@@ -20821,7 +20821,7 @@
    "percentile": 0.974359,
    "rho": -0.299798
   },
-  "q": 0.698041,
+  "q": 0.699186,
   "grade": "weak",
   "extra": {}
  },
@@ -20836,7 +20836,7 @@
   "n": 39,
   "effect": -0.265385,
   "effect_label": "Spearman rho",
-  "p": 0.10319,
+  "p": 0.09899,
   "summary_zh": "P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)",
   "chart": {
    "type": "scatter",
@@ -21085,8 +21085,8 @@
    "percentile": 0.974359,
    "rho": -0.265385
   },
-  "q": 0.698041,
-  "grade": "noise",
+  "q": 0.699186,
+  "grade": "weak",
   "extra": {}
  },
  {
@@ -21100,7 +21100,7 @@
   "n": 36,
   "effect": -0.091634,
   "effect_label": "Spearman rho",
-  "p": 0.594541,
+  "p": 0.594241,
   "summary_zh": "VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)",
   "chart": {
    "type": "scatter",
@@ -21331,7 +21331,7 @@
    "percentile": 0.916667,
    "rho": -0.091634
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -21346,7 +21346,7 @@
   "n": 36,
   "effect": 0.010039,
   "effect_label": "Spearman rho",
-  "p": 0.956404,
+  "p": 0.957204,
   "summary_zh": "VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)",
   "chart": {
    "type": "scatter",
@@ -21577,7 +21577,7 @@
    "percentile": 0.916667,
    "rho": 0.010039
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -21592,7 +21592,7 @@
   "n": 39,
   "effect": -0.010881,
   "effect_label": "平均報酬差",
-  "p": 0.773523,
+  "p": 0.777722,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%",
   "chart": {
    "type": "groups",
@@ -21816,7 +21816,7 @@
    "group_mean": 0.02844,
    "overall_mean": 0.027324
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -21831,7 +21831,7 @@
   "n": 39,
   "effect": 0.003127,
   "effect_label": "平均報酬差",
-  "p": 0.944506,
+  "p": 0.940906,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%",
   "chart": {
    "type": "groups",
@@ -22055,7 +22055,7 @@
    "group_mean": 0.057866,
    "overall_mean": 0.058186
   },
-  "q": 0.991501,
+  "q": 0.990901,
   "grade": "noise",
   "extra": {}
  },
@@ -22070,7 +22070,7 @@
   "n": 39,
   "effect": 0.192944,
   "effect_label": "Spearman rho",
-  "p": 0.242076,
+  "p": 0.234577,
   "summary_zh": "殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)",
   "chart": {
    "type": "scatter",
@@ -22319,7 +22319,7 @@
    "percentile": 0.641026,
    "rho": 0.192944
   },
-  "q": 0.923474,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {}
  },
@@ -22334,7 +22334,7 @@
   "n": 39,
   "effect": 0.195374,
   "effect_label": "Spearman rho",
-  "p": 0.231877,
+  "p": 0.233977,
   "summary_zh": "殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)",
   "chart": {
    "type": "scatter",
@@ -22583,7 +22583,7 @@
    "percentile": 0.641026,
    "rho": 0.195374
   },
-  "q": 0.918589,
+  "q": 0.872102,
   "grade": "noise",
   "extra": {}
  },
@@ -22830,7 +22830,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 2.916667,
@@ -22848,7 +22848,7 @@
   "n": 37,
   "effect": 0.619962,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0001,
+  "p": 0.0002,
   "summary_zh": "演講字數與年份 rho = +0.62; 1989-2000 平均 762 → 2014-2025 平均 1.16e+03",
   "chart": {
    "type": "scatter",
@@ -23080,7 +23080,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.000533,
   "grade": "significant",
   "extra": {
    "early_mean": 761.666667,
@@ -23098,7 +23098,7 @@
   "n": 37,
   "effect": 0.512091,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0017,
+  "p": 0.0025,
   "summary_zh": "每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37",
   "chart": {
    "type": "scatter",
@@ -23330,7 +23330,7 @@
    ]
   },
   "latest": null,
-  "q": 0.0034,
+  "q": 0.005,
   "grade": "significant",
   "extra": {
    "early_mean": 0.517024,
@@ -23348,7 +23348,7 @@
   "n": 26,
   "effect": -0.243724,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.224078,
+  "p": 0.225477,
   "summary_zh": "體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7",
   "chart": {
    "type": "scatter",
@@ -23514,7 +23514,7 @@
    ]
   },
   "latest": null,
-  "q": 0.256089,
+  "q": 0.257689,
   "grade": "noise",
   "extra": {
    "early_mean": 48.5,
@@ -23532,7 +23532,7 @@
   "n": 38,
   "effect": 0.080948,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.628637,
+  "p": 0.622338,
   "summary_zh": "提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42",
   "chart": {
    "type": "scatter",
@@ -23770,7 +23770,7 @@
    ]
   },
   "latest": null,
-  "q": 0.628637,
+  "q": 0.622338,
   "grade": "noise",
   "extra": {
    "early_mean": 2.333333,
@@ -23788,7 +23788,7 @@
   "n": 32,
   "effect": 0.444247,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.014099,
+  "p": 0.013299,
   "summary_zh": "食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7",
   "chart": {
    "type": "scatter",
@@ -23990,7 +23990,7 @@
    ]
   },
   "latest": null,
-  "q": 0.022558,
+  "q": 0.021278,
   "grade": "significant",
   "extra": {
    "early_mean": 0.1,
@@ -24252,7 +24252,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 0.0,
@@ -24270,7 +24270,7 @@
   "n": 37,
   "effect": 0.230893,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.170983,
+  "p": 0.165983,
   "summary_zh": "turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2",
   "chart": {
    "type": "scatter",
@@ -24502,7 +24502,7 @@
    ]
   },
   "latest": null,
-  "q": 0.227977,
+  "q": 0.221311,
   "grade": "noise",
   "extra": {
    "early_mean": 9.75,

@@ -1,15 +1,15 @@
 {
- "built_at": "2026-12-03T09:40:11+00:00",
+ "built_at": "2026-12-03T16:07:53+00:00",
  "latest_year": 2026,
  "n_resamples": 10000,
  "seed": 20261126,
  "series_through": {
-  "spx": "2026-12-02",
-  "nasdaq": "2026-12-02",
-  "dji": "2026-12-02",
-  "rut": "2026-12-02",
-  "hrl": "2026-12-02",
-  "tsn": "2026-12-02",
+  "spx": "2026-12-03",
+  "nasdaq": "2026-12-01",
+  "dji": "2026-12-03",
+  "rut": "2026-12-03",
+  "hrl": "2026-12-03",
+  "tsn": "2026-12-03",
   "gold": "2026-12-03",
   "oil": "2026-12-01",
   "btc": "2026-12-03",
@@ -26,9 +26,9 @@
   "dji": 0.000422
  },
  "grades": {
-  "noise": 94,
+  "noise": 93,
+  "fragile": 4,
   "weak": 9,
-  "fragile": 3,
   "significant": 5,
   "descriptive": 4
  },
@@ -87,7 +87,7 @@
   },
   {
    "id": "ntf",
-   "title": "National Turkey Federation: The President's Choice",
+   "title": "National Turkey Federation: press releases and The President's Choice",
    "url": "https://www.eatturkey.org/the-national-thanksgiving-turkey/presidents-choice/"
   },
   {
@@ -134,6 +134,21 @@
    "id": "news_2026",
    "title": "Scripps News: Trump pardons Freedom and Feathers",
    "url": "https://www.scrippsnews.com/politics/the-president/trump-offers-thanksgiving-pardons-for-turkeys-freedom-and-feathers-at-the-white-house"
+  },
+  {
+   "id": "govinfo",
+   "title": "GovInfo (US GPO): Compilation of Presidential Documents",
+   "url": "https://www.govinfo.gov/app/collection/cpd"
+  },
+  {
+   "id": "whitehouse",
+   "title": "The White House: Releases",
+   "url": "https://www.whitehouse.gov/releases/"
+  },
+  {
+   "id": "afbf",
+   "title": "American Farm Bureau Federation: Thanksgiving dinner cost survey releases",
+   "url": "https://www.fb.org/"
   }
  ]
 }

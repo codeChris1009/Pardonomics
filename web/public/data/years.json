@@ -23,6 +23,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia",
   "notes": "Sent to a petting zoo; 'pardon' was a joke, not a formal pardon",
+  "field_sources": {},
   "ceremony_date": null,
   "ceremony_type": null,
   "transcript_url": null,
@@ -52,7 +53,7 @@
    "dji": null,
    "rut": 115.970001,
    "hrl": 0.596538,
-   "tsn": 3.050564,
+   "tsn": 3.050563,
    "gold": null,
    "oil": 18.63,
    "btc": null
@@ -87,18 +88,18 @@
     "12m": 0.210744
    },
    "hrl": {
-    "tw": -0.005681,
+    "tw": -0.005682,
     "1m": 0.017242,
-    "3m": 0.151707,
+    "3m": 0.151708,
     "6m": -0.105247,
-    "12m": -0.037994
+    "12m": -0.037993
    },
    "tsn": {
     "tw": 0.0,
     "1m": -0.091666,
     "3m": -0.166019,
     "6m": 0.12659,
-    "12m": 0.077148
+    "12m": 0.077149
    },
    "gold": {
     "tw": null,
@@ -147,6 +148,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia",
   "notes": "Not a formal pardon",
+  "field_sources": {},
   "ceremony_date": null,
   "ceremony_type": null,
   "transcript_url": null,
@@ -175,7 +177,7 @@
    "nasdaq": 367.76,
    "dji": null,
    "rut": 140.410004,
-   "hrl": 0.573873,
+   "hrl": 0.573874,
    "tsn": 3.285909,
    "gold": null,
    "oil": 14.11,
@@ -211,17 +213,17 @@
     "12m": 0.190656
    },
    "hrl": {
-    "tw": 0.098684,
+    "tw": 0.098685,
     "1m": 0.091464,
     "3m": -0.007396,
-    "6m": 0.212987,
-    "12m": 0.613528
+    "6m": 0.212985,
+    "12m": 0.613527
    },
    "tsn": {
     "tw": 0.000621,
     "1m": 0.054917,
     "3m": -0.02265,
-    "6m": 0.101458,
+    "6m": 0.101457,
     "12m": 0.504809
    },
    "gold": {
@@ -271,6 +273,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+ntf+app",
   "notes": "First official pardon on 1989-11-17 at Thanksgiving Day Proclamation signing; turkey name not recorded",
+  "field_sources": {},
   "ceremony_date": "1989-11-17",
   "ceremony_type": "proclamation_signing",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-thanksgiving-day-proclamation-0",
@@ -299,7 +302,7 @@
    "nasdaq": 455.14,
    "dji": null,
    "rut": 167.179993,
-   "hrl": 0.92596,
+   "hrl": 0.925961,
    "tsn": 4.944665,
    "gold": null,
    "oil": 19.8,
@@ -335,18 +338,18 @@
     "12m": -0.258105
    },
    "hrl": {
-    "tw": 0.01938,
+    "tw": 0.019381,
     "1m": 0.034616,
     "3m": -0.104216,
-    "6m": 0.039108,
-    "12m": -0.014643
+    "6m": 0.039107,
+    "12m": -0.014644
    },
    "tsn": {
     "tw": -0.010204,
     "1m": -0.030928,
     "3m": 0.061856,
     "6m": 0.381599,
-    "12m": 0.237504
+    "12m": 0.237503
    },
    "gold": {
     "tw": null,
@@ -395,6 +398,7 @@
   "pair_style": "single",
   "verified_by": "app",
   "notes": "Name not recorded; ceremony transcript exists",
+  "field_sources": {},
   "ceremony_date": "1990-11-14",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-1",
@@ -460,17 +464,17 @@
    },
    "hrl": {
     "tw": 0.015872,
-    "1m": 0.222221,
+    "1m": 0.222222,
     "3m": 0.227678,
-    "6m": 0.263898,
+    "6m": 0.2639,
     "12m": 0.37821
    },
    "tsn": {
     "tw": 0.004167,
-    "1m": 0.020937,
+    "1m": 0.020936,
     "3m": 0.166784,
-    "6m": 0.375247,
-    "12m": 0.27628
+    "6m": 0.375248,
+    "12m": 0.276281
    },
    "gold": {
     "tw": null,
@@ -519,6 +523,7 @@
   "pair_style": "single",
   "verified_by": "app",
   "notes": "Pardon granted at Thanksgiving Day Proclamation signing; name not recorded",
+  "field_sources": {},
   "ceremony_date": "1991-11-25",
   "ceremony_type": "proclamation_signing",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-thanksgiving-day-proclamation",
@@ -548,7 +553,7 @@
    "dji": null,
    "rut": 175.520004,
    "hrl": 1.220711,
-   "tsn": 7.710347,
+   "tsn": 7.710344,
    "gold": null,
    "oil": 21.38,
    "btc": null
@@ -592,7 +597,7 @@
    "tsn": {
     "tw": 0.0,
     "1m": 0.039735,
-    "3m": -0.045821,
+    "3m": -0.04582,
     "6m": -0.012175,
     "12m": 0.247541
    },
@@ -643,6 +648,7 @@
   "pair_style": "single",
   "verified_by": "app",
   "notes": "Name not recorded; ceremony transcript exists",
+  "field_sources": {},
   "ceremony_date": "1992-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-0",
@@ -672,7 +678,7 @@
    "dji": 3266.300049,
    "rut": 211.929993,
    "hrl": 1.386027,
-   "tsn": 9.618974,
+   "tsn": 9.618967,
    "gold": null,
    "oil": 20.29,
    "btc": null
@@ -707,16 +713,16 @@
     "12m": 0.178786
    },
    "hrl": {
-    "tw": -0.010639,
+    "tw": -0.010637,
     "1m": 0.027027,
     "3m": 0.004678,
-    "6m": -0.08306,
+    "6m": -0.083059,
     "12m": -0.023912
    },
    "tsn": {
     "tw": -0.005348,
-    "1m": 0.015957,
-    "3m": 0.053635,
+    "1m": 0.015958,
+    "3m": 0.053636,
     "6m": -0.009917,
     "12m": 0.022806
    },
@@ -767,6 +773,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "Unnamed",
+  "field_sources": {},
   "ceremony_date": "1993-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-the-thanksgiving-turkey-presentation-ceremony",
@@ -796,7 +803,7 @@
    "dji": 3687.580078,
    "rut": 249.820007,
    "hrl": 1.352884,
-   "tsn": 9.838347,
+   "tsn": 9.838342,
    "gold": null,
    "oil": 15.73,
    "btc": null
@@ -835,14 +842,14 @@
     "1m": 0.00565,
     "3m": -0.050947,
     "6m": -0.073383,
-    "12m": 0.133311
+    "12m": 0.13331
    },
    "tsn": {
     "tw": 0.000295,
-    "1m": -0.010417,
-    "3m": -0.088,
-    "6m": -0.103092,
-    "12m": -0.055369
+    "1m": -0.010416,
+    "3m": -0.087999,
+    "6m": -0.103091,
+    "12m": -0.055368
    },
    "gold": {
     "tw": null,
@@ -891,6 +898,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "1994-11-23",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-the-thanksgiving-turkey-presentation-ceremony-0",
@@ -958,7 +966,7 @@
     "tw": 0.005181,
     "1m": 0.071429,
     "3m": 0.103116,
-    "6m": 0.010731,
+    "6m": 0.01073,
     "12m": 0.001931
    },
    "tsn": {
@@ -1015,6 +1023,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "Unnamed",
+  "field_sources": {},
   "ceremony_date": "1995-11-22",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-6",
@@ -1044,7 +1053,7 @@
    "dji": 5041.609863,
    "rut": 301.23999,
    "hrl": 1.536199,
-   "tsn": 9.376084,
+   "tsn": 9.376085,
    "gold": null,
    "oil": 17.93,
    "btc": null
@@ -1079,17 +1088,17 @@
     "12m": 0.152503
    },
    "hrl": {
-    "tw": -0.005209,
-    "1m": 0.015624,
+    "tw": -0.005208,
+    "1m": 0.015625,
     "3m": 0.058339,
     "6m": 0.037882,
     "12m": 0.099287
    },
    "tsn": {
     "tw": 0.021739,
-    "1m": 0.144281,
+    "1m": 0.14428,
     "3m": 0.012248,
-    "6m": 0.057595,
+    "6m": 0.057594,
     "12m": 0.424595
    },
    "gold": {
@@ -1139,6 +1148,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "1996-11-27",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-5",
@@ -1205,13 +1215,13 @@
    "hrl": {
     "tw": 0.019608,
     "1m": 0.047847,
-    "3m": 0.015425,
+    "3m": 0.015426,
     "6m": -0.051158,
     "12m": 0.213311
    },
    "tsn": {
-    "tw": -0.015037,
-    "1m": -0.018726,
+    "tw": -0.015038,
+    "1m": -0.018727,
     "3m": -0.026945,
     "6m": -0.104556,
     "12m": -0.155905
@@ -1263,6 +1273,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "Unnamed",
+  "field_sources": {},
   "ceremony_date": "1997-11-26",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters-0",
@@ -1292,7 +1303,7 @@
    "dji": 7794.799805,
    "rut": 428.160004,
    "hrl": 2.078786,
-   "tsn": 11.678396,
+   "tsn": 11.678395,
    "gold": null,
    "oil": 19.35,
    "btc": null
@@ -1331,12 +1342,12 @@
     "1m": 0.008065,
     "3m": 0.189324,
     "6m": 0.107403,
-    "12m": 0.038157
+    "12m": 0.038156
    },
    "tsn": {
-    "tw": -0.012261,
+    "tw": -0.012262,
     "1m": 0.063545,
-    "3m": 0.004688,
+    "3m": 0.004689,
     "6m": 0.1286,
     "12m": 0.232206
    },
@@ -1387,6 +1398,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "Unnamed",
+  "field_sources": {},
   "ceremony_date": "1998-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-4",
@@ -1415,8 +1427,8 @@
    "nasdaq": 1985.21,
    "dji": 9314.280273,
    "rut": 399.320007,
-   "hrl": 2.158106,
-   "tsn": 14.390191,
+   "hrl": 2.158105,
+   "tsn": 14.390194,
    "gold": null,
    "oil": 10.86,
    "btc": null
@@ -1452,15 +1464,15 @@
    },
    "hrl": {
     "tw": -0.013807,
-    "1m": 0.01188,
+    "1m": 0.011881,
     "3m": 0.172358,
     "6m": 0.251926,
-    "12m": 0.3888
+    "12m": 0.388801
    },
    "tsn": {
     "tw": -0.007298,
-    "1m": -0.097108,
-    "3m": -0.097108,
+    "1m": -0.097109,
+    "3m": -0.097109,
     "6m": -0.011353,
     "12m": -0.232615
    },
@@ -1511,6 +1523,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "1999-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters",
@@ -1540,7 +1553,7 @@
    "dji": 11008.169922,
    "rut": 455.929993,
    "hrl": 2.997177,
-   "tsn": 11.042813,
+   "tsn": 11.042812,
    "gold": null,
    "oil": 27.22,
    "btc": null
@@ -1575,7 +1588,7 @@
     "12m": 0.004321
    },
    "hrl": {
-    "tw": 0.05255,
+    "tw": 0.052551,
     "1m": -0.043541,
     "3m": -0.174971,
     "6m": -0.173461,
@@ -1583,7 +1596,7 @@
    },
    "tsn": {
     "tw": 0.0,
-    "1m": -0.029941,
+    "1m": -0.029942,
     "3m": -0.430851,
     "6m": -0.432355,
     "12m": -0.224707
@@ -1635,6 +1648,7 @@
   "pair_style": "single",
   "verified_by": "wikipedia+app",
   "notes": "Alternate unnamed; Kidwell Farm petting zoo at Frying Pan Farm Park",
+  "field_sources": {},
   "ceremony_date": "2000-11-22",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-2",
@@ -1664,7 +1678,7 @@
    "dji": 10399.320312,
    "rut": 457.899994,
    "hrl": 2.557195,
-   "tsn": 8.561416,
+   "tsn": 8.561415,
    "gold": 266.299988,
    "oil": 36.06,
    "btc": null
@@ -1699,17 +1713,17 @@
     "12m": -0.012208
    },
    "hrl": {
-    "tw": -0.040133,
+    "tw": -0.040134,
     "1m": -0.010417,
     "3m": 0.169955,
     "6m": 0.251868,
-    "12m": 0.416345
+    "12m": 0.416344
    },
    "tsn": {
     "tw": 0.0,
     "1m": -0.048543,
     "3m": -0.046856,
-    "6m": -0.032577,
+    "6m": -0.032576,
     "12m": -0.112131
    },
    "gold": {
@@ -1759,6 +1773,7 @@
   "pair_style": "theme",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2001-11-19",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-7",
@@ -1787,8 +1802,8 @@
    "nasdaq": 1875.05,
    "dji": 9834.679688,
    "rut": 452.309998,
-   "hrl": 3.621869,
-   "tsn": 7.601414,
+   "hrl": 3.621868,
+   "tsn": 7.601416,
    "gold": 272.899994,
    "oil": 18.38,
    "btc": null
@@ -1823,18 +1838,18 @@
     "12m": -0.12078
    },
    "hrl": {
-    "tw": -0.029996,
-    "1m": 0.080413,
+    "tw": -0.029997,
+    "1m": 0.080414,
     "3m": 0.070839,
     "6m": 0.002156,
-    "12m": -0.072923
+    "12m": -0.072924
    },
    "tsn": {
     "tw": 0.005133,
     "1m": -0.056484,
-    "3m": 0.095917,
+    "3m": 0.095916,
     "6m": 0.190386,
-    "12m": 0.054103
+    "12m": 0.054104
    },
    "gold": {
     "tw": -0.000366,
@@ -1883,6 +1898,7 @@
   "pair_style": "none",
   "verified_by": "wikipedia+app",
   "notes": "First female turkey pardoned",
+  "field_sources": {},
   "ceremony_date": "2002-11-26",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-9",
@@ -1911,8 +1927,8 @@
    "nasdaq": 1487.94,
    "dji": 8931.679688,
    "rut": 410.23999,
-   "hrl": 3.299148,
-   "tsn": 7.920949,
+   "hrl": 3.29915,
+   "tsn": 7.920954,
    "gold": 316.799988,
    "oil": 26.87,
    "btc": null
@@ -1948,17 +1964,17 @@
    },
    "hrl": {
     "tw": -0.004454,
-    "1m": 0.005329,
+    "1m": 0.005328,
     "3m": -0.064161,
-    "6m": 0.053193,
+    "6m": 0.053192,
     "12m": 0.198141
    },
    "tsn": {
     "tw": -0.010067,
-    "1m": -0.068219,
+    "1m": -0.06822,
     "3m": -0.235533,
     "6m": -0.223004,
-    "12m": 0.163982
+    "12m": 0.163981
    },
    "gold": {
     "tw": -0.002833,
@@ -2007,6 +2023,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2003-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-8",
@@ -2035,8 +2052,8 @@
    "nasdaq": 1930.63,
    "dji": 9779.570312,
    "rut": 545.309998,
-   "hrl": 3.952846,
-   "tsn": 9.219838,
+   "hrl": 3.952847,
+   "tsn": 9.219843,
    "gold": 396.799988,
    "oil": 30.33,
    "btc": null
@@ -2074,12 +2091,12 @@
     "tw": -0.006301,
     "1m": -0.013208,
     "3m": 0.058234,
-    "6m": 0.171091,
+    "6m": 0.17109,
     "12m": 0.181618
    },
    "tsn": {
-    "tw": 0.000734,
-    "1m": -0.086357,
+    "tw": 0.000733,
+    "1m": -0.086358,
     "3m": 0.124093,
     "6m": 0.447133,
     "12m": 0.216581
@@ -2131,6 +2148,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2004-11-17",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-3",
@@ -2160,7 +2178,7 @@
    "dji": 10520.30957,
    "rut": 629.5,
    "hrl": 4.670753,
-   "tsn": 11.216676,
+   "tsn": 11.216681,
    "gold": 449.299988,
    "oil": 49.14,
    "btc": null
@@ -2196,16 +2214,16 @@
    },
    "hrl": {
     "tw": 0.014191,
-    "1m": -0.018501,
+    "1m": -0.0185,
     "3m": 0.018236,
     "6m": 0.072143,
     "12m": 0.080783
    },
    "tsn": {
     "tw": 0.035382,
-    "1m": 0.064415,
-    "3m": 0.009629,
-    "6m": 0.131471,
+    "1m": 0.064414,
+    "3m": 0.009628,
+    "6m": 0.13147,
     "12m": 0.000678
    },
    "gold": {
@@ -2255,6 +2273,7 @@
   "pair_style": "theme",
   "verified_by": "wikipedia+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2005-11-22",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-13",
@@ -2283,8 +2302,8 @@
    "nasdaq": 2259.98,
    "dji": 10916.089844,
    "rut": 683.140015,
-   "hrl": 5.048072,
-   "tsn": 11.224281,
+   "hrl": 5.048071,
+   "tsn": 11.224282,
    "gold": 492.100006,
    "oil": 58.35,
    "btc": null
@@ -2319,8 +2338,8 @@
     "12m": 0.160684
    },
    "hrl": {
-    "tw": -0.068533,
-    "1m": -0.00061,
+    "tw": -0.068532,
+    "1m": -0.000611,
     "3m": 0.064636,
     "6m": 0.043479,
     "12m": 0.175422
@@ -2379,6 +2398,7 @@
   "pair_style": "rhyme",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2006-11-22",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony",
@@ -2407,8 +2427,8 @@
    "nasdaq": 2465.98,
    "dji": 12326.950195,
    "rut": 792.909973,
-   "hrl": 5.933613,
-   "tsn": 10.702293,
+   "hrl": 5.933612,
+   "tsn": 10.702291,
    "gold": 628.700012,
    "oil": 57.28,
    "btc": null
@@ -2444,7 +2464,7 @@
    },
    "hrl": {
     "tw": 0.035432,
-    "1m": 0.002112,
+    "1m": 0.002113,
     "3m": 0.008007,
     "6m": 0.04691,
     "12m": -0.002735
@@ -2452,8 +2472,8 @@
    "tsn": {
     "tw": 0.007097,
     "1m": 0.072086,
-    "3m": 0.218806,
-    "6m": 0.418779,
+    "3m": 0.218807,
+    "6m": 0.41878,
     "12m": -0.049775
    },
    "gold": {
@@ -2503,6 +2523,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "May+Flower = Mayflower",
+  "field_sources": {},
   "ceremony_date": "2007-11-20",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-15",
@@ -2532,7 +2553,7 @@
    "dji": 12799.040039,
    "rut": 740.299988,
    "hrl": 5.917384,
-   "tsn": 10.169588,
+   "tsn": 10.169582,
    "gold": 797.599976,
    "oil": 98.57,
    "btc": null
@@ -2574,10 +2595,10 @@
     "12m": -0.267212
    },
    "tsn": {
-    "tw": -0.011334,
-    "1m": 0.047929,
-    "3m": 0.016505,
-    "6m": 0.231032,
+    "tw": -0.011333,
+    "1m": 0.04793,
+    "3m": 0.016506,
+    "6m": 0.231033,
     "12m": -0.697113
    },
    "gold": {
@@ -2627,6 +2648,7 @@
   "pair_style": "alliteration",
   "verified_by": "wikipedia+ntf+app",
   "notes": "Pecan fell ill; alternate Pumpkin presented. State from NTF only",
+  "field_sources": {},
   "ceremony_date": "2008-11-26",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-14",
@@ -2655,8 +2677,8 @@
    "nasdaq": 1532.1,
    "dji": 8726.610352,
    "rut": 468.859985,
-   "hrl": 4.276075,
-   "tsn": 4.945926,
+   "hrl": 4.276077,
+   "tsn": 4.945927,
    "gold": 808.5,
    "oil": 54.2,
    "btc": null
@@ -2692,16 +2714,16 @@
    },
    "hrl": {
     "tw": -0.070028,
-    "1m": 0.162994,
-    "3m": 0.253941,
+    "1m": 0.162993,
+    "3m": 0.25394,
     "6m": 0.318127,
     "12m": 0.480852
    },
    "tsn": {
-    "tw": 0.077046,
+    "tw": 0.077047,
     "1m": 0.168091,
     "3m": 0.106538,
-    "6m": 0.959703,
+    "6m": 0.959702,
     "12m": 0.789047
    },
    "gold": {
@@ -2751,6 +2773,7 @@
   "pair_style": "alliteration",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2009-11-25",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-12",
@@ -2815,18 +2838,18 @@
     "12m": 0.243739
    },
    "hrl": {
-    "tw": -0.01804,
+    "tw": -0.018039,
     "1m": 0.017852,
     "3m": 0.093595,
     "6m": 0.052142,
-    "12m": 0.311977
+    "12m": 0.311976
    },
    "tsn": {
     "tw": -0.003257,
-    "1m": 0.004847,
+    "1m": 0.004846,
     "3m": 0.346527,
     "6m": 0.354624,
-    "12m": 0.330232
+    "12m": 0.330231
    },
    "gold": {
     "tw": 0.007465,
@@ -2875,6 +2898,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2010-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-11",
@@ -2903,8 +2927,8 @@
    "nasdaq": 2543.12,
    "dji": 11187.280273,
    "rut": 736.530029,
-   "hrl": 8.307747,
-   "tsn": 11.770553,
+   "hrl": 8.307741,
+   "tsn": 11.770546,
    "gold": 1372.900024,
    "oil": 83.21,
    "btc": null
@@ -2939,18 +2963,18 @@
     "12m": -0.084436
    },
    "hrl": {
-    "tw": 0.008138,
-    "1m": 0.057778,
+    "tw": 0.008139,
+    "1m": 0.057779,
     "3m": 0.097792,
-    "6m": 0.178636,
+    "6m": 0.178637,
     "12m": 0.175188
    },
    "tsn": {
-    "tw": -0.000617,
-    "1m": 0.071149,
-    "3m": 0.133076,
-    "6m": 0.124499,
-    "12m": 0.183214
+    "tw": -0.000618,
+    "1m": 0.07115,
+    "3m": 0.133077,
+    "6m": 0.1245,
+    "12m": 0.183215
    },
    "gold": {
     "tw": -0.011034,
@@ -2999,6 +3023,7 @@
   "pair_style": "theme",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2011-11-23",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-10",
@@ -3027,8 +3052,8 @@
    "nasdaq": 2460.08,
    "dji": 11257.549805,
    "rut": 674.340027,
-   "hrl": 9.763163,
-   "tsn": 13.927084,
+   "hrl": 9.763162,
+   "tsn": 13.927083,
    "gold": 1695.699951,
    "oil": 96.16,
    "btc": null
@@ -3063,11 +3088,11 @@
     "12m": 0.183943
    },
    "hrl": {
-    "tw": -0.00451,
+    "tw": -0.004511,
     "1m": 0.042816,
-    "3m": 0.032897,
-    "6m": 0.055207,
-    "12m": 0.099725
+    "3m": 0.032898,
+    "6m": 0.055208,
+    "12m": 0.099724
    },
    "tsn": {
     "tw": -0.005682,
@@ -3123,6 +3148,7 @@
   "pair_style": "rhyme",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2012-11-21",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-20",
@@ -3151,7 +3177,7 @@
    "nasdaq": 2926.55,
    "dji": 12836.889648,
    "rut": 798.380005,
-   "hrl": 10.736791,
+   "hrl": 10.736788,
    "tsn": 13.917607,
    "gold": 1727.900024,
    "oil": 87.08,
@@ -3196,7 +3222,7 @@
    "tsn": {
     "tw": 0.009439,
     "1m": 0.033388,
-    "3m": 0.250468,
+    "3m": 0.250469,
     "6m": 0.346356,
     "12m": 0.676557
    },
@@ -3247,6 +3273,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2013-11-27",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-19",
@@ -3275,8 +3302,8 @@
    "nasdaq": 4044.75,
    "dji": 16097.330078,
    "rut": 1141.329956,
-   "hrl": 16.158411,
-   "tsn": 23.575424,
+   "hrl": 16.158415,
+   "tsn": 23.575428,
    "gold": 1237.800049,
    "oil": 92.05,
    "btc": null
@@ -3313,9 +3340,9 @@
    "hrl": {
     "tw": 0.001557,
     "1m": -0.004664,
-    "3m": 0.047798,
-    "6m": 0.068594,
-    "12m": 0.190414
+    "3m": 0.047797,
+    "6m": 0.068593,
+    "12m": 0.190413
    },
    "tsn": {
     "tw": 0.0,
@@ -3371,6 +3398,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2014-11-26",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-18",
@@ -3399,8 +3427,8 @@
    "nasdaq": 4787.32,
    "dji": 17827.75,
    "rut": 1190.619995,
-   "hrl": 19.235201,
-   "tsn": 31.594154,
+   "hrl": 19.235195,
+   "tsn": 31.594151,
    "gold": 1196.599976,
    "oil": 73.7,
    "btc": 368.369995
@@ -3435,10 +3463,10 @@
     "12m": 0.006215
    },
    "hrl": {
-    "tw": 0.034294,
+    "tw": 0.034295,
     "1m": 0.005311,
-    "3m": 0.115718,
-    "6m": 0.118665,
+    "3m": 0.115719,
+    "6m": 0.118666,
     "12m": 0.419741
    },
    "tsn": {
@@ -3495,6 +3523,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2015-11-25",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-17",
@@ -3523,8 +3552,8 @@
    "nasdaq": 5116.14,
    "dji": 17813.390625,
    "rut": 1198.02002,
-   "hrl": 27.308998,
-   "tsn": 37.704369,
+   "hrl": 27.308994,
+   "tsn": 37.70435,
    "gold": 1070.5,
    "oil": 41.22,
    "btc": 328.205994
@@ -3559,7 +3588,7 @@
     "12m": 0.120257
    },
    "hrl": {
-    "tw": 0.051739,
+    "tw": 0.051738,
     "1m": 0.085248,
     "3m": 0.19299,
     "6m": -0.051927,
@@ -3567,9 +3596,9 @@
    },
    "tsn": {
     "tw": 0.032849,
-    "1m": 0.085311,
-    "3m": 0.315492,
-    "6m": 0.306367,
+    "1m": 0.085312,
+    "3m": 0.315493,
+    "6m": 0.306368,
     "12m": 0.188025
    },
    "gold": {
@@ -3619,6 +3648,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "NTF lists order as 'Tot and Tater'",
+  "field_sources": {},
   "ceremony_date": "2016-11-23",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-16",
@@ -3647,8 +3677,8 @@
    "nasdaq": 5380.68,
    "dji": 19083.179688,
    "rut": 1342.089966,
-   "hrl": 26.56089,
-   "tsn": 44.79372,
+   "hrl": 26.560894,
+   "tsn": 44.793697,
    "gold": 1189.099976,
    "oil": 46.72,
    "btc": 744.593994
@@ -3687,14 +3717,14 @@
     "1m": 0.002271,
     "3m": 0.063914,
     "6m": 0.014757,
-    "12m": -0.006975
+    "12m": -0.006976
    },
    "tsn": {
     "tw": 0.011703,
-    "1m": 0.070442,
-    "3m": 0.081908,
+    "1m": 0.070443,
+    "3m": 0.081909,
     "6m": 0.003538,
-    "12m": 0.37793
+    "12m": 0.377931
    },
    "gold": {
     "tw": -0.027085,
@@ -3743,6 +3773,7 @@
   "pair_style": "theme",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2017-11-21",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-21",
@@ -3771,7 +3802,7 @@
    "nasdaq": 6867.36,
    "dji": 23526.179688,
    "rut": 1516.76001,
-   "hrl": 26.37562,
+   "hrl": 26.375614,
    "tsn": 61.722603,
    "gold": 1291.599976,
    "oil": 57.88,
@@ -3811,7 +3842,7 @@
     "1m": 0.071783,
     "3m": -0.041303,
     "6m": 0.056471,
-    "12m": 0.352833
+    "12m": 0.352834
    },
    "tsn": {
     "tw": 0.017835,
@@ -3867,6 +3898,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2018-11-20",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-22",
@@ -3896,7 +3928,7 @@
    "dji": 24464.689453,
    "rut": 1488.280029,
    "hrl": 35.68182,
-   "tsn": 46.432392,
+   "tsn": 46.4324,
    "gold": 1225.800049,
    "oil": 54.41,
    "btc": 4602.169922
@@ -3933,16 +3965,16 @@
    "hrl": {
     "tw": 0.016018,
     "1m": -0.063614,
-    "3m": -0.045995,
-    "6m": -0.122074,
-    "12m": -0.040471
+    "3m": -0.045996,
+    "6m": -0.122073,
+    "12m": -0.04047
    },
    "tsn": {
     "tw": 0.00119,
     "1m": -0.116065,
     "3m": 0.086764,
-    "6m": 0.397027,
-    "12m": 0.535891
+    "6m": 0.397026,
+    "12m": 0.53589
    },
    "gold": {
     "tw": 0.001641,
@@ -3991,6 +4023,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2019-11-26",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-23",
@@ -4019,8 +4052,8 @@
    "nasdaq": 8705.18,
    "dji": 28164.0,
    "rut": 1634.099976,
-   "hrl": 35.968884,
-   "tsn": 72.913139,
+   "hrl": 35.968876,
+   "tsn": 72.913132,
    "gold": 1453.400024,
    "oil": 58.12,
    "btc": 7531.663574
@@ -4064,7 +4097,7 @@
    "tsn": {
     "tw": 0.006832,
     "1m": 0.014763,
-    "3m": -0.210901,
+    "3m": -0.2109,
     "6m": -0.299335,
     "12m": -0.264593
    },
@@ -4115,6 +4148,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2020-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-24",
@@ -4143,8 +4177,8 @@
    "nasdaq": 12094.4,
    "dji": 29872.470703,
    "rut": 1845.02002,
-   "hrl": 38.314079,
-   "tsn": 53.620823,
+   "hrl": 38.314075,
+   "tsn": 53.620815,
    "gold": 1805.5,
    "oil": 45.58,
    "btc": 18732.121094
@@ -4190,7 +4224,7 @@
     "1m": 0.003795,
     "3m": 0.067006,
     "6m": 0.241333,
-    "12m": 0.312876
+    "12m": 0.312877
    },
    "gold": {
     "tw": -0.012579,
@@ -4239,6 +4273,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2021-11-19",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-25",
@@ -4267,8 +4302,8 @@
    "nasdaq": 15845.23,
    "dji": 35804.378906,
    "rut": 2331.459961,
-   "hrl": 35.862522,
-   "tsn": 70.397514,
+   "hrl": 35.862511,
+   "tsn": 70.397537,
    "gold": 1784.300049,
    "oil": 78.32,
    "btc": 56280.425781
@@ -4303,11 +4338,11 @@
     "12m": -0.200707
    },
    "hrl": {
-    "tw": -0.010174,
-    "1m": 0.112482,
-    "3m": 0.116716,
+    "tw": -0.010173,
+    "1m": 0.112483,
+    "3m": 0.116717,
     "6m": 0.151641,
-    "12m": 0.169209
+    "12m": 0.16921
    },
    "tsn": {
     "tw": -0.022826,
@@ -4363,6 +4398,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2022-11-21",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-26",
@@ -4392,7 +4428,7 @@
    "dji": 34194.058594,
    "rut": 1863.52002,
    "hrl": 41.930801,
-   "tsn": 58.024231,
+   "tsn": 58.024223,
    "gold": 1745.599976,
    "oil": 77.93,
    "btc": 16610.707031
@@ -4427,8 +4463,8 @@
     "12m": -0.036479
    },
    "hrl": {
-    "tw": 0.002434,
-    "1m": -0.071618,
+    "tw": 0.002435,
+    "1m": -0.071617,
     "3m": -0.070601,
     "6m": -0.198555,
     "12m": -0.317967
@@ -4437,7 +4473,7 @@
     "tw": 0.000149,
     "1m": -0.079589,
     "3m": -0.073738,
-    "6m": -0.217094,
+    "6m": -0.217093,
     "12m": -0.260714
    },
    "gold": {
@@ -4487,6 +4523,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "",
+  "field_sources": {},
   "ceremony_date": "2023-11-20",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters-1",
@@ -4551,7 +4588,7 @@
     "12m": 0.316607
    },
    "hrl": {
-    "tw": 0.00832,
+    "tw": 0.008321,
     "1m": -0.025468,
     "3m": -0.079248,
     "6m": 0.107117,
@@ -4611,6 +4648,7 @@
   "pair_style": "phrase",
   "verified_by": "wikipedia+ntf+app",
   "notes": "Named after Delaware state flower",
+  "field_sources": {},
   "ceremony_date": "2024-11-25",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-27",
@@ -4639,7 +4677,7 @@
    "nasdaq": 19060.48,
    "dji": 44722.058594,
    "rut": 2426.189941,
-   "hrl": 29.018448,
+   "hrl": 29.018446,
    "tsn": 59.68594,
    "gold": 2639.899902,
    "oil": 69.03,
@@ -4677,12 +4715,12 @@
    "hrl": {
     "tw": 0.025617,
     "1m": -0.002193,
-    "3m": -0.091167,
+    "3m": -0.091166,
     "6m": -0.040547,
     "12m": -0.241593
    },
    "tsn": {
-    "tw": 0.018717,
+    "tw": 0.018716,
     "1m": -0.09351,
     "3m": -0.057076,
     "6m": -0.127168,
@@ -4735,6 +4773,7 @@
   "pair_style": "theme",
   "verified_by": "wikipedia+news+app",
   "notes": "Ceremony Nov 25 2025; news cites Nahunta, NC (in Wayne County)",
+  "field_sources": {},
   "ceremony_date": "2025-11-25",
   "ceremony_type": "turkey_presentation",
   "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-28",
@@ -4809,7 +4848,7 @@
     "tw": 0.015926,
     "1m": 0.020187,
     "3m": 0.090743,
-    "6m": 0.159446,
+    "6m": 0.159445,
     "12m": 0.135445
    },
    "gold": {
@@ -4859,6 +4898,7 @@
   "pair_style": "alliteration",
   "verified_by": "wikipedia+news",
   "notes": "Ceremony Nov 24 2026; weights conflict across outlets; transcript not yet on APP",
+  "field_sources": {},
   "ceremony_date": "2026-11-24",
   "ceremony_type": "turkey_presentation",
   "transcript_url": null,
