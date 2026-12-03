@@ -1,6 +1,6 @@
 id,title,url
 wikipedia,Wikipedia: National Thanksgiving Turkey Presentation,https://en.wikipedia.org/wiki/National_Thanksgiving_Turkey_Presentation
-ntf,National Turkey Federation: The President's Choice,https://www.eatturkey.org/the-national-thanksgiving-turkey/presidents-choice/
+ntf,National Turkey Federation: press releases and The President's Choice,https://www.eatturkey.org/the-national-thanksgiving-turkey/presidents-choice/
 app,The American Presidency Project (UCSB),https://www.presidency.ucsb.edu/
 afbf_yoy_pdf_2024,AFBF Thanksgiving Dinner Cost Survey: Year Over Year Price Comparison 2024,https://www.fb.org/imgz/Year-Over-Year-Price-Comparison-2024.pdf
 afbf_release_2025,AFBF: Cost of Thanksgiving Dinner Declines (2025),https://www.fb.org/news-release/cost-of-thanksgiving-dinner-declines
@@ -10,3 +10,6 @@ fred,Federal Reserve Economic Data (FRED),https://fred.stlouisfed.org/
 yahoo,Yahoo Finance chart API (unofficial),https://finance.yahoo.com/
 news_2025,CBS News: Trump pardons Gobble and Waddle,https://www.cbsnews.com/news/trump-turkey-pardon-gobble-waddle
 news_2026,Scripps News: Trump pardons Freedom and Feathers,https://www.scrippsnews.com/politics/the-president/trump-offers-thanksgiving-pardons-for-turkeys-freedom-and-feathers-at-the-white-house
+govinfo,GovInfo (US GPO): Compilation of Presidential Documents,https://www.govinfo.gov/app/collection/cpd
+whitehouse,The White House: Releases,https://www.whitehouse.gov/releases/
+afbf,American Farm Bureau Federation: Thanksgiving dinner cost survey releases,https://www.fb.org/

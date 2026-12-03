@@ -41,6 +41,8 @@ class Turkey:
     pair_style: str
     verified_by: str
     notes: str
+    field_sources: dict[str, str]
+    """Which official source filled each auto-managed field; empty for hand-curated rows."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -81,6 +83,10 @@ def _rows(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
+def _field_sources(s: str) -> dict[str, str]:
+    return dict(p.split("=", 1) for p in s.split(";") if "=" in p)
+
+
 def _opt_float(s: str) -> float | None:
     return float(s) if s.strip() else None
 
@@ -113,6 +119,7 @@ def load_turkeys(directory: Path = CURATED_DIR) -> list[Turkey]:
             pair_style=r["pair_style"],
             verified_by=r["verified_by"],
             notes=r["notes"],
+            field_sources=_field_sources(r.get("field_sources", "")),
         )
         if r["official_pardon"] not in ("true", "false"):
             raise CuratedDataError(f"turkeys {t.year}: official_pardon must be true/false")

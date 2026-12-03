@@ -74,3 +74,37 @@ def term_on(terms: list[Term], day: dt.date) -> Term:
     if len(matches) != 1:
         raise ValueError(f"{day}: expected exactly one president, got {[t.label for t in matches]}")
     return matches[0]
+
+
+ENTITY_URL = "https://www.wikidata.org/wiki/Special:EntityData/{qid}.json"
+"""Entity JSON; unlike the query service it is not rate limited during WDQS outages."""
+PARTY_CODES: dict[str, str] = {"Q29468": "R", "Q29552": "D"}
+"""Republican Party and Democratic Party (United States)."""
+
+
+def parse_party(raw: bytes, qid: str) -> str:
+    """Code of the one current member-of-political-party (P102) claim of `qid`.
+
+    Current means no end time (P582) and not deprecated; a preferred-rank claim wins over normal.
+    """
+    claims = json.loads(raw)["entities"][qid]["claims"].get("P102", [])
+    current = [
+        c for c in claims if c["rank"] != "deprecated" and "P582" not in c.get("qualifiers", {})
+    ]
+    preferred = [c for c in current if c["rank"] == "preferred"] or current
+    parties = {PARTY_CODES.get(c["mainsnak"]["datavalue"]["value"]["id"], "?") for c in preferred}
+    if len(parties) != 1 or parties == {"?"}:
+        raise ValueError(f"{qid}: expected one current R/D party, got {sorted(parties)}")
+    return parties.pop()
+
+
+def load_party(qid: str, *, offline: bool = False) -> str:
+    """Party code of a president who is not yet in data/curated/presidents.csv."""
+    raw = fetch(
+        ENTITY_URL.format(qid=qid),
+        f"wikidata/entity_{qid}.json",
+        accept="application/json",
+        user_agent=WIKIMEDIA_USER_AGENT,
+        offline=offline,
+    )
+    return parse_party(raw, qid)

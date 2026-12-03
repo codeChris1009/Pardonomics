@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 from pardonomics import http
-from pardonomics.sources import transcripts, wikidata, wikipedia
+from pardonomics.sources import transcripts, wikidata
 from pardonomics.sources.markets import parse_fred
 
 TRANSCRIPT_HTML = """<html><head><title>Remarks at the Thanksgiving Turkey Presentation Ceremony |
@@ -27,22 +27,6 @@ def test_transcript_counts_annotations_and_words() -> None:
     assert (t.laughter, t.applause, t.gobble_annotations) == (2, 1, 1)
     assert t.turkey_mentions == 2  # annotations are excluded from spoken text
     assert t.words == 10
-
-
-def test_wikipedia_bullets_and_candidate() -> None:
-    wikitext = (
-        "==List of turkeys pardoned==\n"
-        "*2026: Freedom and Feathers, {{convert|42|lb|kg|adj=on}} and {{convert|40|lb|kg|adj=on}} "
-        "turkeys raised by Scott of Deans Gap Farm in "
-        "[[Pendleton County, West Virginia]].<ref>x</ref>\n"
-        "==State ceremonies==\n* 1999: ignored\n"
-    )
-    bullets = wikipedia.list_bullets(wikitext)
-    assert list(bullets) == [2026]
-    c = wikipedia.candidate(2026, bullets[2026])
-    assert (c.pardoned_name, c.alternate_name) == ("Freedom", "Feathers")
-    assert (c.pardoned_weight_lb, c.alternate_weight_lb) == ("42", "40")
-    assert c.origin == "Pendleton County, West Virginia"
 
 
 def _terms_json(rows: list[tuple[str, str, str, str | None]]) -> bytes:

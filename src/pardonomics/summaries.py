@@ -42,6 +42,7 @@ def year_row(r: YearRecord) -> Json:
         "pair_style": t.pair_style,
         "verified_by": t.verified_by,
         "notes": t.notes,
+        "field_sources": t.field_sources,
         "ceremony_date": c.date.isoformat() if c else None,
         "ceremony_type": c.event_type if c else None,
         "transcript_url": c.transcript_url if c and c.transcript_url else None,

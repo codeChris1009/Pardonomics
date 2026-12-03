@@ -141,8 +141,6 @@ MACRO: tuple[MacroSpec, ...] = (
 MACRO_MONTH = 10
 """Monthly series use the October reading, already published by Thanksgiving."""
 
-WIKIPEDIA_PAGE = "National_Thanksgiving_Turkey_Presentation"
-"""Wikipedia article holding the list of pardoned turkeys."""
 APP_DOC_BASE = "https://www.presidency.ucsb.edu/documents/"
 """American Presidency Project document URL prefix."""
 APP_SLUG_PREFIXES: tuple[str, ...] = (
