@@ -1,0 +1,41 @@
+year,president,official_pardon,pardoned_name,alternate_name,pardoned_weight_lb,alternate_weight_lb,origin,state,producer,destination,name_theme,pair_style,verified_by,notes
+1987,Ronald Reagan,false,Charlie,,,,,,,petting zoo,human,single,wikipedia,"Sent to a petting zoo; 'pardon' was a joke, not a formal pardon"
+1988,Ronald Reagan,false,Woody,,,,"Story City, IA",IA,National Turkey Federation,,human,single,wikipedia,Not a formal pardon
+1989,George H. W. Bush,true,,,,,,,,children's farm,unnamed,single,wikipedia+ntf+app,"First official pardon on 1989-11-17 at Thanksgiving Day Proclamation signing; turkey name not recorded"
+1990,George H. W. Bush,true,,,,,,,,Frying Pan Farm Park,unnamed,single,app,Name not recorded; ceremony transcript exists
+1991,George H. W. Bush,true,,,,,,,,Frying Pan Farm Park,unnamed,single,app,Pardon granted at Thanksgiving Day Proclamation signing; name not recorded
+1992,George H. W. Bush,true,,,,,,,,Frying Pan Farm Park,unnamed,single,app,Name not recorded; ceremony transcript exists
+1993,Bill Clinton,true,,,,,"Willmar, MN",MN,Jennie-O,Frying Pan Farm Park,unnamed,single,wikipedia+app,Unnamed
+1994,Bill Clinton,true,Tom,,50,,"Harrisonburg, VA",VA,,Frying Pan Farm Park,human,single,wikipedia+app,
+1995,Bill Clinton,true,,,75,,"Fresno, CA",CA,CSU Fresno,Frying Pan Farm Park,unnamed,single,wikipedia+app,Unnamed
+1996,Bill Clinton,true,Carl,,35,,,,,Frying Pan Farm Park,human,single,wikipedia+app,
+1997,Bill Clinton,true,,,60,,"Raeford, NC",NC,,Frying Pan Farm Park,unnamed,single,wikipedia+app,Unnamed
+1998,Bill Clinton,true,,,45,,,,,Frying Pan Farm Park,unnamed,single,wikipedia+app,Unnamed
+1999,Bill Clinton,true,Harry,,,,,,,Frying Pan Farm Park,human,single,wikipedia+app,
+2000,Bill Clinton,true,Jerry,,45,,"Barron, WI",WI,,Frying Pan Farm Park,human,single,wikipedia+app,Alternate unnamed; Kidwell Farm petting zoo at Frying Pan Farm Park
+2001,George W. Bush,true,Liberty,Freedom,48,52,,,,Frying Pan Farm Park,patriotic,theme,wikipedia+app,
+2002,George W. Bush,true,Katie,Zack,30,,,,National Turkey Federation,Frying Pan Farm Park,human,none,wikipedia+app,First female turkey pardoned
+2003,George W. Bush,true,Stars,Stripes,,,,,,Frying Pan Farm Park,patriotic,phrase,wikipedia+app,
+2004,George W. Bush,true,Biscuits,Gravy,,,,WV,,Frying Pan Farm Park,food,phrase,wikipedia+app,
+2005,George W. Bush,true,Marshmallow,Yam,,,"Henning, MN",MN,,Disney park,food,theme,wikipedia+app,
+2006,George W. Bush,true,Flyer,Fryer,,,,MO,,Disney park,other,rhyme,wikipedia+ntf+app,
+2007,George W. Bush,true,May,Flower,45,,,IN,,Disney park,patriotic,phrase,wikipedia+ntf+app,May+Flower = Mayflower
+2008,George W. Bush,true,Pecan,Pumpkin,,45,,IA,,Disney park,food,alliteration,wikipedia+ntf+app,"Pecan fell ill; alternate Pumpkin presented. State from NTF only"
+2009,Barack Obama,true,Courage,Carolina,45,,,NC,National Turkey Federation,Disney park,patriotic,alliteration,wikipedia+ntf+app,
+2010,Barack Obama,true,Apple,Cider,45,,"Modesto, CA",CA,Foster Farms,Mount Vernon,food,phrase,wikipedia+ntf+app,
+2011,Barack Obama,true,Liberty,Peace,45,,"Willmar, MN",MN,,Mount Vernon,patriotic,theme,wikipedia+ntf+app,
+2012,Barack Obama,true,Cobbler,Gobbler,40,40,"Rockingham County, VA",VA,,Mount Vernon,food,rhyme,wikipedia+ntf+app,
+2013,Barack Obama,true,Popcorn,Caramel,38,38,"Badger, MN",MN,,Morven Park,food,phrase,wikipedia+ntf+app,
+2014,Barack Obama,true,Cheese,Mac,48,48,"Fort Recovery, OH",OH,,Morven Park,food,phrase,wikipedia+ntf+app,
+2015,Barack Obama,true,Abe,Honest,43,42,CA,CA,Foster Farms,Morven Park,patriotic,phrase,wikipedia+ntf+app,
+2016,Barack Obama,true,Tater,Tot,40,39.5,"Storm Lake, IA",IA,,Virginia Tech,food,phrase,wikipedia+ntf+app,NTF lists order as 'Tot and Tater'
+2017,Donald Trump,true,Drumstick,Wishbone,36,47,"Alexandria, MN",MN,,Virginia Tech,food,theme,wikipedia+ntf+app,
+2018,Donald Trump,true,Peas,Carrots,39,41,"Huron, SD",SD,,Virginia Tech,food,phrase,wikipedia+ntf+app,
+2019,Donald Trump,true,Butter,Bread,47,45,"Clinton, NC",NC,Butterball,Virginia Tech,food,phrase,wikipedia+ntf+app,
+2020,Donald Trump,true,Corn,Cob,,,"West Liberty, IA",IA,West Liberty Foods,Iowa State University,food,phrase,wikipedia+ntf+app,
+2021,Joe Biden,true,Peanut Butter,Jelly,40,40,"Jasper, IN",IN,,Purdue University,food,phrase,wikipedia+ntf+app,
+2022,Joe Biden,true,Chocolate,Chip,46,47,"Monroe, NC",NC,National Turkey Federation,NC State University,food,phrase,wikipedia+ntf+app,
+2023,Joe Biden,true,Liberty,Bell,42.5,42.1,"Willmar, MN",MN,Jennie-O,University of Minnesota,patriotic,phrase,wikipedia+ntf+app,
+2024,Joe Biden,true,Peach,Blossom,41,40,"Northfield, MN",MN,National Turkey Federation,Farmamerica,food,phrase,wikipedia+ntf+app,Named after Delaware state flower
+2025,Donald Trump,true,Gobble,Waddle,52,50,"Wayne County, NC",NC,,NC State University,other,theme,wikipedia+news+app,"Ceremony Nov 25 2025; news cites Nahunta, NC (in Wayne County)"
+2026,Donald Trump,true,Freedom,Feathers,42,40,"Pendleton County, WV",WV,,Texas A&M University,patriotic,alliteration,wikipedia+news,"Ceremony Nov 24 2026; weights conflict across outlets; transcript not yet on APP"

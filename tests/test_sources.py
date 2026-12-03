@@ -1,0 +1,101 @@
+from __future__ import annotations
+
+import datetime as dt
+import json
+import urllib.error
+from email.message import Message
+from pathlib import Path
+
+import pytest
+
+from pardonomics import http
+from pardonomics.sources import transcripts, wikidata, wikipedia
+from pardonomics.sources.markets import parse_fred
+
+TRANSCRIPT_HTML = """<html><head><title>Remarks at the Thanksgiving Turkey Presentation Ceremony |
+The American Presidency Project</title></head><body>
+<span property="dc:date" content="2025-11-25T00:00:00+00:00">November 25, 2025</span>
+<div class="field-docs-content"><p>The President. Thank you, turkey lovers. [<i>Laughter</i>]
+This turkey is great. [<i>At this point, a turkey gobbled.</i>]
+[<i>Laughter</i>] [<i>Applause</i>]</p>
+</div><div class="field-docs-location">Washington</div></body></html>"""
+
+
+def test_transcript_counts_annotations_and_words() -> None:
+    t = transcripts.parse(TRANSCRIPT_HTML)
+    assert t.date == dt.date(2025, 11, 25)
+    assert (t.laughter, t.applause, t.gobble_annotations) == (2, 1, 1)
+    assert t.turkey_mentions == 2  # annotations are excluded from spoken text
+    assert t.words == 10
+
+
+def test_wikipedia_bullets_and_candidate() -> None:
+    wikitext = (
+        "==List of turkeys pardoned==\n"
+        "*2026: Freedom and Feathers, {{convert|42|lb|kg|adj=on}} and {{convert|40|lb|kg|adj=on}} "
+        "turkeys raised by Scott of Deans Gap Farm in "
+        "[[Pendleton County, West Virginia]].<ref>x</ref>\n"
+        "==State ceremonies==\n* 1999: ignored\n"
+    )
+    bullets = wikipedia.list_bullets(wikitext)
+    assert list(bullets) == [2026]
+    c = wikipedia.candidate(2026, bullets[2026])
+    assert (c.pardoned_name, c.alternate_name) == ("Freedom", "Feathers")
+    assert (c.pardoned_weight_lb, c.alternate_weight_lb) == ("42", "40")
+    assert c.origin == "Pendleton County, West Virginia"
+
+
+def _terms_json(rows: list[tuple[str, str, str, str | None]]) -> bytes:
+    bindings = []
+    for qid, name, start, end in rows:
+        b = {
+            "p": {"value": f"http://www.wikidata.org/entity/{qid}"},
+            "pLabel": {"value": name},
+            "start": {"value": f"{start}T00:00:00Z"},
+        }
+        if end:
+            b["end"] = {"value": f"{end}T00:00:00Z"}
+        bindings.append(b)
+    return json.dumps({"results": {"bindings": bindings}}).encode()
+
+
+def test_term_on_requires_exactly_one_president() -> None:
+    terms = wikidata.parse_terms(
+        _terms_json(
+            [
+                ("Q1", "A", "2017-01-20", "2021-01-20"),
+                ("Q2", "B", "2021-01-20", None),
+                ("Q3", "Fictional", "2018-10-01", None),
+            ]
+        )
+    )
+    assert wikidata.term_on(terms, dt.date(2017, 11, 23)).qid == "Q1"
+    with pytest.raises(ValueError, match="exactly one"):
+        wikidata.term_on(terms, dt.date(2019, 11, 28))
+
+
+def test_parse_fred_skips_missing_values() -> None:
+    s = parse_fred(b"observation_date,SP500\n2024-11-27,6000.5\n2024-11-28,\n2024-11-29,6032.4\n")
+    assert len(s) == 2
+
+
+def test_fetch_falls_back_to_cache(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (tmp_path / "x.csv").write_bytes(b"cached")
+
+    def boom(url: str, accept: str, user_agent: str) -> bytes:
+        raise TimeoutError("down")
+
+    monkeypatch.setattr(http, "_get", boom)
+    monkeypatch.setattr(http, "BACKOFF_S", 0)
+    assert http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path) == b"cached"
+
+
+def test_fetch_raises_on_client_error(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (tmp_path / "x.csv").write_bytes(b"cached")
+
+    def not_found(url: str, accept: str, user_agent: str) -> bytes:
+        raise urllib.error.HTTPError(url, 404, "nf", Message(), None)
+
+    monkeypatch.setattr(http, "_get", not_found)
+    with pytest.raises(urllib.error.HTTPError):
+        http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path)
