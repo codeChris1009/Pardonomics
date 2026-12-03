@@ -32,9 +32,9 @@ check-web:
 data resamples="10000":
     uv run pardonomics build --resamples {{resamples}}
 
-# Look for a new turkey, transcript or AFBF survey; writes data/derived/update_report.md
-detect:
-    uv run pardonomics detect
+# Add this season's turkey, ceremony and AFBF data from official sources (what CI runs daily)
+update:
+    uv run pardonomics update
 
 # Run the production Worker (API + static site) locally on :8787
 dev:

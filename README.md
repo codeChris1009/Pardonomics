@@ -11,7 +11,7 @@
 | 動作 | 按鈕 | 說明 |
 |---|---|---|
 | 重新部署 | [Run Deploy →](https://github.com/codeChris1009/Pardonomics/actions/workflows/deploy.yml) | 建置 Next.js 靜態站並部署 Cloudflare Worker |
-| 立即更新資料 | [Run Data update →](https://github.com/codeChris1009/Pardonomics/actions/workflows/data-update.yml) | 重抓市場資料、重算指標、偵測新火雞, 開 PR 等審核 |
+| 立即更新資料 | [Run Data update →](https://github.com/codeChris1009/Pardonomics/actions/workflows/data-update.yml) | 從官方來源收錄當年資料、重算指標, 通過檢查後直接上線 |
 | 重跑檢查 | [Run CI →](https://github.com/codeChris1009/Pardonomics/actions/workflows/ci.yml) | ruff, mypy, pytest, tsc, vitest, next build |
 
 點進去後按右上角 **Run workflow**
@@ -51,17 +51,27 @@ just data       # 重抓資料、重算 115 個指標 (10000 次重抽樣)
 just dev        # 本機跑正式 Worker: http://localhost:8787 , API 文件 /api/docs
 ```
 
-## 每年自動更新
+## 每年自動更新 (全自動, 無人工審核)
 
-`Data update` workflow 每月 1 日重抓市場資料 (讓尚未走完的 1 到 12 個月報酬補上), 並在 11/15 到 12/31 每天偵測:
+`Data update` workflow 每月 1 日重抓市場資料 (讓尚未走完的 1 到 12 個月報酬補上), 並在 11/15 到 12/31 每天從官方來源收錄當年資料:
 
-- Wikipedia 名單出現新的一年 → 解析出名字、體重、產地候選值
-- American Presidency Project 出現新的赦免典禮逐字稿
-- AFBF 感恩節晚餐調查尚未登錄
+| 優先序 | 來源 | 取得方式 | 提供 |
+|---|---|---|---|
+| 1 官方數據 | GovInfo 總統文件彙編 (US GPO) | RSS + HTML, 免 API key | 典禮逐字稿、日期 |
+| 1 官方數據 | AFBF 自家發布的感恩節晚餐調查 | fb.org sitemap, 以「第 N 屆」推算年份 | 晚餐總價、16 磅火雞價 |
+| 2 官方典藏 | American Presidency Project | 依網址規則探測 | GovInfo 尚未收錄時的逐字稿 |
+| 3 官方新聞 | White House releases | whitehouse.gov sitemap | 名字、州、農場、典禮日期 |
+| 3 官方新聞 | National Turkey Federation 新聞稿 | eatturkey.org sitemap | 名字、產地、生產者、體重、退休去處 |
 
-結果以 PR 送出 (`data/derived/update_report.md` 為內文), 由人核對第二來源後把新的一列加進 `data/curated/*.csv`; 合併後 `Deploy` 自動上線
+- 每個欄位取優先序最高的值, 並在 CSV 的 `field_sources` 記下出處, 網站年份頁會顯示
+- 空白欄位才填; 自動填過的值遇到更高優先序來源時才更新; 人工核實的舊資料永不覆寫, 不一致只記在報告
+- 驗證閘門取代人工審核: 同優先序來源對名字、體重、州、日期、價格有分歧就停止; 名字格式、體重 15 到 70 磅、典禮在感恩節前 14 天內、晚餐價年變動 40% 內、總統與 Wikidata 任期一致, 再加上 pytest、網站與 API 的完整檢查
+- 全部通過才直接 commit 到 main 並部署; 任一失敗什麼都不寫, 網站維持上一版, 並開 issue 通知
+- 典禮舉行後才新增當年火雞; 官方來源沒寫的欄位留空, 不猜
+- 名字分類 (食物、愛國、人名…) 對新年份改用 `src/pardonomics/naming.py` 規則, 舊年份保留人工標註
+- 新總統的政黨從 Wikidata 自動取得
 
-> 由 `GITHUB_TOKEN` 開的 PR 不會自動觸發 CI; 在 PR 分支上按 **Run CI** 即可
+本機試跑: `just update` (結果寫在 `data/derived/update_report.md`)
 
 ## 部署設定 (一次性)
 
@@ -69,7 +79,6 @@ just dev        # 本機跑正式 Worker: http://localhost:8787 , API 文件 /ap
 2. GitHub repo → Settings → Secrets and variables → Actions:
    - Secret `CLOUDFLARE_API_TOKEN`, Secret `CLOUDFLARE_ACCOUNT_ID`
    - Variable `SITE_URL` (例如 `https://pardonomics.susx.workers.dev`)
-3. Settings → Actions → General → 勾選 *Allow GitHub Actions to create and approve pull requests* (讓機器人直接開資料更新 PR; 未勾選時仍會推送 `bot/data-update` 分支並開 issue 附上建立 PR 的連結, 更新不會遺失)
 
 ## 資料來源與核實
 

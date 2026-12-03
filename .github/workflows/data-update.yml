@@ -1,11 +1,11 @@
 name: Data update
 
-# Keeps the indicators current forever:
+# Fully automatic, no human review:
 # - monthly: refresh markets so pending 1-12 month windows fill in
-# - daily from Nov 15 to Dec 31: catch the new turkey, its transcript and the AFBF survey
-# Changes arrive as a pull request for human review; merging it triggers Deploy.
-# If the repo does not allow Actions to open pull requests, the branch is still pushed and an
-# issue links to it, so a yearly update is never lost silently.
+# - daily from Nov 15 to Dec 31: add the season's turkey, ceremony transcript and AFBF survey
+# Values come only from official sources (official data > official archive > official news) and
+# must pass validation gates and every check below. Then they are committed to main and deployed.
+# Any failure writes nothing, leaves the live site as it is, and opens an alert issue.
 on:
   schedule:
     - cron: "17 14 1 * *"
@@ -20,7 +20,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
   issues: write
 
 concurrency:
@@ -29,8 +28,11 @@ concurrency:
 
 jobs:
   update:
+    name: Update from official sources and check
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
@@ -43,50 +45,77 @@ jobs:
           key: raw-${{ github.run_id }}
           restore-keys: raw-
       - run: uv sync --locked
+      - name: Add this season's official data (validation gates)
+        run: uv run pardonomics update
       - name: Rebuild indicators
         run: uv run pardonomics build --resamples "${{ inputs.resamples || '10000' }}"
-      - name: Detect new turkeys, transcripts, AFBF surveys
-        # create-pull-request resets the worktree to main, so keep the report outside it
-        run: |
-          uv run pardonomics detect
-          cp data/derived/update_report.md "$RUNNER_TEMP/update_report.md"
-      - name: Validate curated data and outputs
+      - name: Check pipeline
         run: uv run pytest -q
-      - name: Open review PR
-        id: pr
-        continue-on-error: true
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
-          branch: bot/data-update
-          delete-branch: true
-          commit-message: "chore(data): refresh indicators and detect new turkey data"
-          title: "chore(data): scheduled data update"
-          body-path: ${{ runner.temp }}/update_report.md
-          labels: data-update
-          add-paths: |
-            data/derived/**
-            web/public/data/**
-      - name: Fall back to an issue when the PR cannot be opened
-        if: steps.pr.outcome == 'failure'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          TITLE: "Data update ready for review (PR could not be opened)"
+          package_json_file: web/package.json
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+      - name: Check site against the new data
+        working-directory: web
         run: |
-          git ls-remote --exit-code --heads origin bot/data-update
-          {
-            echo "Actions could not open the pull request, so the update waits on branch \`bot/data-update\`."
-            echo
-            echo "- Open the PR: https://github.com/${REPO}/compare/main...bot/data-update?expand=1"
-            echo "- To let the bot open it next time: Settings -> Actions -> General -> Allow GitHub Actions to create and approve pull requests"
-            echo "- Run: ${{ github.server_url }}/${REPO}/actions/runs/${{ github.run_id }}"
-            echo
-            cat "$RUNNER_TEMP/update_report.md"
-          } > "$RUNNER_TEMP/issue.md"
+          pnpm install --frozen-lockfile
+          pnpm typecheck
+          pnpm test
+          pnpm build
+      - name: Check API against the new data
+        working-directory: api
+        run: |
+          uv sync --locked
+          uv run pytest -q
+      - name: Commit to main
+        id: commit
+        run: |
+          git add data/curated data/derived web/public/data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore(data): automatic update $(date -u +%F)" -F data/derived/update_report.md
+          git fetch -q origin main
+          git rebase -q origin/main
+          git push -q origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Show update report
+        if: always()
+        run: cat data/derived/update_report.md >> "$GITHUB_STEP_SUMMARY" || true
+
+  deploy:
+    name: Deploy
+    needs: update
+    if: needs.update.outputs.sha != ''
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.update.outputs.sha }}
+    secrets: inherit
+
+  alert:
+    name: Open alert issue
+    needs: [update, deploy]
+    if: failure()
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      TITLE: "Automatic data update failed"
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Open or update the alert issue
+        run: |
+          body="The automatic data update failed, so nothing was written and the live site keeps its last good data. The run summary shows the update report and the failing check: ${RUN_URL}"
           existing=$(gh issue list --repo "$REPO" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --repo "$REPO" --body-file "$RUNNER_TEMP/issue.md"
+            gh issue comment "$existing" --repo "$REPO" --body "$body"
           else
-            gh issue create --repo "$REPO" --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md"
+            gh issue create --repo "$REPO" --title "$TITLE" --body "$body"
           fi
-          echo "::warning::Pull request not permitted; branch pushed and issue updated"

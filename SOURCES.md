@@ -1,6 +1,6 @@
 # Data Sources 資料來源與核實紀錄
 
-核實日期: 2026-12-03
+核實日期: 2026-12-03 (每年由 `Data update` workflow 自動更新)
 
 ## 結論
 
@@ -32,10 +32,10 @@
 - ⚠ WDQS 在 2026-12-03 處於 outage 限流 (1 req/min), 腳本會依 `Retry-After` 重試一次, 失敗則使用 `data/raw/wikidata_presidents.json` 快取 (總統任期每 4 年才變一次)
 - 依任期彙總的對比表輸出到 `data/by_president.csv`
 
-### MediaWiki Action API ✔ 可用, 但需人工整理
+### MediaWiki Action API ✘ 不再用於每年更新
 
 - `action=parse&prop=wikitext` 可正常取得, 但名單是自由文字 bullet list 不是表格, 寫法不一 ("and backup", "chosen over", "alternate bird"), 自動解析不可靠
-- 因此改為人工整理成 CSV, 並記下 revid 以便日後 diff
+- 1987-2026 的歷史資料是人工整理成 CSV (記下 revid); 2027 起的每年更新只用官方來源, 見下方「每年全自動更新」
 - 已知缺口:
   - 1989-1992 (G. H. W. Bush) 無名字紀錄; 1990-1992 甚至沒有條目
   - 1993, 1995, 1997, 1998 火雞未命名
@@ -66,6 +66,24 @@
 Yahoo 與 FRED `NASDAQCOM` 在 10055 個重疊交易日中有 250 天差異 > 0.1% (多在 2003 年初與 1990 年前), 對 3-6 個月報酬影響可忽略, 但 Nasdaq 仍以 FRED 為主
 
 ⚠ 若 Pardonomics 要公開上線, Yahoo 資料的授權是風險; 替代方案是只用 FRED `NASDAQCOM`, 或付費授權來源 (Tiingo, Polygon 等, 尚未評估)
+
+## 每年全自動更新 (2026-12-03 起)
+
+只用官方來源, 依優先序取值: 官方數據 > 官方典藏 > 官方新聞; Wikipedia 與媒體報導不再使用
+
+| 優先序 | 來源 | 程式取得方式 (2026-12-03 實測) | 欄位 |
+|---|---|---|---|
+| 1 | GovInfo Compilation of Presidential Documents (US GPO) | `rss/dcpd.xml` 與 `content/pkg/DCPD-*/html` 免 key ✔; search API 需 key | 逐字稿、典禮日期 |
+| 1 | AFBF 自家發布的晚餐調查 (news-release 與 Market Intel) | fb.org sitemap ✔; 調查頁 `/YYYY-thanksgiving-dinner-cost-survey` 是前端渲染且內容曾是前一年, 不使用 | 晚餐總價、16 磅火雞價 |
+| 2 | American Presidency Project (Public Papers 鏡像) | 依網址規則探測 ✔ | GovInfo 未收錄時的逐字稿 |
+| 3 | White House releases | WordPress API 回 403 ✘; sitemap ✔ | 名字、州、農場、典禮日期; 無體重 |
+| 3 | National Turkey Federation 新聞稿 | sitemap ✔, 2017-2025 每年都有; President's Choice 名單頁只更新到 2024 | 名字、產地、生產者、體重 (2025 起)、退休去處 |
+
+- 逐字稿一致性: 2024 年 GovInfo 與 APP 版本計數完全相同 (851 字、16 次笑聲、1 次掌聲、3 次火雞叫、8 次 turkey), 不同年份用不同來源仍可比
+- NTF 解析器以 2021-2025 真實新聞稿驗證, 名字全部與人工核實資料一致
+- GovInfo RSS 約涵蓋最近 6 週; 收錄更晚的年份由 APP 補上
+- 合併規則、驗證閘門與失敗處理見 README「每年自動更新」; 每次執行的取值與出處寫在 `data/derived/update_report.md`, 欄位出處記在 CSV 的 `field_sources`
+- 名字分類規則 (`naming.py`) 與 1987-2026 人工標註 40/40 一致, 但詞表是參考這些標註寫的, 只代表規則自洽, 不代表能推廣; 新名字不在詞表時歸為 other / none
 
 ## 方法
 
