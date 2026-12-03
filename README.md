@@ -68,7 +68,7 @@ just dev        # 本機跑正式 Worker: http://localhost:8787 , API 文件 /ap
 1. Cloudflare 建立 API Token (範本 *Edit Cloudflare Workers*)
 2. GitHub repo → Settings → Secrets and variables → Actions:
    - Secret `CLOUDFLARE_API_TOKEN`, Secret `CLOUDFLARE_ACCOUNT_ID`
-   - Variable `SITE_URL` (例如 `https://pardonomics.<subdomain>.workers.dev`)
+   - Variable `SITE_URL` (例如 `https://pardonomics.susx.workers.dev`)
 3. Settings → Actions → General → 勾選 *Allow GitHub Actions to create and approve pull requests* (資料更新 PR 需要)
 
 ## 資料來源與核實
