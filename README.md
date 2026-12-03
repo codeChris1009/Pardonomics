@@ -69,7 +69,7 @@ just dev        # 本機跑正式 Worker: http://localhost:8787 , API 文件 /ap
 2. GitHub repo → Settings → Secrets and variables → Actions:
    - Secret `CLOUDFLARE_API_TOKEN`, Secret `CLOUDFLARE_ACCOUNT_ID`
    - Variable `SITE_URL` (例如 `https://pardonomics.susx.workers.dev`)
-3. Settings → Actions → General → 勾選 *Allow GitHub Actions to create and approve pull requests* (資料更新 PR 需要)
+3. Settings → Actions → General → 勾選 *Allow GitHub Actions to create and approve pull requests* (讓機器人直接開資料更新 PR; 未勾選時仍會推送 `bot/data-update` 分支並開 issue 附上建立 PR 的連結, 更新不會遺失)
 
 ## 資料來源與核實
 
