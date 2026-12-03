@@ -1,0 +1,282 @@
+[
+ {
+  "term": "Ronald Reagan (1981-1989)",
+  "president": "Ronald Reagan",
+  "president_qid": "Q9960",
+  "party": "R",
+  "years": [
+   1987,
+   1988
+  ],
+  "turkeys": [
+   "Charlie",
+   "Woody"
+  ],
+  "mean_weight_lb": null,
+  "mean_laughter": null,
+  "mean_words": null,
+  "returns": {
+   "3m": {
+    "n": 2,
+    "mean": 0.082368,
+    "hit": 1.0
+   },
+   "6m": {
+    "n": 2,
+    "mean": 0.112984,
+    "hit": 1.0
+   }
+  }
+ },
+ {
+  "term": "George H. W. Bush (1989-1993)",
+  "president": "George H. W. Bush",
+  "president_qid": "Q23505",
+  "party": "R",
+  "years": [
+   1989,
+   1990,
+   1991,
+   1992
+  ],
+  "turkeys": [
+   "(無名)",
+   "(無名)",
+   "(無名)",
+   "(無名)"
+  ],
+  "mean_weight_lb": null,
+  "mean_laughter": 1.75,
+  "mean_words": 450.0,
+  "returns": {
+   "3m": {
+    "n": 4,
+    "mean": 0.061001,
+    "hit": 0.75
+   },
+   "6m": {
+    "n": 4,
+    "mean": 0.098073,
+    "hit": 1.0
+   }
+  }
+ },
+ {
+  "term": "Bill Clinton (1993-2001)",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "party": "D",
+  "years": [
+   1993,
+   1994,
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000
+  ],
+  "turkeys": [
+   "(無名)",
+   "Tom",
+   "(無名)",
+   "Carl",
+   "(無名)",
+   "(無名)",
+   "Harry",
+   "Jerry"
+  ],
+  "mean_weight_lb": 51.666667,
+  "mean_laughter": 3.5,
+  "mean_words": 926.5,
+  "returns": {
+   "3m": {
+    "n": 8,
+    "mean": 0.038466,
+    "hit": 0.75
+   },
+   "6m": {
+    "n": 8,
+    "mean": 0.078357,
+    "hit": 0.625
+   }
+  }
+ },
+ {
+  "term": "George W. Bush (2001-2009)",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "party": "R",
+  "years": [
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008
+  ],
+  "turkeys": [
+   "Liberty",
+   "Katie",
+   "Stars",
+   "Biscuits",
+   "Marshmallow",
+   "Flyer",
+   "May",
+   "Pecan"
+  ],
+  "mean_weight_lb": 41.0,
+  "mean_laughter": 6.375,
+  "mean_words": 621.125,
+  "returns": {
+   "3m": {
+    "n": 8,
+    "mean": -0.023135,
+    "hit": 0.5
+   },
+   "6m": {
+    "n": 8,
+    "mean": 0.011939,
+    "hit": 0.625
+   }
+  }
+ },
+ {
+  "term": "Barack Obama (2009-2017)",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "party": "D",
+  "years": [
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016
+  ],
+  "turkeys": [
+   "Courage",
+   "Apple",
+   "Liberty",
+   "Cobbler",
+   "Popcorn",
+   "Cheese",
+   "Abe",
+   "Tater"
+  ],
+  "mean_weight_lb": 43.0,
+  "mean_laughter": 12.75,
+  "mean_words": 824.25,
+  "returns": {
+   "3m": {
+    "n": 8,
+    "mean": 0.047251,
+    "hit": 0.75
+   },
+   "6m": {
+    "n": 8,
+    "mean": 0.070154,
+    "hit": 0.875
+   }
+  }
+ },
+ {
+  "term": "Donald Trump (2017-2021)",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "party": "R",
+  "years": [
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "turkeys": [
+   "Drumstick",
+   "Peas",
+   "Butter",
+   "Corn"
+  ],
+  "mean_weight_lb": 40.666667,
+  "mean_laughter": 8.5,
+  "mean_words": 921.0,
+  "returns": {
+   "3m": {
+    "n": 4,
+    "mean": 0.04017,
+    "hit": 0.75
+   },
+   "6m": {
+    "n": 4,
+    "mean": 0.062272,
+    "hit": 0.75
+   }
+  }
+ },
+ {
+  "term": "Joe Biden (2021-2025)",
+  "president": "Joe Biden",
+  "president_qid": "Q6279",
+  "party": "D",
+  "years": [
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "turkeys": [
+   "Peanut Butter",
+   "Chocolate",
+   "Liberty",
+   "Peach"
+  ],
+  "mean_weight_lb": 42.375,
+  "mean_laughter": 15.25,
+  "mean_words": 1122.25,
+  "returns": {
+   "3m": {
+    "n": 4,
+    "mean": -0.006008,
+    "hit": 0.25
+   },
+   "6m": {
+    "n": 4,
+    "mean": 0.003608,
+    "hit": 0.5
+   }
+  }
+ },
+ {
+  "term": "Donald Trump (2025-)",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "party": "R",
+  "years": [
+   2025,
+   2026
+  ],
+  "turkeys": [
+   "Gobble",
+   "Freedom"
+  ],
+  "mean_weight_lb": 47.0,
+  "mean_laughter": 22.0,
+  "mean_words": 3077.0,
+  "returns": {
+   "3m": {
+    "n": 1,
+    "mean": 0.019599,
+    "hit": 1.0
+   },
+   "6m": {
+    "n": 1,
+    "mean": 0.103888,
+    "hit": 1.0
+   }
+  }
+ }
+]

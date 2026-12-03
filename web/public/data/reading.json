@@ -1,0 +1,126 @@
+{
+ "year": 2026,
+ "turkey": "Freedom",
+ "alternate": "Feathers",
+ "president": "Donald Trump",
+ "horizon": "6m",
+ "asset": "spx",
+ "overall_mean": 0.058186,
+ "bullish": 5,
+ "bearish": 9,
+ "mean_tilt": -0.002888,
+ "signals": [
+  {
+   "id": "politics.term_year_2.spx.6m",
+   "name_zh": "任期第 2 年",
+   "group": "第 2 年",
+   "group_mean": 0.087615,
+   "tilt": 0.029428,
+   "grade": "noise"
+  },
+  {
+   "id": "politics.term_year_1.spx.6m",
+   "name_zh": "任期第 1 年",
+   "group": "其他年",
+   "group_mean": 0.07287,
+   "tilt": 0.014683,
+   "grade": "weak"
+  },
+  {
+   "id": "politics.term_year_3.spx.6m",
+   "name_zh": "任期第 3 年",
+   "group": "其他年",
+   "group_mean": 0.059162,
+   "tilt": 0.000976,
+   "grade": "noise"
+  },
+  {
+   "id": "turquant.minnesota.spx.6m",
+   "name_zh": "明尼蘇達因子",
+   "group": "其他州",
+   "group_mean": 0.058703,
+   "tilt": 0.000516,
+   "grade": "noise"
+  },
+  {
+   "id": "turquant.food_name.spx.6m",
+   "name_zh": "食物名字因子",
+   "group": "其他名字",
+   "group_mean": 0.058702,
+   "tilt": 0.000515,
+   "grade": "noise"
+  },
+  {
+   "id": "macro.curve_inverted.spx.6m",
+   "name_zh": "肉汁曲線倒掛",
+   "group": "正常",
+   "group_mean": 0.057866,
+   "tilt": -0.000321,
+   "grade": "noise"
+  },
+  {
+   "id": "politics.party.spx.6m",
+   "name_zh": "政黨因子",
+   "group": "共和黨",
+   "group_mean": 0.056144,
+   "tilt": -0.002042,
+   "grade": "noise"
+  },
+  {
+   "id": "turquant.university.spx.6m",
+   "name_zh": "大學退休因子",
+   "group": "大學",
+   "group_mean": 0.052927,
+   "tilt": -0.00526,
+   "grade": "noise"
+  },
+  {
+   "id": "politics.term_year_4.spx.6m",
+   "name_zh": "任期第 4 年",
+   "group": "其他年",
+   "group_mean": 0.05166,
+   "tilt": -0.006526,
+   "grade": "noise"
+  },
+  {
+   "id": "politics.election_year.spx.6m",
+   "name_zh": "大選年火雞",
+   "group": "其他",
+   "group_mean": 0.05166,
+   "tilt": -0.006526,
+   "grade": "noise"
+  },
+  {
+   "id": "turquant.phrase_pair.spx.6m",
+   "name_zh": "成語配對因子",
+   "group": "其他配對",
+   "group_mean": 0.049667,
+   "tilt": -0.008519,
+   "grade": "noise"
+  },
+  {
+   "id": "turquant.unnamed.spx.6m",
+   "name_zh": "無名火雞效應",
+   "group": "有名火雞",
+   "group_mean": 0.04425,
+   "tilt": -0.013937,
+   "grade": "noise"
+  },
+  {
+   "id": "calendar.late_thanksgiving.spx.6m",
+   "name_zh": "晚感恩節效應",
+   "group": "11/25-28",
+   "group_mean": 0.036902,
+   "tilt": -0.021284,
+   "grade": "weak"
+  },
+  {
+   "id": "turquant.patriotic_name.spx.6m",
+   "name_zh": "愛國名字因子",
+   "group": "愛國名字",
+   "group_mean": 0.036052,
+   "tilt": -0.022135,
+   "grade": "noise"
+  }
+ ]
+}

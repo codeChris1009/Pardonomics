@@ -1,0 +1,4962 @@
+[
+ {
+  "year": 1987,
+  "thanksgiving": "1987-11-26",
+  "president": "Ronald Reagan",
+  "president_qid": "Q9960",
+  "term": "Ronald Reagan (1981-1989)",
+  "party": "R",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": false,
+  "pardoned_name": "Charlie",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "petting zoo",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia",
+  "notes": "Sent to a petting zoo; 'pardon' was a joke, not a formal pardon",
+  "ceremony_date": null,
+  "ceremony_type": null,
+  "transcript_url": null,
+  "days_before_thanksgiving": null,
+  "speech_words": null,
+  "speech_laughter": null,
+  "speech_applause": null,
+  "speech_gobbles": null,
+  "speech_turkey_mentions": null,
+  "laughs_per_100_words": null,
+  "dinner_usd": 24.51,
+  "dinner_yoy": -0.147182,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 9.959201,
+  "macro": {
+   "vix": null,
+   "t10y2y": 1.2,
+   "dgs10": 8.98,
+   "cpi": 115.0,
+   "unrate": 6.0,
+   "turkey_ppi": 86.0,
+   "feed_ppi": 103.3
+  },
+  "levels": {
+   "spx": 244.100006,
+   "nasdaq": 317.78,
+   "dji": null,
+   "rut": 115.970001,
+   "hrl": 0.596538,
+   "tsn": 3.050563,
+   "gold": null,
+   "oil": 18.63,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.024555,
+    "1m": 0.032487,
+    "3m": 0.083285,
+    "6m": 0.039574,
+    "12m": 0.102007
+   },
+   "nasdaq": {
+    "tw": -0.000663,
+    "1m": 0.048493,
+    "3m": 0.14274,
+    "6m": 0.150891,
+    "12m": 0.157279
+   },
+   "dji": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.00026,
+    "1m": 0.048461,
+    "3m": 0.15047,
+    "6m": 0.205398,
+    "12m": 0.210744
+   },
+   "hrl": {
+    "tw": -0.005681,
+    "1m": 0.017241,
+    "3m": 0.151706,
+    "6m": -0.105248,
+    "12m": -0.037995
+   },
+   "tsn": {
+    "tw": 0.0,
+    "1m": -0.091666,
+    "3m": -0.166019,
+    "6m": 0.12659,
+    "12m": 0.077148
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": -0.005339,
+    "1m": -0.112185,
+    "3m": -0.110038,
+    "6m": -0.066559,
+    "12m": -0.242619
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1988,
+  "thanksgiving": "1988-11-24",
+  "president": "Ronald Reagan",
+  "president_qid": "Q9960",
+  "term": "Ronald Reagan (1981-1989)",
+  "party": "R",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": false,
+  "official_pardon": false,
+  "pardoned_name": "Woody",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "Story City, IA",
+  "state": "IA",
+  "producer": "National Turkey Federation",
+  "destination": "",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia",
+  "notes": "Not a formal pardon",
+  "ceremony_date": null,
+  "ceremony_type": null,
+  "transcript_url": null,
+  "days_before_thanksgiving": null,
+  "speech_words": null,
+  "speech_laughter": null,
+  "speech_applause": null,
+  "speech_gobbles": null,
+  "speech_turkey_mentions": null,
+  "laughs_per_100_words": null,
+  "dinner_usd": 26.61,
+  "dinner_yoy": 0.085679,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 10.108982,
+  "macro": {
+   "vix": null,
+   "t10y2y": 0.21,
+   "dgs10": 9.08,
+   "cpi": 119.9,
+   "unrate": 5.4,
+   "turkey_ppi": 158.0,
+   "feed_ppi": 145.0
+  },
+  "levels": {
+   "spx": 269.0,
+   "nasdaq": 367.76,
+   "dji": null,
+   "rut": 140.410004,
+   "hrl": 0.573873,
+   "tsn": 3.285908,
+   "gold": null,
+   "oil": 14.11,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 7.5e-05,
+    "1m": 0.032974,
+    "3m": 0.08145,
+    "6m": 0.186394,
+    "12m": 0.271041
+   },
+   "nasdaq": {
+    "tw": 0.002792,
+    "1m": 0.02605,
+    "3m": 0.094437,
+    "6m": 0.200484,
+    "12m": 0.237601
+   },
+   "dji": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.00193,
+    "1m": 0.031835,
+    "3m": 0.106688,
+    "6m": 0.207036,
+    "12m": 0.190656
+   },
+   "hrl": {
+    "tw": 0.098684,
+    "1m": 0.091464,
+    "3m": -0.007395,
+    "6m": 0.212986,
+    "12m": 0.613529
+   },
+   "tsn": {
+    "tw": 0.000621,
+    "1m": 0.054918,
+    "3m": -0.02265,
+    "6m": 0.101458,
+    "12m": 0.504808
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.043978,
+    "1m": 0.178597,
+    "3m": 0.311127,
+    "6m": 0.394755,
+    "12m": 0.40326
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1989,
+  "thanksgiving": "1989-11-23",
+  "president": "George H. W. Bush",
+  "president_qid": "Q23505",
+  "term": "George H. W. Bush (1989-1993)",
+  "party": "R",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "children's farm",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "First official pardon on 1989-11-17 at Thanksgiving Day Proclamation signing; turkey name not recorded",
+  "ceremony_date": "1989-11-17",
+  "ceremony_type": "proclamation_signing",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-thanksgiving-day-proclamation-0",
+  "days_before_thanksgiving": 6,
+  "speech_words": 324,
+  "speech_laughter": 4,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 2,
+  "laughs_per_100_words": 1.234568,
+  "dinner_usd": 24.7,
+  "dinner_yoy": -0.071778,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 13.84251,
+  "macro": {
+   "vix": null,
+   "t10y2y": 0.15,
+   "dgs10": 7.81,
+   "cpi": 125.4,
+   "unrate": 5.3,
+   "turkey_ppi": 118.9,
+   "feed_ppi": 125.2
+  },
+  "levels": {
+   "spx": 341.910004,
+   "nasdaq": 455.14,
+   "dji": null,
+   "rut": 167.179993,
+   "hrl": 0.925961,
+   "tsn": 4.944662,
+   "gold": null,
+   "oil": 19.8,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.012898,
+    "1m": 0.016115,
+    "3m": -0.041648,
+    "6m": 0.050832,
+    "12m": -0.075692
+   },
+   "nasdaq": {
+    "tw": 0.005483,
+    "1m": -0.023224,
+    "3m": -0.073867,
+    "6m": 0.003801,
+    "12m": -0.233708
+   },
+   "dji": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.007682,
+    "1m": -0.011903,
+    "3m": -0.060593,
+    "6m": 0.003709,
+    "12m": -0.258105
+   },
+   "hrl": {
+    "tw": 0.01938,
+    "1m": 0.034615,
+    "3m": -0.104216,
+    "6m": 0.039107,
+    "12m": -0.014645
+   },
+   "tsn": {
+    "tw": -0.010205,
+    "1m": -0.030927,
+    "3m": 0.061856,
+    "6m": 0.3816,
+    "12m": 0.237505
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": -0.033138,
+    "1m": 0.076263,
+    "3m": 0.104545,
+    "6m": -0.179293,
+    "12m": 0.519192
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1990,
+  "thanksgiving": "1990-11-22",
+  "president": "George H. W. Bush",
+  "president_qid": "Q23505",
+  "term": "George H. W. Bush (1989-1993)",
+  "party": "R",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "app",
+  "notes": "Name not recorded; ceremony transcript exists",
+  "ceremony_date": "1990-11-14",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-1",
+  "days_before_thanksgiving": 8,
+  "speech_words": 717,
+  "speech_laughter": 2,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 6,
+  "laughs_per_100_words": 0.27894,
+  "dinner_usd": 28.85,
+  "dinner_yoy": 0.168016,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 10.954246,
+  "macro": {
+   "vix": 21.09,
+   "t10y2y": 0.74,
+   "dgs10": 8.27,
+   "cpi": 133.4,
+   "unrate": 5.9,
+   "turkey_ppi": 138.2,
+   "feed_ppi": 118.1
+  },
+  "levels": {
+   "spx": 316.029999,
+   "nasdaq": 348.77,
+   "dji": null,
+   "rut": 124.029999,
+   "hrl": 0.9124,
+   "tsn": 6.119045,
+   "gold": null,
+   "oil": 30.08,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.000666,
+    "1m": 0.049742,
+    "3m": 0.155397,
+    "6m": 0.190362,
+    "12m": 0.202607
+   },
+   "nasdaq": {
+    "tw": 0.002153,
+    "1m": 0.071193,
+    "3m": 0.278837,
+    "6m": 0.397167,
+    "12m": 0.520572
+   },
+   "dji": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.001047,
+    "1m": 0.054987,
+    "3m": 0.253245,
+    "6m": 0.385149,
+    "12m": 0.441184
+   },
+   "hrl": {
+    "tw": 0.015873,
+    "1m": 0.222223,
+    "3m": 0.227679,
+    "6m": 0.2639,
+    "12m": 0.378212
+   },
+   "tsn": {
+    "tw": 0.004166,
+    "1m": 0.020935,
+    "3m": 0.166783,
+    "6m": 0.375246,
+    "12m": 0.276279
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.09661,
+    "1m": -0.099734,
+    "3m": -0.329122,
+    "6m": -0.306848,
+    "12m": -0.270944
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1991,
+  "thanksgiving": "1991-11-28",
+  "president": "George H. W. Bush",
+  "president_qid": "Q23505",
+  "term": "George H. W. Bush (1989-1993)",
+  "party": "R",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "app",
+  "notes": "Pardon granted at Thanksgiving Day Proclamation signing; name not recorded",
+  "ceremony_date": "1991-11-25",
+  "ceremony_type": "proclamation_signing",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-signing-the-thanksgiving-day-proclamation",
+  "days_before_thanksgiving": 3,
+  "speech_words": 372,
+  "speech_laughter": 0,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 3,
+  "laughs_per_100_words": 0.0,
+  "dinner_usd": 25.95,
+  "dinner_yoy": -0.10052,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 14.510597,
+  "macro": {
+   "vix": 19.84,
+   "t10y2y": 1.99,
+   "dgs10": 7.42,
+   "cpi": 137.2,
+   "unrate": 7.0,
+   "turkey_ppi": 105.2,
+   "feed_ppi": 124.8
+  },
+  "levels": {
+   "spx": 376.549988,
+   "nasdaq": 522.78,
+   "dji": null,
+   "rut": 175.520004,
+   "hrl": 1.220711,
+   "tsn": 7.710342,
+   "gold": null,
+   "oil": 21.38,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.007249,
+    "1m": 0.079432,
+    "3m": 0.103041,
+    "6m": 0.094596,
+    "12m": 0.139796
+   },
+   "nasdaq": {
+    "tw": 0.003198,
+    "1m": 0.082119,
+    "3m": 0.209687,
+    "6m": 0.104384,
+    "12m": 0.240158
+   },
+   "dji": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.004499,
+    "1m": 0.049624,
+    "3m": 0.197584,
+    "6m": 0.121468,
+    "12m": 0.207441
+   },
+   "hrl": {
+    "tw": -0.035503,
+    "1m": -0.006024,
+    "3m": -0.0803,
+    "6m": -0.111937,
+    "12m": 0.135425
+   },
+   "tsn": {
+    "tw": 0.0,
+    "1m": 0.039735,
+    "3m": -0.04582,
+    "6m": -0.012175,
+    "12m": 0.247541
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.020913,
+    "1m": -0.119738,
+    "3m": -0.137512,
+    "6m": 0.028999,
+    "12m": -0.050982
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1992,
+  "thanksgiving": "1992-11-26",
+  "president": "George H. W. Bush",
+  "president_qid": "Q23505",
+  "term": "George H. W. Bush (1989-1993)",
+  "party": "R",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "app",
+  "notes": "Name not recorded; ceremony transcript exists",
+  "ceremony_date": "1992-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-0",
+  "days_before_thanksgiving": 2,
+  "speech_words": 387,
+  "speech_laughter": 1,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 7,
+  "laughs_per_100_words": 0.258398,
+  "dinner_usd": 26.39,
+  "dinner_yoy": 0.016956,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 16.263357,
+  "macro": {
+   "vix": 12.5,
+   "t10y2y": 2.14,
+   "dgs10": 6.84,
+   "cpi": 141.7,
+   "unrate": 7.3,
+   "turkey_ppi": 115.9,
+   "feed_ppi": 120.5
+  },
+  "levels": {
+   "spx": 429.190002,
+   "nasdaq": 648.33,
+   "dji": 3266.300049,
+   "rut": 211.929993,
+   "hrl": 1.386026,
+   "tsn": 9.618971,
+   "gold": null,
+   "oil": 20.29,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.00601,
+    "1m": 0.024651,
+    "3m": 0.027214,
+    "6m": 0.056502,
+    "12m": 0.077285
+   },
+   "nasdaq": {
+    "tw": 0.005496,
+    "1m": 0.02707,
+    "3m": 0.021794,
+    "6m": 0.086006,
+    "12m": 0.161723
+   },
+   "dji": {
+    "tw": 0.010312,
+    "1m": 0.018339,
+    "3m": 0.027615,
+    "6m": 0.083844,
+    "12m": 0.128978
+   },
+   "rut": {
+    "tw": 0.008065,
+    "1m": 0.020431,
+    "3m": 0.036238,
+    "6m": 0.095362,
+    "12m": 0.178786
+   },
+   "hrl": {
+    "tw": -0.010639,
+    "1m": 0.027027,
+    "3m": 0.004678,
+    "6m": -0.083059,
+    "12m": -0.023911
+   },
+   "tsn": {
+    "tw": -0.005348,
+    "1m": 0.015958,
+    "3m": 0.053635,
+    "6m": -0.009917,
+    "12m": 0.022807
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.011466,
+    "1m": -0.015771,
+    "3m": -0.000493,
+    "6m": -0.018236,
+    "12m": -0.224741
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1993,
+  "thanksgiving": "1993-11-25",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "Willmar, MN",
+  "state": "MN",
+  "producer": "Jennie-O",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "Unnamed",
+  "ceremony_date": "1993-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-the-thanksgiving-turkey-presentation-ceremony",
+  "days_before_thanksgiving": 1,
+  "speech_words": 1642,
+  "speech_laughter": 5,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 21,
+  "laughs_per_100_words": 0.304507,
+  "dinner_usd": 27.49,
+  "dinner_yoy": 0.041682,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 16.819206,
+  "macro": {
+   "vix": 13.51,
+   "t10y2y": 1.66,
+   "dgs10": 5.84,
+   "cpi": 145.6,
+   "unrate": 6.8,
+   "turkey_ppi": 131.2,
+   "feed_ppi": 127.0
+  },
+  "levels": {
+   "spx": 462.359985,
+   "nasdaq": 753.18,
+   "dji": 3687.580078,
+   "rut": 249.820007,
+   "hrl": 1.352885,
+   "tsn": 9.838347,
+   "gold": null,
+   "oil": 15.73,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.004403,
+    "1m": 0.010857,
+    "3m": 0.018016,
+    "6m": -0.01302,
+    "12m": -0.026884
+   },
+   "nasdaq": {
+    "tw": 0.010779,
+    "1m": 0.007329,
+    "3m": 0.047704,
+    "6m": -0.028028,
+    "12m": -0.021881
+   },
+   "dji": {
+    "tw": 0.002662,
+    "1m": 0.019021,
+    "3m": 0.055348,
+    "6m": 0.018364,
+    "12m": -0.003512
+   },
+   "rut": {
+    "tw": 0.008182,
+    "1m": 0.006004,
+    "3m": 0.060444,
+    "6m": -0.006325,
+    "12m": -0.036867
+   },
+   "hrl": {
+    "tw": 0.028248,
+    "1m": 0.005649,
+    "3m": -0.050948,
+    "6m": -0.073384,
+    "12m": 0.133311
+   },
+   "tsn": {
+    "tw": 0.000295,
+    "1m": -0.010417,
+    "3m": -0.088,
+    "6m": -0.103091,
+    "12m": -0.055369
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": -0.052471,
+    "1m": -0.079466,
+    "3m": -0.092181,
+    "6m": 0.133503,
+    "12m": 0.125238
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1994,
+  "thanksgiving": "1994-11-24",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Tom",
+  "alternate_name": "",
+  "pardoned_weight_lb": 50.0,
+  "alternate_weight_lb": null,
+  "origin": "Harrisonburg, VA",
+  "state": "VA",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "1994-11-23",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-the-thanksgiving-turkey-presentation-ceremony-0",
+  "days_before_thanksgiving": 1,
+  "speech_words": 591,
+  "speech_laughter": 1,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 0.169205,
+  "dinner_usd": 28.4,
+  "dinner_yoy": 0.033103,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 15.842605,
+  "macro": {
+   "vix": 18.41,
+   "t10y2y": 0.63,
+   "dgs10": 7.81,
+   "cpi": 149.4,
+   "unrate": 5.8,
+   "turkey_ppi": 137.1,
+   "feed_ppi": 121.6
+  },
+  "levels": {
+   "spx": 449.929993,
+   "nasdaq": 736.7,
+   "dji": 3674.629883,
+   "rut": 240.610001,
+   "hrl": 1.533239,
+   "tsn": 9.29361,
+   "gold": null,
+   "oil": 17.7,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.004888,
+    "1m": 0.022003,
+    "3m": 0.078101,
+    "6m": 0.174872,
+    "12m": 0.329985
+   },
+   "nasdaq": {
+    "tw": 0.001767,
+    "1m": 0.007452,
+    "3m": 0.06954,
+    "6m": 0.191774,
+    "12m": 0.386236
+   },
+   "dji": {
+    "tw": 0.008233,
+    "1m": 0.043215,
+    "3m": 0.081211,
+    "6m": 0.207784,
+    "12m": 0.372005
+   },
+   "rut": {
+    "tw": -0.000949,
+    "1m": 0.017123,
+    "3m": 0.055401,
+    "6m": 0.132289,
+    "12m": 0.251984
+   },
+   "hrl": {
+    "tw": 0.005182,
+    "1m": 0.071428,
+    "3m": 0.103116,
+    "6m": 0.010731,
+    "12m": 0.00193
+   },
+   "tsn": {
+    "tw": 0.006384,
+    "1m": -0.068237,
+    "3m": 0.10595,
+    "6m": 0.029356,
+    "12m": 0.008875
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": null,
+    "1m": -0.031073,
+    "3m": 0.065537,
+    "6m": 0.119209,
+    "12m": 0.012994
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1995,
+  "thanksgiving": "1995-11-23",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": 75.0,
+  "alternate_weight_lb": null,
+  "origin": "Fresno, CA",
+  "state": "CA",
+  "producer": "CSU Fresno",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "Unnamed",
+  "ceremony_date": "1995-11-22",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-6",
+  "days_before_thanksgiving": 1,
+  "speech_words": 965,
+  "speech_laughter": 4,
+  "speech_applause": 1,
+  "speech_gobbles": 1,
+  "speech_turkey_mentions": 12,
+  "laughs_per_100_words": 0.414508,
+  "dinner_usd": 29.64,
+  "dinner_yoy": 0.043662,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 20.188935,
+  "macro": {
+   "vix": 11.81,
+   "t10y2y": 0.42,
+   "dgs10": 5.93,
+   "cpi": 153.5,
+   "unrate": 5.5,
+   "turkey_ppi": 143.9,
+   "feed_ppi": 134.1
+  },
+  "levels": {
+   "spx": 598.400024,
+   "nasdaq": 1021.24,
+   "dji": 5041.609863,
+   "rut": 301.23999,
+   "hrl": 1.536198,
+   "tsn": 9.376086,
+   "gold": null,
+   "oil": 17.93,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.00045,
+    "1m": 0.022644,
+    "3m": 0.083055,
+    "6m": 0.133723,
+    "12m": 0.241227
+   },
+   "nasdaq": {
+    "tw": 0.005054,
+    "1m": 0.025117,
+    "3m": 0.074037,
+    "6m": 0.221437,
+    "12m": 0.231914
+   },
+   "dji": {
+    "tw": 0.005034,
+    "1m": 0.011179,
+    "3m": 0.094089,
+    "6m": 0.146062,
+    "12m": 0.273099
+   },
+   "rut": {
+    "tw": 0.003786,
+    "1m": 0.036748,
+    "3m": 0.066724,
+    "6m": 0.210364,
+    "12m": 0.152503
+   },
+   "hrl": {
+    "tw": -0.005208,
+    "1m": 0.015625,
+    "3m": 0.05834,
+    "6m": 0.037883,
+    "12m": 0.099287
+   },
+   "tsn": {
+    "tw": 0.021739,
+    "1m": 0.14428,
+    "3m": 0.012248,
+    "6m": 0.057594,
+    "12m": 0.424594
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.002236,
+    "1m": 0.066369,
+    "3m": 0.206358,
+    "6m": 0.283882,
+    "12m": 0.324596
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1996,
+  "thanksgiving": "1996-11-28",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Carl",
+  "alternate_name": "",
+  "pardoned_weight_lb": 35.0,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "1996-11-27",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-5",
+  "days_before_thanksgiving": 1,
+  "speech_words": 259,
+  "speech_laughter": 2,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 0.772201,
+  "dinner_usd": 31.66,
+  "dinner_yoy": 0.068151,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 23.847126,
+  "macro": {
+   "vix": 16.96,
+   "t10y2y": 0.48,
+   "dgs10": 6.14,
+   "cpi": 158.2,
+   "unrate": 5.2,
+   "turkey_ppi": 127.6,
+   "feed_ppi": 161.7
+  },
+  "levels": {
+   "spx": 755.0,
+   "nasdaq": 1287.32,
+   "dji": 6499.339844,
+   "rut": 352.670013,
+   "hrl": 1.713317,
+   "tsn": 13.835411,
+   "gold": null,
+   "oil": 23.7,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.001402,
+    "1m": 0.002371,
+    "3m": 0.067126,
+    "6m": 0.122132,
+    "12m": 0.26045
+   },
+   "nasdaq": {
+    "tw": 0.008906,
+    "1m": 0.003154,
+    "3m": 0.041349,
+    "6m": 0.095439,
+    "12m": 0.23862
+   },
+   "dji": {
+    "tw": -0.001028,
+    "1m": 0.009473,
+    "3m": 0.074445,
+    "6m": 0.131992,
+    "12m": 0.199322
+   },
+   "rut": {
+    "tw": 0.007769,
+    "1m": 0.018431,
+    "3m": 0.031701,
+    "6m": 0.071228,
+    "12m": 0.214053
+   },
+   "hrl": {
+    "tw": 0.019608,
+    "1m": 0.047847,
+    "3m": 0.015425,
+    "6m": -0.051158,
+    "12m": 0.213311
+   },
+   "tsn": {
+    "tw": -0.015037,
+    "1m": -0.018726,
+    "3m": -0.026945,
+    "6m": -0.104555,
+    "12m": -0.155905
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.0,
+    "1m": 0.059072,
+    "3m": -0.109705,
+    "6m": -0.103376,
+    "12m": -0.183544
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1997,
+  "thanksgiving": "1997-11-27",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": 60.0,
+  "alternate_weight_lb": null,
+  "origin": "Raeford, NC",
+  "state": "NC",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "Unnamed",
+  "ceremony_date": "1997-11-26",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters-0",
+  "days_before_thanksgiving": 1,
+  "speech_words": 382,
+  "speech_laughter": 4,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 14,
+  "laughs_per_100_words": 1.04712,
+  "dinner_usd": 31.75,
+  "dinner_yoy": 0.002843,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 29.972914,
+  "macro": {
+   "vix": 28.95,
+   "t10y2y": 0.12,
+   "dgs10": 5.86,
+   "cpi": 161.5,
+   "unrate": 4.7,
+   "turkey_ppi": 111.5,
+   "feed_ppi": 140.3
+  },
+  "levels": {
+   "spx": 951.640015,
+   "nasdaq": 1594.5,
+   "dji": 7794.799805,
+   "rut": 428.160004,
+   "hrl": 2.078787,
+   "tsn": 11.678397,
+   "gold": null,
+   "oil": 19.35,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.004817,
+    "1m": -0.015951,
+    "3m": 0.095898,
+    "6m": 0.147734,
+    "12m": 0.247184
+   },
+   "nasdaq": {
+    "tw": 0.007243,
+    "1m": -0.052129,
+    "3m": 0.107858,
+    "6m": 0.117027,
+    "12m": 0.245036
+   },
+   "dji": {
+    "tw": 0.001806,
+    "1m": -0.014818,
+    "3m": 0.085054,
+    "6m": 0.146478,
+    "12m": 0.194935
+   },
+   "rut": {
+    "tw": 0.007051,
+    "1m": -0.015578,
+    "3m": 0.070838,
+    "6m": 0.051616,
+    "12m": -0.067358
+   },
+   "hrl": {
+    "tw": -0.031746,
+    "1m": 0.008065,
+    "3m": 0.189323,
+    "6m": 0.107402,
+    "12m": 0.038157
+   },
+   "tsn": {
+    "tw": -0.012262,
+    "1m": 0.063545,
+    "3m": 0.004689,
+    "6m": 0.128599,
+    "12m": 0.232206
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": null,
+    "1m": -0.051163,
+    "3m": -0.217571,
+    "6m": -0.229974,
+    "12m": -0.43876
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1998,
+  "thanksgiving": "1998-11-26",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "",
+  "alternate_name": "",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "unnamed",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "Unnamed",
+  "ceremony_date": "1998-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-4",
+  "days_before_thanksgiving": 2,
+  "speech_words": 532,
+  "speech_laughter": 4,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 12,
+  "laughs_per_100_words": 0.75188,
+  "dinner_usd": 33.09,
+  "dinner_yoy": 0.042205,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 35.867936,
+  "macro": {
+   "vix": 22.15,
+   "t10y2y": 0.17,
+   "dgs10": 4.83,
+   "cpi": 163.9,
+   "unrate": 4.5,
+   "turkey_ppi": 135.5,
+   "feed_ppi": 101.2
+  },
+  "levels": {
+   "spx": 1186.869995,
+   "nasdaq": 1985.21,
+   "dji": 9314.280273,
+   "rut": 399.320007,
+   "hrl": 2.158106,
+   "tsn": 14.390193,
+   "gold": null,
+   "oil": 10.86,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.007895,
+    "1m": 0.033197,
+    "3m": 0.056063,
+    "6m": 0.099328,
+    "12m": 0.193964
+   },
+   "nasdaq": {
+    "tw": 0.025719,
+    "1m": 0.089572,
+    "3m": 0.178404,
+    "6m": 0.222631,
+    "12m": 0.722992
+   },
+   "dji": {
+    "tw": 0.003433,
+    "1m": -0.010338,
+    "3m": 0.009168,
+    "6m": 0.149006,
+    "12m": 0.181859
+   },
+   "rut": {
+    "tw": 0.013843,
+    "1m": 0.015627,
+    "3m": -0.010167,
+    "6m": 0.090379,
+    "12m": 0.141766
+   },
+   "hrl": {
+    "tw": -0.013807,
+    "1m": 0.011881,
+    "3m": 0.172357,
+    "6m": 0.251927,
+    "12m": 0.3888
+   },
+   "tsn": {
+    "tw": -0.007298,
+    "1m": -0.097109,
+    "3m": -0.097109,
+    "6m": -0.011353,
+    "12m": -0.232616
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": -0.054007,
+    "1m": 0.015654,
+    "3m": 0.150092,
+    "6m": 0.594843,
+    "12m": 1.506446
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 1999,
+  "thanksgiving": "1999-11-25",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Harry",
+  "alternate_name": "",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "1999-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters",
+  "days_before_thanksgiving": 1,
+  "speech_words": 2384,
+  "speech_laughter": 3,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 14,
+  "laughs_per_100_words": 0.125839,
+  "dinner_usd": 33.83,
+  "dinner_yoy": 0.022363,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 41.888264,
+  "macro": {
+   "vix": 20.26,
+   "t10y2y": 0.12,
+   "dgs10": 6.09,
+   "cpi": 168.1,
+   "unrate": 4.1,
+   "turkey_ppi": 138.8,
+   "feed_ppi": 98.5
+  },
+  "levels": {
+   "spx": 1417.079956,
+   "nasdaq": 3420.5,
+   "dji": 11008.169922,
+   "rut": 455.929993,
+   "hrl": 2.997178,
+   "tsn": 11.042809,
+   "gold": null,
+   "oil": 27.22,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.008529,
+    "1m": 0.029116,
+    "3m": -0.039793,
+    "6m": -0.012723,
+    "12m": -0.066842
+   },
+   "nasdaq": {
+    "tw": 0.031392,
+    "1m": 0.160485,
+    "3m": 0.330311,
+    "6m": -0.043821,
+    "12m": -0.194463
+   },
+   "dji": {
+    "tw": -0.000611,
+    "1m": 0.036118,
+    "3m": -0.071078,
+    "6m": -0.042952,
+    "12m": -0.055309
+   },
+   "rut": {
+    "tw": 0.00988,
+    "1m": 0.058123,
+    "3m": 0.206128,
+    "6m": 0.012743,
+    "12m": 0.004321
+   },
+   "hrl": {
+    "tw": 0.052551,
+    "1m": -0.043541,
+    "3m": -0.174971,
+    "6m": -0.173461,
+    "12m": -0.146799
+   },
+   "tsn": {
+    "tw": 0.0,
+    "1m": -0.029941,
+    "3m": -0.430851,
+    "6m": -0.432355,
+    "12m": -0.224707
+   },
+   "gold": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.01152,
+    "1m": -0.062821,
+    "3m": 0.109111,
+    "6m": 0.09809,
+    "12m": 0.324761
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2000,
+  "thanksgiving": "2000-11-23",
+  "president": "Bill Clinton",
+  "president_qid": "Q1124",
+  "term": "Bill Clinton (1993-2001)",
+  "party": "D",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Jerry",
+  "alternate_name": "",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "Barron, WI",
+  "state": "WI",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "human",
+  "pair_style": "single",
+  "verified_by": "wikipedia+app",
+  "notes": "Alternate unnamed; Kidwell Farm petting zoo at Frying Pan Farm Park",
+  "ceremony_date": "2000-11-22",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-2",
+  "days_before_thanksgiving": 1,
+  "speech_words": 657,
+  "speech_laughter": 5,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 10,
+  "laughs_per_100_words": 0.761035,
+  "dinner_usd": 32.37,
+  "dinner_yoy": -0.043157,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 40.851405,
+  "macro": {
+   "vix": 27.71,
+   "t10y2y": -0.23,
+   "dgs10": 5.62,
+   "cpi": 173.9,
+   "unrate": 3.9,
+   "turkey_ppi": 137.3,
+   "feed_ppi": 97.8
+  },
+  "levels": {
+   "spx": 1322.359985,
+   "nasdaq": 2755.34,
+   "dji": 10399.320312,
+   "rut": 457.899994,
+   "hrl": 2.557195,
+   "tsn": 8.561418,
+   "gold": 266.299988,
+   "oil": 36.06,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.004141,
+    "1m": -0.01241,
+    "3m": -0.050735,
+    "6m": -0.02519,
+    "12m": -0.140151
+   },
+   "nasdaq": {
+    "tw": 0.011468,
+    "1m": -0.086494,
+    "3m": -0.17653,
+    "6m": -0.18577,
+    "12m": -0.319485
+   },
+   "dji": {
+    "tw": -0.002313,
+    "1m": 0.022717,
+    "3m": 0.012237,
+    "6m": 0.067907,
+    "12m": -0.054296
+   },
+   "rut": {
+    "tw": 0.010883,
+    "1m": 0.011116,
+    "3m": 0.055929,
+    "6m": 0.108015,
+    "12m": -0.012208
+   },
+   "hrl": {
+    "tw": -0.040134,
+    "1m": -0.010417,
+    "3m": 0.169955,
+    "6m": 0.251868,
+    "12m": 0.416344
+   },
+   "tsn": {
+    "tw": 0.0,
+    "1m": -0.048543,
+    "3m": -0.046856,
+    "6m": -0.032577,
+    "12m": -0.112131
+   },
+   "gold": {
+    "tw": 0.002258,
+    "1m": 0.027788,
+    "3m": -0.030417,
+    "6m": 0.048066,
+    "12m": 0.024784
+   },
+   "oil": {
+    "tw": 0.014631,
+    "1m": -0.277316,
+    "3m": -0.205768,
+    "6m": -0.199945,
+    "12m": -0.490294
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2001,
+  "thanksgiving": "2001-11-22",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Liberty",
+  "alternate_name": "Freedom",
+  "pardoned_weight_lb": 48.0,
+  "alternate_weight_lb": 52.0,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "patriotic",
+  "pair_style": "theme",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "2001-11-19",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-7",
+  "days_before_thanksgiving": 3,
+  "speech_words": 493,
+  "speech_laughter": 1,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 0.20284,
+  "dinner_usd": 35.04,
+  "dinner_yoy": 0.082484,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 32.449487,
+  "macro": {
+   "vix": 24.19,
+   "t10y2y": 1.87,
+   "dgs10": 4.98,
+   "cpi": 177.6,
+   "unrate": 5.3,
+   "turkey_ppi": 121.8,
+   "feed_ppi": 103.6
+  },
+  "levels": {
+   "spx": 1137.030029,
+   "nasdaq": 1875.05,
+   "dji": 9834.679688,
+   "rut": 452.309998,
+   "hrl": 3.621869,
+   "tsn": 7.601419,
+   "gold": 272.899994,
+   "oil": 18.38,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.006721,
+    "1m": 0.006913,
+    "3m": -0.034344,
+    "6m": -0.044863,
+    "12m": -0.178773
+   },
+   "nasdaq": {
+    "tw": 0.012066,
+    "1m": 0.037748,
+    "3m": -0.053055,
+    "6m": -0.107517,
+    "12m": -0.217328
+   },
+   "dji": {
+    "tw": 0.005891,
+    "1m": 0.020403,
+    "3m": 0.010828,
+    "6m": 0.032863,
+    "12m": -0.100616
+   },
+   "rut": {
+    "tw": 0.009958,
+    "1m": 0.070107,
+    "3m": 0.03303,
+    "6m": 0.091972,
+    "12m": -0.12078
+   },
+   "hrl": {
+    "tw": -0.029996,
+    "1m": 0.080414,
+    "3m": 0.070839,
+    "6m": 0.002156,
+    "12m": -0.072924
+   },
+   "tsn": {
+    "tw": 0.005134,
+    "1m": -0.056485,
+    "3m": 0.095917,
+    "6m": 0.190386,
+    "12m": 0.054103
+   },
+   "gold": {
+    "tw": -0.000366,
+    "1m": 0.018688,
+    "3m": 0.071088,
+    "6m": 0.181752,
+    "12m": 0.163063
+   },
+   "oil": {
+    "tw": 0.036077,
+    "1m": 0.050054,
+    "3m": 0.105005,
+    "6m": 0.469532,
+    "12m": 0.472797
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2002,
+  "thanksgiving": "2002-11-28",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Katie",
+  "alternate_name": "Zack",
+  "pardoned_weight_lb": 30.0,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "National Turkey Federation",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "human",
+  "pair_style": "none",
+  "verified_by": "wikipedia+app",
+  "notes": "First female turkey pardoned",
+  "ceremony_date": "2002-11-26",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-9",
+  "days_before_thanksgiving": 2,
+  "speech_words": 491,
+  "speech_laughter": 8,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 6,
+  "laughs_per_100_words": 1.629328,
+  "dinner_usd": 34.56,
+  "dinner_yoy": -0.013699,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 27.166377,
+  "macro": {
+   "vix": 27.25,
+   "t10y2y": 2.13,
+   "dgs10": 4.26,
+   "cpi": 181.2,
+   "unrate": 5.7,
+   "turkey_ppi": 104.4,
+   "feed_ppi": 114.6
+  },
+  "levels": {
+   "spx": 938.869995,
+   "nasdaq": 1487.94,
+   "dji": 8931.679688,
+   "rut": 410.23999,
+   "hrl": 3.29915,
+   "tsn": 7.92095,
+   "gold": 316.799988,
+   "oil": 26.87,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.025183,
+    "1m": -0.067603,
+    "3m": -0.118568,
+    "6m": 0.015284,
+    "12m": 0.127366
+   },
+   "nasdaq": {
+    "tw": 0.023781,
+    "1m": -0.093841,
+    "3m": -0.124407,
+    "6m": 0.056393,
+    "12m": 0.297519
+   },
+   "dji": {
+    "tw": 0.025318,
+    "1m": -0.0703,
+    "3m": -0.125923,
+    "6m": -0.015513,
+    "12m": 0.094931
+   },
+   "rut": {
+    "tw": 0.02016,
+    "1m": -0.063573,
+    "3m": -0.127413,
+    "6m": 0.049337,
+    "12m": 0.329246
+   },
+   "hrl": {
+    "tw": -0.004454,
+    "1m": 0.005328,
+    "3m": -0.064161,
+    "6m": 0.053192,
+    "12m": 0.198141
+   },
+   "tsn": {
+    "tw": -0.010066,
+    "1m": -0.068219,
+    "3m": -0.235533,
+    "6m": -0.223004,
+    "12m": 0.163981
+   },
+   "gold": {
+    "tw": -0.002833,
+    "1m": 0.102273,
+    "3m": 0.117424,
+    "6m": 0.166667,
+    "12m": 0.252525
+   },
+   "oil": {
+    "tw": 0.01015,
+    "1m": 0.216226,
+    "3m": 0.412728,
+    "6m": 0.059174,
+    "12m": 0.128768
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2003,
+  "thanksgiving": "2003-11-27",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Stars",
+  "alternate_name": "Stripes",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "patriotic",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "2003-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-8",
+  "days_before_thanksgiving": 3,
+  "speech_words": 639,
+  "speech_laughter": 5,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 9,
+  "laughs_per_100_words": 0.782473,
+  "dinner_usd": 36.28,
+  "dinner_yoy": 0.049769,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 29.174475,
+  "macro": {
+   "vix": 16.23,
+   "t10y2y": 2.28,
+   "dgs10": 4.25,
+   "cpi": 184.9,
+   "unrate": 6.0,
+   "turkey_ppi": 111.1,
+   "feed_ppi": 115.7
+  },
+  "levels": {
+   "spx": 1058.449951,
+   "nasdaq": 1930.63,
+   "dji": 9779.570312,
+   "rut": 545.309998,
+   "hrl": 3.952846,
+   "tsn": 9.219837,
+   "gold": 396.799988,
+   "oil": 30.33,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.00409,
+    "1m": 0.035373,
+    "3m": 0.080514,
+    "6m": 0.05337,
+    "12m": 0.116501
+   },
+   "nasdaq": {
+    "tw": 0.003507,
+    "1m": 0.022019,
+    "3m": 0.048466,
+    "6m": 0.023583,
+    "12m": 0.089043
+   },
+   "dji": {
+    "tw": 0.001897,
+    "1m": 0.055739,
+    "3m": 0.084058,
+    "6m": 0.033776,
+    "12m": 0.075744
+   },
+   "rut": {
+    "tw": 0.006131,
+    "1m": 0.017586,
+    "3m": 0.061855,
+    "6m": 0.041188,
+    "12m": 0.154389
+   },
+   "hrl": {
+    "tw": -0.006301,
+    "1m": -0.013208,
+    "3m": 0.058234,
+    "6m": 0.171091,
+    "12m": 0.181618
+   },
+   "tsn": {
+    "tw": 0.000732,
+    "1m": -0.086357,
+    "3m": 0.124093,
+    "6m": 0.447133,
+    "12m": 0.216582
+   },
+   "gold": {
+    "tw": 0.014574,
+    "1m": 0.039063,
+    "3m": -0.00252,
+    "6m": -0.004788,
+    "12m": 0.132308
+   },
+   "oil": {
+    "tw": 0.010326,
+    "1m": 0.087702,
+    "3m": 0.181998,
+    "6m": 0.338609,
+    "12m": 0.620178
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2004,
+  "thanksgiving": "2004-11-25",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Biscuits",
+  "alternate_name": "Gravy",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "WV",
+  "producer": "",
+  "destination": "Frying Pan Farm Park",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "2004-11-17",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-3",
+  "days_before_thanksgiving": 8,
+  "speech_words": 670,
+  "speech_laughter": 10,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 6,
+  "laughs_per_100_words": 1.492537,
+  "dinner_usd": 35.68,
+  "dinner_yoy": -0.016538,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 33.121077,
+  "macro": {
+   "vix": 12.72,
+   "t10y2y": 1.19,
+   "dgs10": 4.2,
+   "cpi": 190.8,
+   "unrate": 5.5,
+   "turkey_ppi": 138.2,
+   "feed_ppi": 119.2
+  },
+  "levels": {
+   "spx": 1181.76001,
+   "nasdaq": 2102.54,
+   "dji": 10520.30957,
+   "rut": 629.5,
+   "hrl": 4.670753,
+   "tsn": 11.216683,
+   "gold": 449.299988,
+   "oil": 49.14,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.004852,
+    "1m": 0.024007,
+    "3m": 0.00765,
+    "6m": 0.006981,
+    "12m": 0.070953
+   },
+   "nasdaq": {
+    "tw": 0.008487,
+    "1m": 0.027624,
+    "3m": -0.033907,
+    "6m": -0.024932,
+    "12m": 0.074881
+   },
+   "dji": {
+    "tw": 0.002824,
+    "1m": 0.029164,
+    "3m": 0.014589,
+    "6m": -0.005942,
+    "12m": 0.037621
+   },
+   "rut": {
+    "tw": 0.010616,
+    "1m": 0.031565,
+    "3m": -0.014234,
+    "6m": -0.036696,
+    "12m": 0.085211
+   },
+   "hrl": {
+    "tw": 0.014191,
+    "1m": -0.018501,
+    "3m": 0.018236,
+    "6m": 0.072143,
+    "12m": 0.080783
+   },
+   "tsn": {
+    "tw": 0.035382,
+    "1m": 0.064414,
+    "3m": 0.009628,
+    "6m": 0.131471,
+    "12m": 0.000678
+   },
+   "gold": {
+    "tw": 0.00335,
+    "1m": -0.01647,
+    "3m": -0.03205,
+    "6m": -0.069664,
+    "12m": 0.095259
+   },
+   "oil": {
+    "tw": 0.008207,
+    "1m": -0.141433,
+    "3m": 0.052707,
+    "6m": 0.025031,
+    "12m": 0.187424
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2005,
+  "thanksgiving": "2005-11-24",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Marshmallow",
+  "alternate_name": "Yam",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "Henning, MN",
+  "state": "MN",
+  "producer": "",
+  "destination": "Disney park",
+  "name_theme": "food",
+  "pair_style": "theme",
+  "verified_by": "wikipedia+app",
+  "notes": "",
+  "ceremony_date": "2005-11-22",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-13",
+  "days_before_thanksgiving": 2,
+  "speech_words": 687,
+  "speech_laughter": 5,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 6,
+  "laughs_per_100_words": 0.727802,
+  "dinner_usd": 36.78,
+  "dinner_yoy": 0.03083,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 34.410277,
+  "macro": {
+   "vix": 10.96,
+   "t10y2y": 0.11,
+   "dgs10": 4.47,
+   "cpi": 199.1,
+   "unrate": 5.0,
+   "turkey_ppi": 152.9,
+   "feed_ppi": 116.1
+  },
+  "levels": {
+   "spx": 1265.609985,
+   "nasdaq": 2259.98,
+   "dji": 10916.089844,
+   "rut": 683.140015,
+   "hrl": 5.048072,
+   "tsn": 11.224284,
+   "gold": 492.100006,
+   "oil": 58.35,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.005566,
+    "1m": 0.00241,
+    "3m": 0.021381,
+    "6m": -0.005563,
+    "12m": 0.110998
+   },
+   "nasdaq": {
+    "tw": 0.004193,
+    "1m": -0.004673,
+    "3m": 0.010261,
+    "6m": -0.040182,
+    "12m": 0.091151
+   },
+   "dji": {
+    "tw": 0.005537,
+    "1m": -0.003007,
+    "3m": 0.020253,
+    "6m": 0.018434,
+    "12m": 0.129246
+   },
+   "rut": {
+    "tw": 0.001509,
+    "1m": 0.004831,
+    "3m": 0.073762,
+    "6m": 0.041178,
+    "12m": 0.160684
+   },
+   "hrl": {
+    "tw": -0.068532,
+    "1m": -0.000611,
+    "3m": 0.064636,
+    "6m": 0.043479,
+    "12m": 0.175421
+   },
+   "tsn": {
+    "tw": -0.00119,
+    "1m": 0.046724,
+    "3m": -0.137242,
+    "6m": -0.013623,
+    "12m": -0.046506
+   },
+   "gold": {
+    "tw": -0.001015,
+    "1m": 0.02215,
+    "3m": 0.125584,
+    "6m": 0.317618,
+    "12m": 0.277586
+   },
+   "oil": {
+    "tw": 0.000858,
+    "1m": -0.004627,
+    "3m": 0.011654,
+    "6m": 0.190574,
+    "12m": -0.018338
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2006,
+  "thanksgiving": "2006-11-23",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Flyer",
+  "alternate_name": "Fryer",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "MO",
+  "producer": "",
+  "destination": "Disney park",
+  "name_theme": "other",
+  "pair_style": "rhyme",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2006-11-22",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony",
+  "days_before_thanksgiving": 1,
+  "speech_words": 716,
+  "speech_laughter": 6,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 5,
+  "laughs_per_100_words": 0.837989,
+  "dinner_usd": 38.1,
+  "dinner_yoy": 0.035889,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 36.905248,
+  "macro": {
+   "vix": 10.14,
+   "t10y2y": -0.17,
+   "dgs10": 4.57,
+   "cpi": 201.9,
+   "unrate": 4.4,
+   "turkey_ppi": 183.6,
+   "feed_ppi": 115.3
+  },
+  "levels": {
+   "spx": 1406.089966,
+   "nasdaq": 2465.98,
+   "dji": 12326.950195,
+   "rut": 792.909973,
+   "hrl": 5.93361,
+   "tsn": 10.702291,
+   "gold": 628.700012,
+   "oil": 57.28,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.001326,
+    "1m": 0.003321,
+    "3m": 0.036655,
+    "6m": 0.082633,
+    "12m": 0.007596
+   },
+   "nasdaq": {
+    "tw": 0.002208,
+    "1m": -0.026278,
+    "3m": 0.021265,
+    "6m": 0.045041,
+    "12m": 0.038999
+   },
+   "dji": {
+    "tw": -0.003362,
+    "1m": 0.00132,
+    "3m": 0.033379,
+    "6m": 0.097242,
+    "12m": 0.038297
+   },
+   "rut": {
+    "tw": 0.000139,
+    "1m": -0.015248,
+    "3m": 0.04341,
+    "6m": 0.055025,
+    "12m": -0.066351
+   },
+   "hrl": {
+    "tw": 0.035432,
+    "1m": 0.002113,
+    "3m": 0.008007,
+    "6m": 0.04691,
+    "12m": -0.002735
+   },
+   "tsn": {
+    "tw": 0.007097,
+    "1m": 0.072086,
+    "3m": 0.218807,
+    "6m": 0.418779,
+    "12m": -0.049775
+   },
+   "gold": {
+    "tw": 0.000796,
+    "1m": -0.01527,
+    "3m": 0.081915,
+    "6m": 0.038651,
+    "12m": 0.26865
+   },
+   "oil": {
+    "tw": -0.012584,
+    "1m": 0.079085,
+    "3m": 0.037011,
+    "6m": 0.136522,
+    "12m": 0.720845
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2007,
+  "thanksgiving": "2007-11-22",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "May",
+  "alternate_name": "Flower",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "IN",
+  "producer": "",
+  "destination": "Disney park",
+  "name_theme": "patriotic",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "May+Flower = Mayflower",
+  "ceremony_date": "2007-11-20",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-15",
+  "days_before_thanksgiving": 2,
+  "speech_words": 747,
+  "speech_laughter": 6,
+  "speech_applause": 0,
+  "speech_gobbles": 1,
+  "speech_turkey_mentions": 2,
+  "laughs_per_100_words": 0.803213,
+  "dinner_usd": 42.26,
+  "dinner_yoy": 0.109186,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 33.525083,
+  "macro": {
+   "vix": 26.84,
+   "t10y2y": 1.01,
+   "dgs10": 4.0,
+   "cpi": 209.19,
+   "unrate": 4.7,
+   "turkey_ppi": 183.2,
+   "feed_ppi": 157.6
+  },
+  "levels": {
+   "spx": 1416.77002,
+   "nasdaq": 2562.15,
+   "dji": 12799.040039,
+   "rut": 740.299988,
+   "hrl": 5.917383,
+   "tsn": 10.169583,
+   "gold": 797.599976,
+   "oil": 98.57,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.000695,
+    "1m": 0.047778,
+    "3m": -0.040049,
+    "6m": -0.018394,
+    "12m": -0.468905
+   },
+   "nasdaq": {
+    "tw": -8.1e-05,
+    "1m": 0.050676,
+    "3m": -0.091739,
+    "6m": -0.044447,
+    "12m": -0.486322
+   },
+   "dji": {
+    "tw": -0.002249,
+    "1m": 0.050911,
+    "3m": -0.029048,
+    "6m": -0.015458,
+    "12m": -0.409933
+   },
+   "rut": {
+    "tw": 0.007607,
+    "1m": 0.061191,
+    "3m": -0.040902,
+    "6m": -0.017817,
+    "12m": -0.479522
+   },
+   "hrl": {
+    "tw": 0.025787,
+    "1m": 0.114102,
+    "3m": 0.103392,
+    "6m": 0.113155,
+    "12m": -0.267212
+   },
+   "tsn": {
+    "tw": -0.011333,
+    "1m": 0.04793,
+    "3m": 0.016506,
+    "6m": 0.231033,
+    "12m": -0.697113
+   },
+   "gold": {
+    "tw": 0.042642,
+    "1m": 0.017553,
+    "3m": 0.171765,
+    "6m": 0.150828,
+    "12m": -0.061434
+   },
+   "oil": {
+    "tw": -0.009278,
+    "1m": -0.054581,
+    "3m": 0.023232,
+    "6m": 0.349193,
+    "12m": -0.504312
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2008,
+  "thanksgiving": "2008-11-27",
+  "president": "George W. Bush",
+  "president_qid": "Q207",
+  "term": "George W. Bush (2001-2009)",
+  "party": "R",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Pecan",
+  "alternate_name": "Pumpkin",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": 45.0,
+  "origin": "",
+  "state": "IA",
+  "producer": "",
+  "destination": "Disney park",
+  "name_theme": "food",
+  "pair_style": "alliteration",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "Pecan fell ill; alternate Pumpkin presented. State from NTF only",
+  "ceremony_date": "2008-11-26",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-14",
+  "days_before_thanksgiving": 1,
+  "speech_words": 526,
+  "speech_laughter": 10,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 5,
+  "laughs_per_100_words": 1.901141,
+  "dinner_usd": 44.61,
+  "dinner_yoy": 0.055608,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 19.898677,
+  "macro": {
+   "vix": 54.92,
+   "t10y2y": 1.9,
+   "dgs10": 2.99,
+   "cpi": 216.995,
+   "unrate": 6.5,
+   "turkey_ppi": 192.1,
+   "feed_ppi": 212.9
+  },
+  "levels": {
+   "spx": 887.679993,
+   "nasdaq": 1532.1,
+   "dji": 8726.610352,
+   "rut": 468.859985,
+   "hrl": 4.276075,
+   "tsn": 4.945927,
+   "gold": 808.5,
+   "oil": 54.2,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.045312,
+    "1m": -0.016763,
+    "3m": -0.138316,
+    "6m": 0.006061,
+    "12m": 0.25116
+   },
+   "nasdaq": {
+    "tw": 0.048364,
+    "1m": -0.001214,
+    "3m": -0.069623,
+    "6m": 0.129874,
+    "12m": 0.420305
+   },
+   "dji": {
+    "tw": 0.041225,
+    "1m": -0.024186,
+    "3m": -0.166814,
+    "6m": -0.048884,
+    "12m": 0.199137
+   },
+   "rut": {
+    "tw": 0.067602,
+    "1m": 0.016871,
+    "3m": -0.143796,
+    "6m": 0.044789,
+    "12m": 0.263042
+   },
+   "hrl": {
+    "tw": -0.070028,
+    "1m": 0.162994,
+    "3m": 0.253941,
+    "6m": 0.318127,
+    "12m": 0.480853
+   },
+   "tsn": {
+    "tw": 0.077046,
+    "1m": 0.168091,
+    "3m": 0.106537,
+    "6m": 0.959702,
+    "12m": 0.789047
+   },
+   "gold": {
+    "tw": -0.002688,
+    "1m": 0.076562,
+    "3m": 0.194434,
+    "6m": 0.189239,
+    "12m": 0.468027
+   },
+   "oil": {
+    "tw": 0.103758,
+    "1m": -0.306642,
+    "3m": -0.231734,
+    "6m": 0.169926,
+    "12m": 0.425277
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2009,
+  "thanksgiving": "2009-11-26",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Courage",
+  "alternate_name": "Carolina",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "",
+  "state": "NC",
+  "producer": "National Turkey Federation",
+  "destination": "Disney park",
+  "name_theme": "patriotic",
+  "pair_style": "alliteration",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2009-11-25",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-12",
+  "days_before_thanksgiving": 1,
+  "speech_words": 799,
+  "speech_laughter": 9,
+  "speech_applause": 0,
+  "speech_gobbles": 1,
+  "speech_turkey_mentions": 12,
+  "laughs_per_100_words": 1.126408,
+  "dinner_usd": 42.91,
+  "dinner_yoy": -0.038108,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 25.882778,
+  "macro": {
+   "vix": 20.48,
+   "t10y2y": 2.55,
+   "dgs10": 3.28,
+   "cpi": 216.509,
+   "unrate": 10.0,
+   "turkey_ppi": 154.6,
+   "feed_ppi": 186.2
+  },
+  "levels": {
+   "spx": 1110.630005,
+   "nasdaq": 2176.05,
+   "dji": 10464.400391,
+   "rut": 592.190002,
+   "hrl": 6.332236,
+   "tsn": 8.848495,
+   "gold": 1186.900024,
+   "oil": 77.25,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.012807,
+    "1m": 0.014271,
+    "3m": -0.004853,
+    "6m": -0.038429,
+    "12m": 0.078982
+   },
+   "nasdaq": {
+    "tw": -0.014171,
+    "1m": 0.050385,
+    "3m": 0.027504,
+    "6m": 0.009113,
+    "12m": 0.168686
+   },
+   "dji": {
+    "tw": -0.011864,
+    "1m": 0.005322,
+    "3m": -0.008624,
+    "6m": -0.046821,
+    "12m": 0.06908
+   },
+   "rut": {
+    "tw": -0.025937,
+    "1m": 0.070721,
+    "3m": 0.064574,
+    "6m": 0.085158,
+    "12m": 0.243739
+   },
+   "hrl": {
+    "tw": -0.018039,
+    "1m": 0.017852,
+    "3m": 0.093596,
+    "6m": 0.052142,
+    "12m": 0.311976
+   },
+   "tsn": {
+    "tw": -0.003257,
+    "1m": 0.004846,
+    "3m": 0.346527,
+    "6m": 0.354623,
+    "12m": 0.330232
+   },
+   "gold": {
+    "tw": 0.007465,
+    "1m": -0.069762,
+    "3m": -0.076165,
+    "6m": 0.021063,
+    "12m": 0.156711
+   },
+   "oil": {
+    "tw": 0.01429,
+    "1m": -0.005437,
+    "3m": 0.032362,
+    "6m": -0.074175,
+    "12m": 0.077152
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2010,
+  "thanksgiving": "2010-11-25",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Apple",
+  "alternate_name": "Cider",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "Modesto, CA",
+  "state": "CA",
+  "producer": "Foster Farms",
+  "destination": "Mount Vernon",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2010-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-11",
+  "days_before_thanksgiving": 1,
+  "speech_words": 1020,
+  "speech_laughter": 15,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 14,
+  "laughs_per_100_words": 1.470588,
+  "dinner_usd": 43.47,
+  "dinner_yoy": 0.013051,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 27.567287,
+  "macro": {
+   "vix": 19.56,
+   "t10y2y": 2.4,
+   "dgs10": 2.93,
+   "cpi": 219.035,
+   "unrate": 9.4,
+   "turkey_ppi": 208.4,
+   "feed_ppi": 190.5
+  },
+  "levels": {
+   "spx": 1198.349976,
+   "nasdaq": 2543.12,
+   "dji": 11187.280273,
+   "rut": 736.530029,
+   "hrl": 8.307744,
+   "tsn": 11.770548,
+   "gold": 1372.900024,
+   "oil": 83.21,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.007343,
+    "1m": 0.04875,
+    "3m": 0.091,
+    "6m": 0.101907,
+    "12m": -0.030509
+   },
+   "nasdaq": {
+    "tw": 0.015876,
+    "1m": 0.048161,
+    "3m": 0.070728,
+    "6m": 0.085824,
+    "12m": -0.032653
+   },
+   "dji": {
+    "tw": 0.005029,
+    "1m": 0.034522,
+    "3m": 0.082102,
+    "6m": 0.107924,
+    "12m": 0.006281
+   },
+   "rut": {
+    "tw": 0.017779,
+    "1m": 0.071185,
+    "3m": 0.085699,
+    "6m": 0.11451,
+    "12m": -0.084436
+   },
+   "hrl": {
+    "tw": 0.008138,
+    "1m": 0.057779,
+    "3m": 0.097792,
+    "6m": 0.178636,
+    "12m": 0.175188
+   },
+   "tsn": {
+    "tw": -0.000618,
+    "1m": 0.071149,
+    "3m": 0.133077,
+    "6m": 0.124499,
+    "12m": 0.183214
+   },
+   "gold": {
+    "tw": -0.011034,
+    "1m": 0.005172,
+    "3m": 0.0295,
+    "6m": 0.109185,
+    "12m": 0.235123
+   },
+   "oil": {
+    "tw": 0.038124,
+    "1m": 0.091696,
+    "3m": 0.154188,
+    "6m": 0.166446,
+    "12m": 0.15563
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2011,
+  "thanksgiving": "2011-11-24",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Liberty",
+  "alternate_name": "Peace",
+  "pardoned_weight_lb": 45.0,
+  "alternate_weight_lb": null,
+  "origin": "Willmar, MN",
+  "state": "MN",
+  "producer": "",
+  "destination": "Mount Vernon",
+  "name_theme": "patriotic",
+  "pair_style": "theme",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2011-11-23",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-10",
+  "days_before_thanksgiving": 1,
+  "speech_words": 643,
+  "speech_laughter": 7,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 1.088647,
+  "dinner_usd": 49.2,
+  "dinner_yoy": 0.131815,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 23.613619,
+  "macro": {
+   "vix": 33.98,
+   "t10y2y": 1.63,
+   "dgs10": 1.89,
+   "cpi": 226.75,
+   "unrate": 8.8,
+   "turkey_ppi": 225.2,
+   "feed_ppi": 247.5
+  },
+  "levels": {
+   "spx": 1161.790039,
+   "nasdaq": 2460.08,
+   "dji": 11257.549805,
+   "rut": 674.340027,
+   "hrl": 9.76316,
+   "tsn": 13.927075,
+   "gold": 1695.699951,
+   "oil": 96.16,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.024721,
+    "1m": 0.089121,
+    "3m": 0.168593,
+    "6m": 0.135196,
+    "12m": 0.197316
+   },
+   "nasdaq": {
+    "tw": -0.031639,
+    "1m": 0.064453,
+    "3m": 0.192307,
+    "6m": 0.158548,
+    "12m": 0.189616
+   },
+   "dji": {
+    "tw": -0.022801,
+    "1m": 0.092067,
+    "3m": 0.149333,
+    "6m": 0.110024,
+    "12m": 0.140292
+   },
+   "rut": {
+    "tw": -0.043231,
+    "1m": 0.109203,
+    "3m": 0.210813,
+    "6m": 0.134695,
+    "12m": 0.183943
+   },
+   "hrl": {
+    "tw": -0.004511,
+    "1m": 0.042817,
+    "3m": 0.032898,
+    "6m": 0.055208,
+    "12m": 0.099725
+   },
+   "tsn": {
+    "tw": -0.005682,
+    "1m": 0.092994,
+    "3m": -0.023048,
+    "6m": 0.002569,
+    "12m": -0.00068
+   },
+   "gold": {
+    "tw": -0.009811,
+    "1m": -0.053665,
+    "3m": 0.043817,
+    "6m": -0.081618,
+    "12m": 0.018989
+   },
+   "oil": {
+    "tw": -0.008695,
+    "1m": 0.037022,
+    "3m": 0.102225,
+    "6m": -0.0703,
+    "12m": -0.094426
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2012,
+  "thanksgiving": "2012-11-22",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Cobbler",
+  "alternate_name": "Gobbler",
+  "pardoned_weight_lb": 40.0,
+  "alternate_weight_lb": 40.0,
+  "origin": "Rockingham County, VA",
+  "state": "VA",
+  "producer": "",
+  "destination": "Mount Vernon",
+  "name_theme": "food",
+  "pair_style": "rhyme",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2012-11-21",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-20",
+  "days_before_thanksgiving": 1,
+  "speech_words": 795,
+  "speech_laughter": 5,
+  "speech_applause": 0,
+  "speech_gobbles": 2,
+  "speech_turkey_mentions": 7,
+  "laughs_per_100_words": 0.628931,
+  "dinner_usd": 49.48,
+  "dinner_yoy": 0.005691,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 28.112976,
+  "macro": {
+   "vix": 15.31,
+   "t10y2y": 1.42,
+   "dgs10": 1.69,
+   "cpi": 231.638,
+   "unrate": 7.8,
+   "turkey_ppi": 218.4,
+   "feed_ppi": 290.5
+  },
+  "levels": {
+   "spx": 1391.030029,
+   "nasdaq": 2926.55,
+   "dji": 12836.889648,
+   "rut": 798.380005,
+   "hrl": 10.736789,
+   "tsn": 13.917607,
+   "gold": 1727.900024,
+   "oil": 87.08,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.015377,
+    "1m": 0.028123,
+    "3m": 0.086928,
+    "6m": 0.190017,
+    "12m": 0.291022
+   },
+   "nasdaq": {
+    "tw": 0.017201,
+    "1m": 0.032277,
+    "3m": 0.081277,
+    "6m": 0.183407,
+    "12m": 0.356256
+   },
+   "dji": {
+    "tw": 0.017283,
+    "1m": 0.027573,
+    "3m": 0.084962,
+    "6m": 0.192436,
+    "12m": 0.247186
+   },
+   "rut": {
+    "tw": 0.016843,
+    "1m": 0.062051,
+    "3m": 0.144192,
+    "6m": 0.230316,
+    "12m": 0.402365
+   },
+   "hrl": {
+    "tw": 0.019634,
+    "1m": 0.018068,
+    "3m": 0.192486,
+    "6m": 0.405659,
+    "12m": 0.430763
+   },
+   "tsn": {
+    "tw": 0.00944,
+    "1m": 0.033388,
+    "3m": 0.250468,
+    "6m": 0.346356,
+    "12m": 0.676557
+   },
+   "gold": {
+    "tw": 0.016307,
+    "1m": -0.039817,
+    "3m": -0.086984,
+    "6m": -0.194398,
+    "12m": -0.28034
+   },
+   "oil": {
+    "tw": 0.006361,
+    "1m": 0.012862,
+    "3m": 0.090032,
+    "6m": 0.079237,
+    "12m": 0.09497
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2013,
+  "thanksgiving": "2013-11-28",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Popcorn",
+  "alternate_name": "Caramel",
+  "pardoned_weight_lb": 38.0,
+  "alternate_weight_lb": 38.0,
+  "origin": "Badger, MN",
+  "state": "MN",
+  "producer": "",
+  "destination": "Morven Park",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2013-11-27",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-19",
+  "days_before_thanksgiving": 1,
+  "speech_words": 652,
+  "speech_laughter": 9,
+  "speech_applause": 2,
+  "speech_gobbles": 1,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 1.380368,
+  "dinner_usd": 49.04,
+  "dinner_yoy": -0.008892,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 36.852161,
+  "macro": {
+   "vix": 12.98,
+   "t10y2y": 2.46,
+   "dgs10": 2.74,
+   "cpi": 233.669,
+   "unrate": 7.2,
+   "turkey_ppi": 211.3,
+   "feed_ppi": 246.0
+  },
+  "levels": {
+   "spx": 1807.22998,
+   "nasdaq": 4044.75,
+   "dji": 16097.330078,
+   "rut": 1141.329956,
+   "hrl": 16.158419,
+   "tsn": 23.57542,
+   "gold": 1237.800049,
+   "oil": 92.05,
+   "btc": null
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.001697,
+    "1m": 0.018907,
+    "3m": 0.020988,
+    "6m": 0.056744,
+    "12m": 0.146965
+   },
+   "nasdaq": {
+    "tw": 0.010488,
+    "1m": 0.027651,
+    "3m": 0.061143,
+    "6m": 0.044581,
+    "12m": 0.183589
+   },
+   "dji": {
+    "tw": 0.000847,
+    "1m": 0.023673,
+    "3m": 0.006279,
+    "6m": 0.033288,
+    "12m": 0.107497
+   },
+   "rut": {
+    "tw": 0.007369,
+    "1m": 0.017313,
+    "3m": 0.035389,
+    "6m": -0.004074,
+    "12m": 0.043186
+   },
+   "hrl": {
+    "tw": 0.001557,
+    "1m": -0.004664,
+    "3m": 0.047797,
+    "6m": 0.068593,
+    "12m": 0.190414
+   },
+   "tsn": {
+    "tw": 0.0,
+    "1m": 0.057504,
+    "3m": 0.238088,
+    "6m": 0.292339,
+    "12m": 0.340131
+   },
+   "gold": {
+    "tw": 0.007411,
+    "1m": -0.017531,
+    "3m": 0.073033,
+    "6m": 0.014946,
+    "12m": -0.033285
+   },
+   "oil": {
+    "tw": -0.009207,
+    "1m": 0.085714,
+    "3m": 0.118197,
+    "6m": 0.122977,
+    "12m": -0.199348
+   },
+   "btc": {
+    "tw": null,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ },
+ {
+  "year": 2014,
+  "thanksgiving": "2014-11-27",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Cheese",
+  "alternate_name": "Mac",
+  "pardoned_weight_lb": 48.0,
+  "alternate_weight_lb": 48.0,
+  "origin": "Fort Recovery, OH",
+  "state": "OH",
+  "producer": "",
+  "destination": "Morven Park",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2014-11-26",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-18",
+  "days_before_thanksgiving": 1,
+  "speech_words": 816,
+  "speech_laughter": 17,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 13,
+  "laughs_per_100_words": 2.083333,
+  "dinner_usd": 49.41,
+  "dinner_yoy": 0.007545,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 41.951631,
+  "macro": {
+   "vix": 12.07,
+   "t10y2y": 1.71,
+   "dgs10": 2.24,
+   "cpi": 237.43,
+   "unrate": 5.7,
+   "turkey_ppi": 238.1,
+   "feed_ppi": 213.1
+  },
+  "levels": {
+   "spx": 2072.830078,
+   "nasdaq": 4787.32,
+   "dji": 17827.75,
+   "rut": 1190.619995,
+   "hrl": 19.235201,
+   "tsn": 31.594149,
+   "gold": 1196.599976,
+   "oil": 73.7,
+   "btc": 368.369995
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.000256,
+    "1m": 0.00769,
+    "3m": 0.019794,
+    "6m": 0.024435,
+    "12m": 0.007738
+   },
+   "nasdaq": {
+    "tw": 0.007015,
+    "1m": 0.004082,
+    "3m": 0.037562,
+    "6m": 0.066691,
+    "12m": 0.068686
+   },
+   "dji": {
+    "tw": 0.000747,
+    "1m": 0.012675,
+    "3m": 0.022259,
+    "6m": 0.018804,
+    "12m": -0.000805
+   },
+   "rut": {
+    "tw": -0.011042,
+    "1m": 0.020653,
+    "3m": 0.037359,
+    "6m": 0.053535,
+    "12m": 0.006215
+   },
+   "hrl": {
+    "tw": 0.034294,
+    "1m": 0.005311,
+    "3m": 0.115718,
+    "6m": 0.118665,
+    "12m": 0.419741
+   },
+   "tsn": {
+    "tw": 0.024933,
+    "1m": -0.044925,
+    "3m": -0.015931,
+    "6m": 0.018141,
+    "12m": 0.193397
+   },
+   "gold": {
+    "tw": -0.018294,
+    "1m": -0.001086,
+    "3m": 0.003677,
+    "6m": -0.007103,
+    "12m": -0.105382
+   },
+   "oil": {
+    "tw": -0.1094,
+    "1m": -0.259294,
+    "3m": -0.318182,
+    "6m": -0.219674,
+    "12m": -0.440706
+   },
+   "btc": {
+    "tw": 0.002928,
+    "1m": -0.109797,
+    "3m": -0.355349,
+    "6m": -0.355857,
+    "12m": -0.042582
+   }
+  }
+ },
+ {
+  "year": 2015,
+  "thanksgiving": "2015-11-26",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Abe",
+  "alternate_name": "Honest",
+  "pardoned_weight_lb": 43.0,
+  "alternate_weight_lb": 42.0,
+  "origin": "CA",
+  "state": "CA",
+  "producer": "Foster Farms",
+  "destination": "Morven Park",
+  "name_theme": "patriotic",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2015-11-25",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-17",
+  "days_before_thanksgiving": 1,
+  "speech_words": 794,
+  "speech_laughter": 15,
+  "speech_applause": 0,
+  "speech_gobbles": 4,
+  "speech_turkey_mentions": 16,
+  "laughs_per_100_words": 1.889169,
+  "dinner_usd": 50.11,
+  "dinner_yoy": 0.014167,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 41.685694,
+  "macro": {
+   "vix": 15.19,
+   "t10y2y": 1.3,
+   "dgs10": 2.23,
+   "cpi": 237.733,
+   "unrate": 5.0,
+   "turkey_ppi": 278.4,
+   "feed_ppi": 201.1
+  },
+  "levels": {
+   "spx": 2088.870117,
+   "nasdaq": 5116.14,
+   "dji": 17813.390625,
+   "rut": 1198.02002,
+   "hrl": 27.308996,
+   "tsn": 37.704361,
+   "gold": 1070.5,
+   "oil": 41.22,
+   "btc": 328.205994
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.000464,
+    "1m": -0.013347,
+    "3m": -0.076151,
+    "6m": 0.000799,
+    "12m": 0.055461
+   },
+   "nasdaq": {
+    "tw": 0.004842,
+    "1m": -0.013223,
+    "3m": -0.112102,
+    "6m": -0.043245,
+    "12m": 0.051707
+   },
+   "dji": {
+    "tw": 6.7e-05,
+    "1m": -0.014664,
+    "3m": -0.074573,
+    "6m": 0.00214,
+    "12m": 0.071283
+   },
+   "rut": {
+    "tw": 0.011415,
+    "1m": -0.03611,
+    "3m": -0.146859,
+    "6m": -0.047579,
+    "12m": 0.120257
+   },
+   "hrl": {
+    "tw": 0.051739,
+    "1m": 0.085248,
+    "3m": 0.192989,
+    "6m": -0.051927,
+    "12m": -0.027394
+   },
+   "tsn": {
+    "tw": 0.032849,
+    "1m": 0.085312,
+    "3m": 0.315493,
+    "6m": 0.306368,
+    "12m": 0.188024
+   },
+   "gold": {
+    "tw": -0.016848,
+    "1m": 0.006259,
+    "3m": 0.157123,
+    "6m": 0.139748,
+    "12m": 0.110789
+   },
+   "oil": {
+    "tw": -0.007826,
+    "1m": -0.087336,
+    "3m": -0.263707,
+    "6m": 0.191169,
+    "12m": 0.13343
+   },
+   "btc": {
+    "tw": 0.11872,
+    "1m": 0.388314,
+    "3m": 0.294781,
+    "6m": 0.369868,
+    "12m": 1.255562
+   }
+  }
+ },
+ {
+  "year": 2016,
+  "thanksgiving": "2016-11-24",
+  "president": "Barack Obama",
+  "president_qid": "Q76",
+  "term": "Barack Obama (2009-2017)",
+  "party": "D",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Tater",
+  "alternate_name": "Tot",
+  "pardoned_weight_lb": 40.0,
+  "alternate_weight_lb": 39.5,
+  "origin": "Storm Lake, IA",
+  "state": "IA",
+  "producer": "",
+  "destination": "Virginia Tech",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "NTF lists order as 'Tot and Tater'",
+  "ceremony_date": "2016-11-23",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-16",
+  "days_before_thanksgiving": 1,
+  "speech_words": 1075,
+  "speech_laughter": 25,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 9,
+  "laughs_per_100_words": 2.325581,
+  "dinner_usd": 49.87,
+  "dinner_yoy": -0.004789,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 44.209344,
+  "macro": {
+   "vix": 12.43,
+   "t10y2y": 1.24,
+   "dgs10": 2.36,
+   "cpi": 241.741,
+   "unrate": 4.9,
+   "turkey_ppi": 246.3,
+   "feed_ppi": 193.1
+  },
+  "levels": {
+   "spx": 2204.719971,
+   "nasdaq": 5380.68,
+   "dji": 19083.179688,
+   "rut": 1342.089966,
+   "hrl": 26.56089,
+   "tsn": 44.793697,
+   "gold": 1189.099976,
+   "oil": 46.72,
+   "btc": 744.593994
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.004726,
+    "1m": 0.026793,
+    "3m": 0.07171,
+    "6m": 0.090565,
+    "12m": 0.177964
+   },
+   "nasdaq": {
+    "tw": 0.002334,
+    "1m": 0.015242,
+    "3m": 0.089199,
+    "6m": 0.145398,
+    "12m": 0.2763
+   },
+   "dji": {
+    "tw": 0.006743,
+    "1m": 0.044575,
+    "3m": 0.088686,
+    "6m": 0.101096,
+    "12m": 0.232823
+   },
+   "rut": {
+    "tw": 0.009638,
+    "1m": 0.021921,
+    "3m": 0.046025,
+    "6m": 0.030117,
+    "12m": 0.130148
+   },
+   "hrl": {
+    "tw": 0.0,
+    "1m": 0.002271,
+    "3m": 0.063914,
+    "6m": 0.014757,
+    "12m": -0.006976
+   },
+   "tsn": {
+    "tw": 0.011703,
+    "1m": 0.070443,
+    "3m": 0.081909,
+    "6m": 0.003538,
+    "12m": 0.37793
+   },
+   "gold": {
+    "tw": -0.027085,
+    "1m": -0.048104,
+    "3m": 0.036078,
+    "6m": 0.056093,
+    "12m": 0.0862
+   },
+   "oil": {
+    "tw": -0.028084,
+    "1m": 0.113228,
+    "3m": 0.147474,
+    "6m": 0.091396,
+    "12m": 0.23887
+   },
+   "btc": {
+    "tw": -0.012907,
+    "1m": 0.238237,
+    "3m": 0.500737,
+    "6m": 2.281842,
+    "12m": 9.796179
+   }
+  }
+ },
+ {
+  "year": 2017,
+  "thanksgiving": "2017-11-23",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2017-2021)",
+  "party": "R",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Drumstick",
+  "alternate_name": "Wishbone",
+  "pardoned_weight_lb": 36.0,
+  "alternate_weight_lb": 47.0,
+  "origin": "Alexandria, MN",
+  "state": "MN",
+  "producer": "",
+  "destination": "Virginia Tech",
+  "name_theme": "food",
+  "pair_style": "theme",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2017-11-21",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-21",
+  "days_before_thanksgiving": 2,
+  "speech_words": 742,
+  "speech_laughter": 9,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 12,
+  "laughs_per_100_words": 1.212938,
+  "dinner_usd": 49.12,
+  "dinner_yoy": -0.015039,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 52.872151,
+  "macro": {
+   "vix": 9.88,
+   "t10y2y": 0.58,
+   "dgs10": 2.32,
+   "cpi": 246.626,
+   "unrate": 4.2,
+   "turkey_ppi": 193.8,
+   "feed_ppi": 187.4
+  },
+  "levels": {
+   "spx": 2597.080078,
+   "nasdaq": 6867.36,
+   "dji": 23526.179688,
+   "rut": 1516.76001,
+   "hrl": 26.375612,
+   "tsn": 61.722588,
+   "gold": 1291.599976,
+   "oil": 57.88,
+   "btc": 8253.549805
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.001304,
+    "1m": 0.033214,
+    "3m": 0.040141,
+    "6m": 0.052447,
+    "12m": 0.02035
+   },
+   "nasdaq": {
+    "tw": 0.003888,
+    "1m": 0.013484,
+    "3m": 0.051092,
+    "6m": 0.081341,
+    "12m": 0.015274
+   },
+   "dji": {
+    "tw": -0.001392,
+    "1m": 0.052192,
+    "3m": 0.05405,
+    "6m": 0.057835,
+    "12m": 0.039892
+   },
+   "rut": {
+    "tw": 0.000178,
+    "1m": 0.017254,
+    "3m": 0.009942,
+    "6m": 0.073083,
+    "12m": -0.018777
+   },
+   "hrl": {
+    "tw": -0.003187,
+    "1m": 0.071783,
+    "3m": -0.041303,
+    "6m": 0.056472,
+    "12m": 0.352834
+   },
+   "tsn": {
+    "tw": 0.017834,
+    "1m": 0.016149,
+    "3m": -0.049645,
+    "6m": -0.126165,
+    "12m": -0.247724
+   },
+   "gold": {
+    "tw": 0.004371,
+    "1m": -0.012543,
+    "3m": 0.029731,
+    "6m": 0.009368,
+    "12m": -0.050945
+   },
+   "oil": {
+    "tw": 0.036946,
+    "1m": 0.006393,
+    "3m": 0.066517,
+    "6m": 0.241361,
+    "12m": -0.059952
+   },
+   "btc": {
+    "tw": 0.022603,
+    "1m": 0.675861,
+    "3m": 0.295249,
+    "6m": -0.084295,
+    "12m": -0.471023
+   }
+  }
+ },
+ {
+  "year": 2018,
+  "thanksgiving": "2018-11-22",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2017-2021)",
+  "party": "R",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Peas",
+  "alternate_name": "Carrots",
+  "pardoned_weight_lb": 39.0,
+  "alternate_weight_lb": 41.0,
+  "origin": "Huron, SD",
+  "state": "SD",
+  "producer": "",
+  "destination": "Virginia Tech",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2018-11-20",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-22",
+  "days_before_thanksgiving": 2,
+  "speech_words": 956,
+  "speech_laughter": 10,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 1.046025,
+  "dinner_usd": 48.9,
+  "dinner_yoy": -0.004479,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 54.190796,
+  "macro": {
+   "vix": 20.8,
+   "t10y2y": 0.25,
+   "dgs10": 3.06,
+   "cpi": 252.772,
+   "unrate": 3.8,
+   "turkey_ppi": 171.7,
+   "feed_ppi": 193.8
+  },
+  "levels": {
+   "spx": 2649.929932,
+   "nasdaq": 6972.25,
+   "dji": 24464.689453,
+   "rut": 1488.280029,
+   "hrl": 35.681824,
+   "tsn": 46.432392,
+   "gold": 1225.800049,
+   "oil": 54.41,
+   "btc": 4602.169922
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.003531,
+    "1m": -0.088044,
+    "3m": 0.050858,
+    "6m": 0.077866,
+    "12m": 0.171178
+   },
+   "nasdaq": {
+    "tw": 0.004365,
+    "1m": -0.091686,
+    "3m": 0.074125,
+    "6m": 0.11167,
+    "12m": 0.220009
+   },
+   "dji": {
+    "tw": -0.007345,
+    "1m": -0.08254,
+    "3m": 0.060894,
+    "6m": 0.053625,
+    "12m": 0.134954
+   },
+   "rut": {
+    "tw": 0.01339,
+    "1m": -0.131823,
+    "3m": 0.062744,
+    "6m": 0.029128,
+    "12m": 0.064289
+   },
+   "hrl": {
+    "tw": 0.016018,
+    "1m": -0.063614,
+    "3m": -0.045996,
+    "6m": -0.122074,
+    "12m": -0.040471
+   },
+   "tsn": {
+    "tw": 0.00119,
+    "1m": -0.116064,
+    "3m": 0.086764,
+    "6m": 0.397026,
+    "12m": 0.53589
+   },
+   "gold": {
+    "tw": 0.001641,
+    "1m": 0.022842,
+    "3m": 0.095856,
+    "6m": 0.048132,
+    "12m": 0.193588
+   },
+   "oil": {
+    "tw": 0.019105,
+    "1m": -0.165962,
+    "3m": 0.045764,
+    "6m": 0.128837,
+    "12m": 0.072597
+   },
+   "btc": {
+    "tw": -0.023532,
+    "1m": -0.153325,
+    "3m": -0.130884,
+    "6m": 0.668792,
+    "12m": 0.660684
+   }
+  }
+ },
+ {
+  "year": 2019,
+  "thanksgiving": "2019-11-28",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2017-2021)",
+  "party": "R",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Butter",
+  "alternate_name": "Bread",
+  "pardoned_weight_lb": 47.0,
+  "alternate_weight_lb": 45.0,
+  "origin": "Clinton, NC",
+  "state": "NC",
+  "producer": "Butterball",
+  "destination": "Virginia Tech",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2019-11-26",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-23",
+  "days_before_thanksgiving": 2,
+  "speech_words": 969,
+  "speech_laughter": 11,
+  "speech_applause": 0,
+  "speech_gobbles": 1,
+  "speech_turkey_mentions": 6,
+  "laughs_per_100_words": 1.135191,
+  "dinner_usd": 48.91,
+  "dinner_yoy": 0.000204,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 64.478223,
+  "macro": {
+   "vix": 11.75,
+   "t10y2y": 0.14,
+   "dgs10": 1.77,
+   "cpi": 257.155,
+   "unrate": 3.6,
+   "turkey_ppi": 200.8,
+   "feed_ppi": 194.3
+  },
+  "levels": {
+   "spx": 3153.629883,
+   "nasdaq": 8705.18,
+   "dji": 28164.0,
+   "rut": 1634.099976,
+   "hrl": 35.96888,
+   "tsn": 72.913132,
+   "gold": 1453.400024,
+   "oil": 58.12,
+   "btc": 7531.663574
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.000146,
+    "1m": 0.027394,
+    "3m": -0.011809,
+    "6m": -0.037259,
+    "12m": 0.150944
+   },
+   "nasdaq": {
+    "tw": 0.002028,
+    "1m": 0.034628,
+    "3m": 0.031658,
+    "6m": 0.081237,
+    "12m": 0.389334
+   },
+   "dji": {
+    "tw": -0.002499,
+    "1m": 0.017088,
+    "3m": -0.042835,
+    "6m": -0.092875,
+    "12m": 0.060662
+   },
+   "rut": {
+    "tw": 0.000166,
+    "1m": 0.021376,
+    "3m": -0.049777,
+    "6m": -0.121009,
+    "12m": 0.129074
+   },
+   "hrl": {
+    "tw": 0.005646,
+    "1m": 0.008467,
+    "3m": -0.01579,
+    "6m": 0.056379,
+    "12m": 0.065201
+   },
+   "tsn": {
+    "tw": 0.006832,
+    "1m": 0.014763,
+    "3m": -0.2109,
+    "6m": -0.299335,
+    "12m": -0.264593
+   },
+   "gold": {
+    "tw": 0.003973,
+    "1m": 0.041558,
+    "3m": 0.128389,
+    "6m": 0.178822,
+    "12m": 0.24226
+   },
+   "oil": {
+    "tw": -0.002232,
+    "1m": 0.062629,
+    "3m": -0.162595,
+    "6m": -0.43565,
+    "12m": -0.21576
+   },
+   "btc": {
+    "tw": 0.075207,
+    "1m": -0.032075,
+    "3m": 0.171125,
+    "6m": 0.218989,
+    "12m": 1.277136
+   }
+  }
+ },
+ {
+  "year": 2020,
+  "thanksgiving": "2020-11-26",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2017-2021)",
+  "party": "R",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Corn",
+  "alternate_name": "Cob",
+  "pardoned_weight_lb": null,
+  "alternate_weight_lb": null,
+  "origin": "West Liberty, IA",
+  "state": "IA",
+  "producer": "West Liberty Foods",
+  "destination": "Iowa State University",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2020-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-24",
+  "days_before_thanksgiving": 2,
+  "speech_words": 1017,
+  "speech_laughter": 4,
+  "speech_applause": 0,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 10,
+  "laughs_per_100_words": 0.393314,
+  "dinner_usd": 46.9,
+  "dinner_yoy": -0.041096,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 77.391256,
+  "macro": {
+   "vix": 21.25,
+   "t10y2y": 0.71,
+   "dgs10": 0.88,
+   "cpi": 260.319,
+   "unrate": 6.9,
+   "turkey_ppi": 235.5,
+   "feed_ppi": 198.0
+  },
+  "levels": {
+   "spx": 3629.649902,
+   "nasdaq": 12094.4,
+   "dji": 29872.470703,
+   "rut": 1845.02002,
+   "hrl": 38.314083,
+   "tsn": 53.620823,
+   "gold": 1805.5,
+   "oil": 45.58,
+   "btc": 18732.121094
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.000809,
+    "1m": 0.020225,
+    "3m": 0.08149,
+    "6m": 0.156032,
+    "12m": 0.295293
+   },
+   "nasdaq": {
+    "tw": 0.014,
+    "1m": 0.058732,
+    "3m": 0.12432,
+    "6m": 0.135898,
+    "12m": 0.310129
+   },
+   "dji": {
+    "tw": -0.004522,
+    "1m": 0.01096,
+    "3m": 0.069944,
+    "6m": 0.148986,
+    "12m": 0.198574
+   },
+   "rut": {
+    "tw": 0.000939,
+    "1m": 0.08614,
+    "3m": 0.238133,
+    "6m": 0.219103,
+    "12m": 0.26365
+   },
+   "hrl": {
+    "tw": -0.000212,
+    "1m": 0.006401,
+    "3m": 0.005602,
+    "6m": 0.051815,
+    "12m": -0.063986
+   },
+   "tsn": {
+    "tw": 0.003086,
+    "1m": 0.003795,
+    "3m": 0.067006,
+    "6m": 0.241333,
+    "12m": 0.312877
+   },
+   "gold": {
+    "tw": -0.012579,
+    "1m": 0.043035,
+    "3m": -0.004209,
+    "6m": 0.049958,
+    "12m": -0.011742
+   },
+   "oil": {
+    "tw": 0.019459,
+    "1m": 0.057043,
+    "3m": 0.386792,
+    "6m": 0.456999,
+    "12m": 0.718297
+   },
+   "btc": {
+    "tw": -0.104622,
+    "1m": 0.316711,
+    "3m": 1.653481,
+    "6m": 1.097691,
+    "12m": 2.057565
+   }
+  }
+ },
+ {
+  "year": 2021,
+  "thanksgiving": "2021-11-25",
+  "president": "Joe Biden",
+  "president_qid": "Q6279",
+  "term": "Joe Biden (2021-2025)",
+  "party": "D",
+  "term_year": 1,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Peanut Butter",
+  "alternate_name": "Jelly",
+  "pardoned_weight_lb": 40.0,
+  "alternate_weight_lb": 40.0,
+  "origin": "Jasper, IN",
+  "state": "IN",
+  "producer": "",
+  "destination": "Purdue University",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2021-11-19",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-25",
+  "days_before_thanksgiving": 6,
+  "speech_words": 1155,
+  "speech_laughter": 16,
+  "speech_applause": 0,
+  "speech_gobbles": 4,
+  "speech_turkey_mentions": 17,
+  "laughs_per_100_words": 1.385281,
+  "dinner_usd": 53.31,
+  "dinner_yoy": 0.136674,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 88.190958,
+  "macro": {
+   "vix": 18.58,
+   "t10y2y": 1.0,
+   "dgs10": 1.64,
+   "cpi": 276.55,
+   "unrate": 4.5,
+   "turkey_ppi": 284.399,
+   "feed_ppi": 247.26
+  },
+  "levels": {
+   "spx": 4701.459961,
+   "nasdaq": 15845.23,
+   "dji": 35804.378906,
+   "rut": 2331.459961,
+   "hrl": 35.862511,
+   "tsn": 70.39753,
+   "gold": 1784.300049,
+   "oil": 78.32,
+   "btc": 56280.425781
+  },
+  "returns": {
+   "spx": {
+    "tw": -0.020483,
+    "1m": 0.005175,
+    "3m": -0.101237,
+    "6m": -0.153725,
+    "12m": -0.143402
+   },
+   "nasdaq": {
+    "tw": -0.01797,
+    "1m": -0.012108,
+    "3m": -0.177198,
+    "6m": -0.278348,
+    "12m": -0.287778
+   },
+   "dji": {
+    "tw": -0.025534,
+    "1m": 0.004083,
+    "3m": -0.074645,
+    "6m": -0.102895,
+    "12m": -0.044976
+   },
+   "rut": {
+    "tw": -0.035191,
+    "1m": -0.038551,
+    "3m": -0.166149,
+    "6m": -0.228312,
+    "12m": -0.200707
+   },
+   "hrl": {
+    "tw": -0.010173,
+    "1m": 0.112483,
+    "3m": 0.116717,
+    "6m": 0.151641,
+    "12m": 0.16921
+   },
+   "tsn": {
+    "tw": -0.022826,
+    "1m": 0.029571,
+    "3m": 0.111361,
+    "6m": 0.08129,
+    "12m": -0.175763
+   },
+   "gold": {
+    "tw": 0.000953,
+    "1m": 0.015356,
+    "3m": 0.070672,
+    "6m": 0.035476,
+    "12m": -0.021689
+   },
+   "oil": {
+    "tw": 0.0,
+    "1m": -0.056563,
+    "3m": 0.176456,
+    "6m": 0.441267,
+    "12m": -0.00498
+   },
+   "btc": {
+    "tw": -0.06947,
+    "1m": -0.096983,
+    "3m": -0.337308,
+    "6m": -0.474731,
+    "12m": -0.704969
+   }
+  }
+ },
+ {
+  "year": 2022,
+  "thanksgiving": "2022-11-24",
+  "president": "Joe Biden",
+  "president_qid": "Q6279",
+  "term": "Joe Biden (2021-2025)",
+  "party": "D",
+  "term_year": 2,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Chocolate",
+  "alternate_name": "Chip",
+  "pardoned_weight_lb": 46.0,
+  "alternate_weight_lb": 47.0,
+  "origin": "Monroe, NC",
+  "state": "NC",
+  "producer": "National Turkey Federation",
+  "destination": "NC State University",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2022-11-21",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-26",
+  "days_before_thanksgiving": 3,
+  "speech_words": 1450,
+  "speech_laughter": 19,
+  "speech_applause": 0,
+  "speech_gobbles": 4,
+  "speech_turkey_mentions": 14,
+  "laughs_per_100_words": 1.310345,
+  "dinner_usd": 64.05,
+  "dinner_yoy": 0.201463,
+  "turkey_16lb_usd": null,
+  "price_to_dinner": 62.876815,
+  "macro": {
+   "vix": 20.35,
+   "t10y2y": -0.75,
+   "dgs10": 3.71,
+   "cpi": 298.007,
+   "unrate": 3.6,
+   "turkey_ppi": 374.26,
+   "feed_ppi": 298.742
+  },
+  "levels": {
+   "spx": 4027.26001,
+   "nasdaq": 11285.32,
+   "dji": 34194.058594,
+   "rut": 1863.52002,
+   "hrl": 41.930809,
+   "tsn": 58.02422,
+   "gold": 1745.599976,
+   "oil": 77.93,
+   "btc": 16610.707031
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.00563,
+    "1m": -0.045301,
+    "3m": -0.008991,
+    "6m": 0.021846,
+    "12m": 0.131444
+   },
+   "nasdaq": {
+    "tw": 0.004649,
+    "1m": -0.069777,
+    "3m": 0.019649,
+    "6m": 0.10623,
+    "12m": 0.264108
+   },
+   "dji": {
+    "tw": 0.0073,
+    "1m": -0.028956,
+    "3m": -0.033601,
+    "6m": -0.040771,
+    "12m": 0.031554
+   },
+   "rut": {
+    "tw": 0.004703,
+    "1m": -0.055052,
+    "3m": 0.016721,
+    "6m": -0.051794,
+    "12m": -0.036479
+   },
+   "hrl": {
+    "tw": 0.002435,
+    "1m": -0.071618,
+    "3m": -0.070601,
+    "6m": -0.198555,
+    "12m": -0.317967
+   },
+   "tsn": {
+    "tw": 0.000149,
+    "1m": -0.079589,
+    "3m": -0.073738,
+    "6m": -0.217093,
+    "12m": -0.260714
+   },
+   "gold": {
+    "tw": 0.008104,
+    "1m": 0.03357,
+    "3m": 0.054938,
+    "6m": 0.113485,
+    "12m": 0.1419
+   },
+   "oil": {
+    "tw": -0.054188,
+    "1m": 0.021045,
+    "3m": -0.051071,
+    "6m": -0.045682,
+    "12m": -0.0145
+   },
+   "btc": {
+    "tw": 0.020511,
+    "1m": 0.011212,
+    "3m": 0.45622,
+    "6m": 0.585412,
+    "12m": 1.244915
+   }
+  }
+ },
+ {
+  "year": 2023,
+  "thanksgiving": "2023-11-23",
+  "president": "Joe Biden",
+  "president_qid": "Q6279",
+  "term": "Joe Biden (2021-2025)",
+  "party": "D",
+  "term_year": 3,
+  "lame_duck": true,
+  "election_year": false,
+  "late_thanksgiving": false,
+  "official_pardon": true,
+  "pardoned_name": "Liberty",
+  "alternate_name": "Bell",
+  "pardoned_weight_lb": 42.5,
+  "alternate_weight_lb": 42.1,
+  "origin": "Willmar, MN",
+  "state": "MN",
+  "producer": "Jennie-O",
+  "destination": "University of Minnesota",
+  "name_theme": "patriotic",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "",
+  "ceremony_date": "2023-11-20",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-and-exchange-with-reporters-1",
+  "days_before_thanksgiving": 3,
+  "speech_words": 1027,
+  "speech_laughter": 10,
+  "speech_applause": 1,
+  "speech_gobbles": 0,
+  "speech_turkey_mentions": 4,
+  "laughs_per_100_words": 0.97371,
+  "dinner_usd": 61.17,
+  "dinner_yoy": -0.044965,
+  "turkey_16lb_usd": 27.35,
+  "price_to_dinner": 74.491092,
+  "macro": {
+   "vix": 12.85,
+   "t10y2y": -0.47,
+   "dgs10": 4.42,
+   "cpi": 307.696,
+   "unrate": 3.9,
+   "turkey_ppi": 229.699,
+   "feed_ppi": 258.438
+  },
+  "levels": {
+   "spx": 4556.620117,
+   "nasdaq": 14265.86,
+   "dji": 35273.03125,
+   "rut": 1795.540039,
+   "hrl": 28.59819,
+   "tsn": 42.896515,
+   "gold": 1992.800049,
+   "oil": 76.8,
+   "btc": 37432.339844
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.00466,
+    "1m": 0.043455,
+    "3m": 0.09331,
+    "6m": 0.164681,
+    "12m": 0.305509
+   },
+   "nasdaq": {
+    "tw": 0.003582,
+    "1m": 0.050969,
+    "3m": 0.092179,
+    "6m": 0.177745,
+    "12m": 0.329918
+   },
+   "dji": {
+    "tw": 0.008603,
+    "1m": 0.059902,
+    "3m": 0.094667,
+    "6m": 0.124685,
+    "12m": 0.243736
+   },
+   "rut": {
+    "tw": 0.013593,
+    "1m": 0.132785,
+    "3m": 0.110942,
+    "6m": 0.159378,
+    "12m": 0.316607
+   },
+   "hrl": {
+    "tw": 0.00832,
+    "1m": -0.025468,
+    "3m": -0.079248,
+    "6m": 0.107118,
+    "12m": -0.030445
+   },
+   "tsn": {
+    "tw": 0.006669,
+    "1m": 0.093234,
+    "3m": 0.129647,
+    "6m": 0.280841,
+    "12m": 0.376713
+   },
+   "gold": {
+    "tw": 0.000699,
+    "1m": 0.038288,
+    "3m": 0.020825,
+    "6m": 0.172822,
+    "12m": 0.342282
+   },
+   "oil": {
+    "tw": -0.044927,
+    "1m": -0.045703,
+    "3m": 0.027214,
+    "6m": 0.030599,
+    "12m": -0.083464
+   },
+   "btc": {
+    "tw": 0.053233,
+    "1m": 0.175398,
+    "3m": 0.384877,
+    "6m": 0.846594,
+    "12m": 1.631541
+   }
+  }
+ },
+ {
+  "year": 2024,
+  "thanksgiving": "2024-11-28",
+  "president": "Joe Biden",
+  "president_qid": "Q6279",
+  "term": "Joe Biden (2021-2025)",
+  "party": "D",
+  "term_year": 4,
+  "lame_duck": true,
+  "election_year": true,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Peach",
+  "alternate_name": "Blossom",
+  "pardoned_weight_lb": 41.0,
+  "alternate_weight_lb": 40.0,
+  "origin": "Northfield, MN",
+  "state": "MN",
+  "producer": "National Turkey Federation",
+  "destination": "Farmamerica",
+  "name_theme": "food",
+  "pair_style": "phrase",
+  "verified_by": "wikipedia+ntf+app",
+  "notes": "Named after Delaware state flower",
+  "ceremony_date": "2024-11-25",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-27",
+  "days_before_thanksgiving": 3,
+  "speech_words": 857,
+  "speech_laughter": 16,
+  "speech_applause": 1,
+  "speech_gobbles": 3,
+  "speech_turkey_mentions": 8,
+  "laughs_per_100_words": 1.866978,
+  "dinner_usd": 58.08,
+  "dinner_yoy": -0.050515,
+  "turkey_16lb_usd": 25.67,
+  "price_to_dinner": 103.284095,
+  "macro": {
+   "vix": 14.1,
+   "t10y2y": 0.06,
+   "dgs10": 4.25,
+   "cpi": 315.631,
+   "unrate": 4.1,
+   "turkey_ppi": 223.279,
+   "feed_ppi": 228.965
+  },
+  "levels": {
+   "spx": 5998.740234,
+   "nasdaq": 19060.48,
+   "dji": 44722.058594,
+   "rut": 2426.189941,
+   "hrl": 29.018446,
+   "tsn": 59.685936,
+   "gold": 2639.899902,
+   "oil": 69.03,
+   "btc": 95962.53125
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.001785,
+    "1m": -0.004651,
+    "3m": -0.007115,
+    "6m": -0.018369,
+    "12m": 0.135673
+   },
+   "nasdaq": {
+    "tw": 0.002221,
+    "1m": 0.034708,
+    "3m": 0.000775,
+    "6m": 0.002123,
+    "12m": 0.217949
+   },
+   "dji": {
+    "tw": 0.001122,
+    "1m": -0.03868,
+    "3m": -0.028821,
+    "6m": -0.058659,
+    "12m": 0.060486
+   },
+   "rut": {
+    "tw": 0.004298,
+    "1m": -0.07485,
+    "3m": -0.103875,
+    "6m": -0.147717,
+    "12m": 0.024701
+   },
+   "hrl": {
+    "tw": 0.025617,
+    "1m": -0.002193,
+    "3m": -0.091167,
+    "6m": -0.040547,
+    "12m": -0.241593
+   },
+   "tsn": {
+    "tw": 0.018717,
+    "1m": -0.09351,
+    "3m": -0.057076,
+    "6m": -0.127168,
+    "12m": -0.070474
+   },
+   "gold": {
+    "tw": 0.013619,
+    "1m": -0.00303,
+    "3m": 0.110118,
+    "6m": 0.256525,
+    "12m": 0.577787
+   },
+   "oil": {
+    "tw": -0.011441,
+    "1m": 0.032595,
+    "3m": -0.002318,
+    "6m": -0.094017,
+    "12m": -0.148052
+   },
+   "btc": {
+    "tw": 0.059533,
+    "1m": -0.018733,
+    "3m": -0.121042,
+    "6m": 0.123379,
+    "12m": -0.048739
+   }
+  }
+ },
+ {
+  "year": 2025,
+  "thanksgiving": "2025-11-27",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2025-)",
+  "party": "R",
+  "term_year": 1,
+  "lame_duck": false,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Gobble",
+  "alternate_name": "Waddle",
+  "pardoned_weight_lb": 52.0,
+  "alternate_weight_lb": 50.0,
+  "origin": "Wayne County, NC",
+  "state": "NC",
+  "producer": "",
+  "destination": "NC State University",
+  "name_theme": "other",
+  "pair_style": "theme",
+  "verified_by": "wikipedia+news+app",
+  "notes": "Ceremony Nov 25 2025; news cites Nahunta, NC (in Wayne County)",
+  "ceremony_date": "2025-11-25",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": "https://www.presidency.ucsb.edu/documents/remarks-the-thanksgiving-turkey-presentation-ceremony-28",
+  "days_before_thanksgiving": 2,
+  "speech_words": 3077,
+  "speech_laughter": 22,
+  "speech_applause": 0,
+  "speech_gobbles": 3,
+  "speech_turkey_mentions": 17,
+  "laughs_per_100_words": 0.714982,
+  "dinner_usd": 55.18,
+  "dinner_yoy": -0.049931,
+  "turkey_16lb_usd": 21.5,
+  "price_to_dinner": 123.461578,
+  "macro": {
+   "vix": 17.19,
+   "t10y2y": 0.55,
+   "dgs10": 4.0,
+   "cpi": null,
+   "unrate": null,
+   "turkey_ppi": 354.226,
+   "feed_ppi": 220.111
+  },
+  "levels": {
+   "spx": 6812.609863,
+   "nasdaq": 23214.69,
+   "dji": 47427.121094,
+   "rut": 2486.120117,
+   "hrl": 22.007782,
+   "tsn": 55.479622,
+   "gold": 4165.200195,
+   "oil": 58.81,
+   "btc": 90518.367188
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.012298,
+    "1m": 0.017222,
+    "3m": 0.019599,
+    "6m": 0.103888,
+    "12m": 0.054336
+   },
+   "nasdaq": {
+    "tw": 0.014771,
+    "1m": 0.0163,
+    "3m": -0.002697,
+    "6m": 0.149045,
+    "12m": 0.015986
+   },
+   "dji": {
+    "tw": 0.01282,
+    "1m": 0.02707,
+    "3m": 0.04333,
+    "6m": 0.067834,
+    "12m": 0.058107
+   },
+   "rut": {
+    "tw": 0.01397,
+    "1m": 0.0194,
+    "3m": 0.07128,
+    "6m": 0.174497,
+    "12m": 0.087663
+   },
+   "hrl": {
+    "tw": 0.010009,
+    "1m": 0.044339,
+    "3m": 0.103457,
+    "6m": -0.073181,
+    "12m": 0.049174
+   },
+   "tsn": {
+    "tw": 0.015926,
+    "1m": 0.020187,
+    "3m": 0.090743,
+    "6m": 0.159445,
+    "12m": 0.135445
+   },
+   "gold": {
+    "tw": 0.027754,
+    "1m": 0.093033,
+    "3m": 0.25473,
+    "6m": 0.080212,
+    "12m": -0.151109
+   },
+   "oil": {
+    "tw": 0.005665,
+    "1m": -0.037579,
+    "3m": 0.110355,
+    "6m": 0.570311,
+    "12m": 0.428669
+   },
+   "btc": {
+    "tw": 0.040958,
+    "1m": -0.035539,
+    "3m": -0.249212,
+    "6m": -0.178678,
+    "12m": -0.331686
+   }
+  }
+ },
+ {
+  "year": 2026,
+  "thanksgiving": "2026-11-26",
+  "president": "Donald Trump",
+  "president_qid": "Q22686",
+  "term": "Donald Trump (2025-)",
+  "party": "R",
+  "term_year": 2,
+  "lame_duck": false,
+  "election_year": false,
+  "late_thanksgiving": true,
+  "official_pardon": true,
+  "pardoned_name": "Freedom",
+  "alternate_name": "Feathers",
+  "pardoned_weight_lb": 42.0,
+  "alternate_weight_lb": 40.0,
+  "origin": "Pendleton County, WV",
+  "state": "WV",
+  "producer": "",
+  "destination": "Texas A&M University",
+  "name_theme": "patriotic",
+  "pair_style": "alliteration",
+  "verified_by": "wikipedia+news",
+  "notes": "Ceremony Nov 24 2026; weights conflict across outlets; transcript not yet on APP",
+  "ceremony_date": "2026-11-24",
+  "ceremony_type": "turkey_presentation",
+  "transcript_url": null,
+  "days_before_thanksgiving": 2,
+  "speech_words": null,
+  "speech_laughter": null,
+  "speech_applause": null,
+  "speech_gobbles": null,
+  "speech_turkey_mentions": null,
+  "laughs_per_100_words": null,
+  "dinner_usd": 58.63,
+  "dinner_yoy": 0.062523,
+  "turkey_16lb_usd": 23.68,
+  "price_to_dinner": 122.510315,
+  "macro": {
+   "vix": 28.29,
+   "t10y2y": 0.24,
+   "dgs10": 4.85,
+   "cpi": 337.476,
+   "unrate": 4.1,
+   "turkey_ppi": 381.649,
+   "feed_ppi": 259.209
+  },
+  "levels": {
+   "spx": 7182.779785,
+   "nasdaq": 23585.8,
+   "dji": 50182.949219,
+   "rut": 2704.060059,
+   "hrl": 23.09,
+   "tsn": 62.994038,
+   "gold": 3535.800049,
+   "oil": 84.02,
+   "btc": 60378.199219
+  },
+  "returns": {
+   "spx": {
+    "tw": 0.013387,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "nasdaq": {
+    "tw": 0.016684,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "dji": {
+    "tw": 0.015119,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "rut": {
+    "tw": 0.024343,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "hrl": {
+    "tw": -0.023636,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "tsn": {
+    "tw": -0.003469,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "gold": {
+    "tw": 0.021814,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "oil": {
+    "tw": 0.014591,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   },
+   "btc": {
+    "tw": 0.001985,
+    "1m": null,
+    "3m": null,
+    "6m": null,
+    "12m": null
+   }
+  }
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "year": 1987,
+  "nominal": 24.51,
+  "real": 71.926407,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1988,
+  "nominal": 26.61,
+  "real": 74.897718,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1989,
+  "nominal": 24.7,
+  "real": 66.472545,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1990,
+  "nominal": 28.85,
+  "real": 72.984877,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1991,
+  "nominal": 25.95,
+  "real": 63.830191,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1992,
+  "nominal": 26.39,
+  "real": 62.851035,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1993,
+  "nominal": 27.49,
+  "real": 63.717138,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1994,
+  "nominal": 28.4,
+  "real": 64.152064,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1995,
+  "nominal": 29.64,
+  "real": 65.164747,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1996,
+  "nominal": 31.66,
+  "real": 67.537864,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1997,
+  "nominal": 31.75,
+  "real": 66.345901,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1998,
+  "nominal": 33.09,
+  "real": 68.133501,
+  "turkey_16lb": null
+ },
+ {
+  "year": 1999,
+  "nominal": 33.83,
+  "real": 67.916794,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2000,
+  "nominal": 32.37,
+  "real": 62.818276,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2001,
+  "nominal": 35.04,
+  "real": 66.583103,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2002,
+  "nominal": 34.56,
+  "real": 64.366283,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2003,
+  "nominal": 36.28,
+  "real": 66.217573,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2004,
+  "nominal": 35.68,
+  "real": 63.108719,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2005,
+  "nominal": 36.78,
+  "real": 62.342377,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2006,
+  "nominal": 38.1,
+  "real": 63.684178,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2007,
+  "nominal": 42.26,
+  "real": 68.175992,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2008,
+  "nominal": 44.61,
+  "real": 69.378577,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2009,
+  "nominal": 42.91,
+  "real": 66.884495,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2010,
+  "nominal": 43.47,
+  "real": 66.975971,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2011,
+  "nominal": 49.2,
+  "real": 73.225222,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2012,
+  "nominal": 49.48,
+  "real": 72.087967,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2013,
+  "nominal": 49.04,
+  "real": 70.825925,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2014,
+  "nominal": 49.41,
+  "real": 70.229917,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2015,
+  "nominal": 50.11,
+  "real": 71.134097,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2016,
+  "nominal": 49.87,
+  "real": 69.619668,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2017,
+  "nominal": 49.12,
+  "real": 67.21441,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2018,
+  "nominal": 48.9,
+  "real": 65.28641,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2019,
+  "nominal": 48.91,
+  "real": 64.186779,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2020,
+  "nominal": 46.9,
+  "real": 60.80088,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2021,
+  "nominal": 53.31,
+  "real": 65.054585,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2022,
+  "nominal": 64.05,
+  "real": 72.532987,
+  "turkey_16lb": null
+ },
+ {
+  "year": 2023,
+  "nominal": 61.17,
+  "real": 67.090267,
+  "turkey_16lb": 27.35
+ },
+ {
+  "year": 2024,
+  "nominal": 58.08,
+  "real": 62.09975,
+  "turkey_16lb": 25.67
+ },
+ {
+  "year": 2025,
+  "nominal": 55.18,
+  "real": null,
+  "turkey_16lb": 21.5
+ },
+ {
+  "year": 2026,
+  "nominal": 58.63,
+  "real": 58.63,
+  "turkey_16lb": 23.68
+ }
+]

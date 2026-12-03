@@ -1,0 +1,277 @@
+[
+ {
+  "id": "heaviest",
+  "title_zh": "最重的火雞",
+  "unit": "lb",
+  "entries": [
+   {
+    "year": 1995,
+    "label": "(無名)",
+    "president": "Bill Clinton",
+    "value": 75.0
+   },
+   {
+    "year": 1997,
+    "label": "(無名)",
+    "president": "Bill Clinton",
+    "value": 60.0
+   },
+   {
+    "year": 2025,
+    "label": "Gobble",
+    "president": "Donald Trump",
+    "value": 52.0
+   }
+  ]
+ },
+ {
+  "id": "lightest",
+  "title_zh": "最輕的火雞",
+  "unit": "lb",
+  "entries": [
+   {
+    "year": 2002,
+    "label": "Katie",
+    "president": "George W. Bush",
+    "value": 30.0
+   },
+   {
+    "year": 1996,
+    "label": "Carl",
+    "president": "Bill Clinton",
+    "value": 35.0
+   },
+   {
+    "year": 2017,
+    "label": "Drumstick",
+    "president": "Donald Trump",
+    "value": 36.0
+   }
+  ]
+ },
+ {
+  "id": "most_laughs",
+  "title_zh": "最多笑聲的演講",
+  "unit": "次",
+  "entries": [
+   {
+    "year": 2016,
+    "label": "Tater",
+    "president": "Barack Obama",
+    "value": 25
+   },
+   {
+    "year": 2025,
+    "label": "Gobble",
+    "president": "Donald Trump",
+    "value": 22
+   },
+   {
+    "year": 2022,
+    "label": "Chocolate",
+    "president": "Joe Biden",
+    "value": 19
+   }
+  ]
+ },
+ {
+  "id": "longest_speech",
+  "title_zh": "最長的演講",
+  "unit": "字",
+  "entries": [
+   {
+    "year": 2025,
+    "label": "Gobble",
+    "president": "Donald Trump",
+    "value": 3077
+   },
+   {
+    "year": 1999,
+    "label": "Harry",
+    "president": "Bill Clinton",
+    "value": 2384
+   },
+   {
+    "year": 1993,
+    "label": "(無名)",
+    "president": "Bill Clinton",
+    "value": 1642
+   }
+  ]
+ },
+ {
+  "id": "shortest_speech",
+  "title_zh": "最短的演講",
+  "unit": "字",
+  "entries": [
+   {
+    "year": 1996,
+    "label": "Carl",
+    "president": "Bill Clinton",
+    "value": 259
+   },
+   {
+    "year": 1989,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 324
+   },
+   {
+    "year": 1991,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 372
+   }
+  ]
+ },
+ {
+  "id": "most_gobbles",
+  "title_zh": "火雞最吵",
+  "unit": "次",
+  "entries": [
+   {
+    "year": 2015,
+    "label": "Abe",
+    "president": "Barack Obama",
+    "value": 4
+   },
+   {
+    "year": 2021,
+    "label": "Peanut Butter",
+    "president": "Joe Biden",
+    "value": 4
+   },
+   {
+    "year": 2022,
+    "label": "Chocolate",
+    "president": "Joe Biden",
+    "value": 4
+   }
+  ]
+ },
+ {
+  "id": "earliest_pardon",
+  "title_zh": "最早赦免",
+  "unit": "天前",
+  "entries": [
+   {
+    "year": 1990,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 8
+   },
+   {
+    "year": 2004,
+    "label": "Biscuits",
+    "president": "George W. Bush",
+    "value": 8
+   },
+   {
+    "year": 1989,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 6
+   }
+  ]
+ },
+ {
+  "id": "best_6m",
+  "title_zh": "赦免後 6 個月最賺",
+  "unit": "%",
+  "entries": [
+   {
+    "year": 1990,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 0.190362
+   },
+   {
+    "year": 2012,
+    "label": "Cobbler",
+    "president": "Barack Obama",
+    "value": 0.190017
+   },
+   {
+    "year": 1988,
+    "label": "Woody",
+    "president": "Ronald Reagan",
+    "value": 0.186394
+   }
+  ]
+ },
+ {
+  "id": "worst_6m",
+  "title_zh": "赦免後 6 個月最慘",
+  "unit": "%",
+  "entries": [
+   {
+    "year": 2021,
+    "label": "Peanut Butter",
+    "president": "Joe Biden",
+    "value": -0.153725
+   },
+   {
+    "year": 2001,
+    "label": "Liberty",
+    "president": "George W. Bush",
+    "value": -0.044863
+   },
+   {
+    "year": 2009,
+    "label": "Courage",
+    "president": "Barack Obama",
+    "value": -0.038429
+   }
+  ]
+ },
+ {
+  "id": "priciest_dinner",
+  "title_zh": "最貴的晚餐 (實質)",
+  "unit": "USD",
+  "entries": [
+   {
+    "year": 1988,
+    "label": "Woody",
+    "president": "Ronald Reagan",
+    "value": 74.897718
+   },
+   {
+    "year": 2011,
+    "label": "Liberty",
+    "president": "Barack Obama",
+    "value": 73.225222
+   },
+   {
+    "year": 1990,
+    "label": "(無名)",
+    "president": "George H. W. Bush",
+    "value": 72.984877
+   }
+  ]
+ },
+ {
+  "id": "cheapest_dinner",
+  "title_zh": "最便宜的晚餐 (實質)",
+  "unit": "USD",
+  "entries": [
+   {
+    "year": 2026,
+    "label": "Freedom",
+    "president": "Donald Trump",
+    "value": 58.63
+   },
+   {
+    "year": 2020,
+    "label": "Corn",
+    "president": "Donald Trump",
+    "value": 60.80088
+   },
+   {
+    "year": 2024,
+    "label": "Peach",
+    "president": "Joe Biden",
+    "value": 62.09975
+   }
+  ]
+ }
+]

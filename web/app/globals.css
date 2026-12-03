@@ -1,0 +1,254 @@
+@import "tailwindcss";
+
+/* Theme: "Turkey Feathers" Thanksgiving palette (color-meanings.com, palette 12):
+   Coffee #6F523B, Lion #B18F6E, Tiffany blue #94C6C7, Avocado #677B34, Crimson #E10837.
+   Chrome (paper, ink, lines, brand) is derived from it; every text pair meets WCAG AA.
+
+   Data colors are a separate, validated set (dataviz validate_palette.js, both modes pass
+   lightness, chroma, CVD and contrast): returns use Tiffany-derived teal (up) vs pumpkin (down).
+   Red/green is avoided because red means "up" in Taiwan and "down" in the US; every value also
+   carries a +/- sign, so color is never the only cue. Crimson stays brand-only.
+
+   Mode: follows the OS unless the toggle stamps <html data-theme="light|dark">. */
+:root {
+  color-scheme: light;
+  --paper: #f7f1e8;
+  --card: #fffaf3;
+  --ink: #2a1f16;
+  --ink-2: #6f523b;
+  --ink-3: #86694e;
+  --line: #e6d6bf;
+  --grid: #ece0cd;
+  --brand: #c40a30;
+  --brand-ink: #ffffff;
+  --feather: #b18f6e;
+  --up: #0080a0;
+  --down: #cc5a14;
+  --series-2: #5f7a1e;
+  --shadow: rgb(42 31 22 / 0.28);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --paper: #1a1410;
+    --card: #241c16;
+    --ink: #f6ecdc;
+    --ink-2: #d2bb9c;
+    --ink-3: #ad9476;
+    --line: #3d3027;
+    --grid: #30261f;
+    --brand: #ff6b7f;
+    --brand-ink: #1a1410;
+    --feather: #8a6d50;
+    --up: #1aa3c4;
+    --down: #d9662a;
+    --series-2: #86a03a;
+    --shadow: rgb(0 0 0 / 0.6);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1a1410;
+  --card: #241c16;
+  --ink: #f6ecdc;
+  --ink-2: #d2bb9c;
+  --ink-3: #ad9476;
+  --line: #3d3027;
+  --grid: #30261f;
+  --brand: #ff6b7f;
+  --brand-ink: #1a1410;
+  --feather: #8a6d50;
+  --up: #1aa3c4;
+  --down: #d9662a;
+  --series-2: #86a03a;
+  --shadow: rgb(0 0 0 / 0.6);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-feather: var(--feather);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-display: var(--font-fraunces), ui-serif, Georgia, "Songti TC", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "PingFang TC", "Noto Sans TC",
+    "Microsoft JhengHei", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
+}
+
+/* Turkey tail-fan stripe in the five Turkey Feathers colors */
+.feather-stripe {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #6f523b 0 20%,
+    #b18f6e 20% 40%,
+    #94c6c7 40% 60%,
+    #677b34 60% 80%,
+    #e10837 80% 100%
+  );
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- Motion system ----------
+   One easing and three durations keep every interaction consistent:
+   fast 150ms (press), base 220ms (hover), slow 450ms (page / reveal). */
+:root {
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 450ms;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Theme switches cross-fade surfaces instead of snapping */
+  transition: background-color var(--dur-slow) var(--ease-out), color var(--dur-slow) var(--ease-out);
+}
+
+/* Every interactive element eases its hover state */
+a,
+button,
+select,
+input,
+summary,
+[role="button"] {
+  transition:
+    color var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+/* Press feedback: native buttons and anything marked .press */
+button:not(:disabled):active,
+select:active,
+.press:active {
+  transform: scale(0.96);
+}
+
+/* Cards and tiles that are links lift on hover and settle when pressed */
+.lift {
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    background-color var(--dur-slow) var(--ease-out);
+}
+.lift:hover {
+  transform: translateY(-3px);
+  border-color: var(--feather);
+  box-shadow: 0 14px 28px -14px var(--shadow);
+}
+.lift:active {
+  transform: translateY(-1px) scale(0.985);
+}
+
+/* Chart marks respond to the pointer */
+.mark {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+.mark:hover {
+  transform: scale(1.35);
+}
+.bar {
+  transition: opacity var(--dur-fast) var(--ease-out), filter var(--dur-fast) var(--ease-out);
+}
+.bar-group:hover .bar {
+  filter: brightness(1.15) saturate(1.1);
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+}
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Route change: app/template.tsx remounts per navigation */
+.page-enter {
+  animation: page-in var(--dur-slow) var(--ease-out) both;
+}
+.fade-in {
+  animation: fade-in var(--dur-base) var(--ease-out) both;
+}
+.grow-x {
+  animation: grow-x 700ms var(--ease-out) both;
+}
+
+/* Scroll reveal via scroll-driven animations; browsers without support just show content */
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 60%;
+  }
+}
+
+/* Theme toggle cross-fade (View Transitions API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--dur-slow);
+  animation-timing-function: var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-timeline: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+  .lift:hover,
+  .mark:hover {
+    transform: none;
+  }
+}

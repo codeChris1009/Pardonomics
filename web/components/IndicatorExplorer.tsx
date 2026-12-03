@@ -1,0 +1,103 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { FAMILY_LABEL, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
+import type { Family, Grade, Indicator } from "@/lib/schemas";
+import { IndicatorCard } from "./IndicatorCard";
+
+const FAMILIES: Family[] = ["turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "gobblealpha", "trend", "spurious"];
+
+function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      onClick={onClick}
+      className={`whitespace-nowrap rounded-full border px-3 py-1.5 text-xs ${
+        on ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-2 hover:border-ink-3"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
+export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
+  const [family, setFamily] = useState<Family | null>(null);
+  const [grades, setGrades] = useState<Set<Grade>>(new Set());
+  const [query, setQuery] = useState("");
+  const [horizon, setHorizon] = useState<"3m" | "6m" | "all">("6m");
+
+  const shown = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return indicators
+      .filter((i) => !family || i.family === family)
+      .filter((i) => grades.size === 0 || (i.grade !== null && grades.has(i.grade)))
+      .filter((i) => horizon === "all" || i.family === "gobblealpha" || !i.target || i.target.endsWith(`:${horizon}`))
+      .filter((i) => !q || `${i.name_zh} ${i.name_en} ${i.question_zh}`.toLowerCase().includes(q))
+      .sort((a, b) => (a.p ?? 1) - (b.p ?? 1));
+  }, [indicators, family, grades, query, horizon]);
+
+  const toggleGrade = (g: Grade) =>
+    setGrades((prev) => {
+      const next = new Set(prev);
+      if (next.has(g)) next.delete(g);
+      else next.add(g);
+      return next;
+    });
+
+  return (
+    <div>
+      <div className="sticky top-[57px] z-20 -mx-4 space-y-2 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur">
+        <div className="flex gap-2 overflow-x-auto pb-1">
+          <Chip on={family === null} onClick={() => setFamily(null)}>
+            全部
+          </Chip>
+          {FAMILIES.map((f) => (
+            <Chip key={f} on={family === f} onClick={() => setFamily(family === f ? null : f)}>
+              {FAMILY_LABEL[f]}
+            </Chip>
+          ))}
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {GRADE_ORDER.map((g) => (
+            <Chip key={g} on={grades.has(g)} onClick={() => toggleGrade(g)}>
+              {GRADE_ICON[g]} {GRADE_LABEL[g]}
+            </Chip>
+          ))}
+          <label className="ml-auto flex items-center gap-2 text-xs text-ink-2">
+            因子目標
+            <select
+              value={horizon}
+              onChange={(e) => {
+                const v = e.target.value;
+                if (v === "3m" || v === "6m" || v === "all") setHorizon(v);
+              }}
+              className="rounded-md border border-line bg-card px-2 py-1 text-xs"
+            >
+              <option value="6m">6 個月</option>
+              <option value="3m">3 個月</option>
+              <option value="all">全部</option>
+            </select>
+          </label>
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="搜尋指標, 例如 笑聲"
+            aria-label="搜尋指標"
+            className="w-full rounded-md border border-line bg-card px-3 py-1.5 text-sm sm:w-56"
+          />
+        </div>
+      </div>
+      <p className="mt-4 text-xs text-ink-3" aria-live="polite">
+        {shown.length} 個指標, 依 p 值由小到大排序
+      </p>
+      <div key={`${family}-${[...grades].join()}-${horizon}-${query}`} className="fade-in mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {shown.map((i) => (
+          <IndicatorCard key={i.id} indicator={i} />
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,139 @@
+{
+ "built_at": "2026-12-03T03:37:48+00:00",
+ "latest_year": 2026,
+ "n_resamples": 10000,
+ "seed": 20261126,
+ "series_through": {
+  "spx": "2026-12-02",
+  "nasdaq": "2026-12-01",
+  "dji": "2026-12-02",
+  "rut": "2026-12-02",
+  "hrl": "2026-12-02",
+  "tsn": "2026-12-02",
+  "gold": "2026-12-02",
+  "oil": "2026-12-01",
+  "btc": "2026-12-03",
+  "vix": "2026-12-01",
+  "t10y2y": "2026-12-02",
+  "dgs10": "2026-12-01",
+  "cpi": "2026-10-01",
+  "unrate": "2026-10-01",
+  "turkey_ppi": "2026-10-01",
+  "feed_ppi": "2026-10-01"
+ },
+ "cross_validation_max_diff": {
+  "spx": 0.001189,
+  "dji": 0.000422
+ },
+ "grades": {
+  "noise": 91,
+  "weak": 13,
+  "fragile": 2,
+  "significant": 5,
+  "descriptive": 4
+ },
+ "assets": [
+  {
+   "key": "spx",
+   "label": "S&P 500",
+   "label_zh": "標普 500"
+  },
+  {
+   "key": "nasdaq",
+   "label": "Nasdaq Composite",
+   "label_zh": "那斯達克綜合"
+  },
+  {
+   "key": "dji",
+   "label": "Dow Jones Industrial",
+   "label_zh": "道瓊工業"
+  },
+  {
+   "key": "rut",
+   "label": "Russell 2000",
+   "label_zh": "羅素 2000"
+  },
+  {
+   "key": "hrl",
+   "label": "Hormel Foods (Jennie-O)",
+   "label_zh": "荷美爾 (Jennie-O 火雞)"
+  },
+  {
+   "key": "tsn",
+   "label": "Tyson Foods",
+   "label_zh": "泰森食品"
+  },
+  {
+   "key": "gold",
+   "label": "Gold futures",
+   "label_zh": "黃金期貨"
+  },
+  {
+   "key": "oil",
+   "label": "WTI crude",
+   "label_zh": "WTI 原油"
+  },
+  {
+   "key": "btc",
+   "label": "Bitcoin",
+   "label_zh": "比特幣"
+  }
+ ],
+ "sources": [
+  {
+   "id": "wikipedia",
+   "title": "Wikipedia: National Thanksgiving Turkey Presentation",
+   "url": "https://en.wikipedia.org/wiki/National_Thanksgiving_Turkey_Presentation"
+  },
+  {
+   "id": "ntf",
+   "title": "National Turkey Federation: The President's Choice",
+   "url": "https://www.eatturkey.org/the-national-thanksgiving-turkey/presidents-choice/"
+  },
+  {
+   "id": "app",
+   "title": "The American Presidency Project (UCSB)",
+   "url": "https://www.presidency.ucsb.edu/"
+  },
+  {
+   "id": "afbf_yoy_pdf_2024",
+   "title": "AFBF Thanksgiving Dinner Cost Survey: Year Over Year Price Comparison 2024",
+   "url": "https://www.fb.org/imgz/Year-Over-Year-Price-Comparison-2024.pdf"
+  },
+  {
+   "id": "afbf_release_2025",
+   "title": "AFBF: Cost of Thanksgiving Dinner Declines (2025)",
+   "url": "https://www.fb.org/news-release/cost-of-thanksgiving-dinner-declines"
+  },
+  {
+   "id": "afbf_release_2026",
+   "title": "AFBF Market Intel: Thanksgiving Dinner Cost Ticks Upward in 2026",
+   "url": "https://www.fb.org/intel/markets/thanksgiving-dinner-cost-ticks-upward-in-2026"
+  },
+  {
+   "id": "wikidata",
+   "title": "Wikidata: President of the United States (Q11696)",
+   "url": "https://www.wikidata.org/wiki/Q11696"
+  },
+  {
+   "id": "fred",
+   "title": "Federal Reserve Economic Data (FRED)",
+   "url": "https://fred.stlouisfed.org/"
+  },
+  {
+   "id": "yahoo",
+   "title": "Yahoo Finance chart API (unofficial)",
+   "url": "https://finance.yahoo.com/"
+  },
+  {
+   "id": "news_2025",
+   "title": "CBS News: Trump pardons Gobble and Waddle",
+   "url": "https://www.cbsnews.com/news/trump-turkey-pardon-gobble-waddle"
+  },
+  {
+   "id": "news_2026",
+   "title": "Scripps News: Trump pardons Freedom and Feathers",
+   "url": "https://www.scrippsnews.com/politics/the-president/trump-offers-thanksgiving-pardons-for-turkeys-freedom-and-feathers-at-the-white-house"
+  }
+ ]
+}
