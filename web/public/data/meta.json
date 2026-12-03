@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-03T03:37:48+00:00",
+ "built_at": "2026-12-03T04:43:42+00:00",
  "latest_year": 2026,
  "n_resamples": 10000,
  "seed": 20261126,
@@ -26,9 +26,9 @@
   "dji": 0.000422
  },
  "grades": {
-  "noise": 91,
-  "weak": 13,
-  "fragile": 2,
+  "noise": 94,
+  "weak": 9,
+  "fragile": 3,
   "significant": 5,
   "descriptive": 4
  },

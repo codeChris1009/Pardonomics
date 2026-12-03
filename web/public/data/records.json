@@ -83,19 +83,19 @@
     "year": 2025,
     "label": "Gobble",
     "president": "Donald Trump",
-    "value": 3077
+    "value": 3071
    },
    {
     "year": 1999,
     "label": "Harry",
     "president": "Bill Clinton",
-    "value": 2384
+    "value": 2378
    },
    {
     "year": 1993,
     "label": "(無名)",
     "president": "Bill Clinton",
-    "value": 1642
+    "value": 1636
    }
   ]
  },
@@ -108,19 +108,19 @@
     "year": 1996,
     "label": "Carl",
     "president": "Bill Clinton",
-    "value": 259
+    "value": 253
    },
    {
     "year": 1989,
     "label": "(無名)",
     "president": "George H. W. Bush",
-    "value": 324
+    "value": 318
    },
    {
     "year": 1991,
     "label": "(無名)",
     "president": "George H. W. Bush",
-    "value": 372
+    "value": 366
    }
   ]
  },

@@ -47,7 +47,7 @@
   ],
   "mean_weight_lb": null,
   "mean_laughter": 1.75,
-  "mean_words": 450.0,
+  "mean_words": 444.0,
   "returns": {
    "3m": {
     "n": 4,
@@ -88,7 +88,7 @@
   ],
   "mean_weight_lb": 51.666667,
   "mean_laughter": 3.5,
-  "mean_words": 926.5,
+  "mean_words": 920.5,
   "returns": {
    "3m": {
     "n": 8,
@@ -129,7 +129,7 @@
   ],
   "mean_weight_lb": 41.0,
   "mean_laughter": 6.375,
-  "mean_words": 621.125,
+  "mean_words": 615.125,
   "returns": {
    "3m": {
     "n": 8,
@@ -170,7 +170,7 @@
   ],
   "mean_weight_lb": 43.0,
   "mean_laughter": 12.75,
-  "mean_words": 824.25,
+  "mean_words": 818.25,
   "returns": {
    "3m": {
     "n": 8,
@@ -203,7 +203,7 @@
   ],
   "mean_weight_lb": 40.666667,
   "mean_laughter": 8.5,
-  "mean_words": 921.0,
+  "mean_words": 915.0,
   "returns": {
    "3m": {
     "n": 4,
@@ -236,7 +236,7 @@
   ],
   "mean_weight_lb": 42.375,
   "mean_laughter": 15.25,
-  "mean_words": 1122.25,
+  "mean_words": 1116.25,
   "returns": {
    "3m": {
     "n": 4,
@@ -265,7 +265,7 @@
   ],
   "mean_weight_lb": 47.0,
   "mean_laughter": 22.0,
-  "mean_words": 3077.0,
+  "mean_words": 3071.0,
   "returns": {
    "3m": {
     "n": 1,
