@@ -33,7 +33,7 @@ _WEIGHTS_RE = re.compile(
 )
 _HOME_RE = re.compile(
     r"\b(?:reside|live|retire)\s+(?:on the campus of|at|in|to)\s+(?:the\s+)?"
-    r"([A-Z][^,.;]*?)(?=\s+in\s+[A-Z]|[,.;])"
+    r"([A-Z][^,.;]*?)(?=\s+(?:in|under|where|with|for)\s|[,.;])"
 )
 
 

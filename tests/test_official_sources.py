@@ -72,6 +72,13 @@ def test_ntf_release_finds_alternate_later_in_text() -> None:
     assert got["destination"] == "Talley Unit at NC State"
 
 
+def test_ntf_destination_stops_before_trailing_clause() -> None:
+    text = "The turkeys will retire to Texas A&M University under the care of the poultry team."
+    assert _values(ntf.parse(text, "https://ntf.test/2026"))["destination"] == (
+        "Texas A&M University"
+    )
+
+
 def test_afbf_reads_year_from_survey_ordinal() -> None:
     text = (
         "Overall $5.86 per person. Results from AFBF's 41st annual Thanksgiving dinner cost survey "
