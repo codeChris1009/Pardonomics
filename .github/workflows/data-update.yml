@@ -81,7 +81,12 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "chore(data): automatic update $(date -u +%F)" -F data/derived/update_report.md
+          {
+            echo "chore(data): automatic update $(date -u +%F)"
+            echo
+            cat data/derived/update_report.md
+          } > "$RUNNER_TEMP/commit-message.txt"
+          git commit -q -F "$RUNNER_TEMP/commit-message.txt"
           git fetch -q origin main
           git rebase -q origin/main
           git push -q origin HEAD:main
