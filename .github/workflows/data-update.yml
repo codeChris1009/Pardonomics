@@ -46,7 +46,10 @@ jobs:
       - name: Rebuild indicators
         run: uv run pardonomics build --resamples "${{ inputs.resamples || '10000' }}"
       - name: Detect new turkeys, transcripts, AFBF surveys
-        run: uv run pardonomics detect
+        # create-pull-request resets the worktree to main, so keep the report outside it
+        run: |
+          uv run pardonomics detect
+          cp data/derived/update_report.md "$RUNNER_TEMP/update_report.md"
       - name: Validate curated data and outputs
         run: uv run pytest -q
       - name: Open review PR
@@ -58,7 +61,7 @@ jobs:
           delete-branch: true
           commit-message: "chore(data): refresh indicators and detect new turkey data"
           title: "chore(data): scheduled data update"
-          body-path: data/derived/update_report.md
+          body-path: ${{ runner.temp }}/update_report.md
           labels: data-update
           add-paths: |
             data/derived/**
@@ -78,7 +81,7 @@ jobs:
             echo "- To let the bot open it next time: Settings -> Actions -> General -> Allow GitHub Actions to create and approve pull requests"
             echo "- Run: ${{ github.server_url }}/${REPO}/actions/runs/${{ github.run_id }}"
             echo
-            cat data/derived/update_report.md
+            cat "$RUNNER_TEMP/update_report.md"
           } > "$RUNNER_TEMP/issue.md"
           existing=$(gh issue list --repo "$REPO" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
           if [ -n "$existing" ]; then
