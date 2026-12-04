@@ -446,16 +446,20 @@ select:active,
   clip-path: inset(50%);
   white-space: nowrap;
 }
-/* Touch screens have no hover: the tooltip shows while the icon is pressed and held. Otherwise it
-   is not rendered at all, since even a transparent bubble would widen the page. */
+/* Touch screens have no hover: a finger on the icon opens its tooltip and it stays briefly after
+   the finger lifts (IconFx sets data-touch-open). Closed bubbles are not rendered at all. */
 @media (hover: none) {
   .tip-bubble {
     display: none;
   }
-  .tip:active > .tip-bubble {
+  .tip[data-touch-open] > .tip-bubble {
     display: block;
     opacity: 1;
     filter: none;
+    transform: translate(-50%, 0) scale(1);
+  }
+  .tip[data-touch-open]:is([data-align="start"], [data-align="end"]) > .tip-bubble {
+    transform: translate(0, 0) scale(1);
   }
 }
 

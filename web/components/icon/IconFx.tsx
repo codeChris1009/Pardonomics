@@ -5,6 +5,8 @@ import { useEffect } from "react";
 const HOST = "a, button, summary, [data-icon-host]";
 /** Longest press animation (ico-press 380ms, ico-redraw 460ms) plus slack. */
 const PRESS_MS = 520;
+/** How long a touch tooltip stays after the finger lifts, so it can be read. */
+const TOUCH_TIP_MS = 1200;
 
 /**
  * One document-level listener gives every icon its press animation, so pages stay server
@@ -13,12 +15,33 @@ const PRESS_MS = 520;
  * stamp for data-settled, which holds the hover story still until the pointer leaves or comes
  * back, so the hover animation does not replay right after the press.
  *
- * The empty passive touchstart listener makes iOS Safari apply :active, which is how a touch
- * screen shows an icon's tooltip (press and hold; see globals.css).
+ * Touch screens have no hover, so a finger on an icon opens its tooltip (data-touch-open) and it
+ * stays for TOUCH_TIP_MS after the finger lifts; touching anything else closes it.
  */
 export function IconFx() {
   useEffect(() => {
     const timers = new WeakMap<Element, number>();
+    let openTip: Element | null = null;
+    let closeTimer = 0;
+
+    const closeTouchTip = () => {
+      openTip?.removeAttribute("data-touch-open");
+      openTip = null;
+    };
+    const touchDown = (e: PointerEvent) => {
+      if (e.pointerType !== "touch") return;
+      window.clearTimeout(closeTimer);
+      const tip = e.target instanceof Element ? e.target.closest(".tip") : null;
+      if (tip !== openTip) closeTouchTip();
+      if (!tip) return;
+      tip.setAttribute("data-touch-open", "");
+      openTip = tip;
+    };
+    const touchUp = (e: PointerEvent) => {
+      if (e.pointerType !== "touch" || !openTip) return;
+      closeTimer = window.setTimeout(closeTouchTip, TOUCH_TIP_MS);
+    };
+
     const release = (e: PointerEvent) => {
       if (!(e.target instanceof Element)) return;
       e.target.querySelectorAll("svg.ico[data-settled]").forEach((svg) => svg.removeAttribute("data-settled"));
@@ -41,13 +64,17 @@ export function IconFx() {
         );
       });
     };
-    const touch = () => {};
-    document.addEventListener("touchstart", touch, { passive: true });
+    document.addEventListener("pointerdown", touchDown, true);
+    document.addEventListener("pointerup", touchUp, true);
+    document.addEventListener("pointercancel", touchUp, true);
     document.addEventListener("click", press, true);
     document.addEventListener("pointerleave", release, true);
     document.addEventListener("pointerenter", release, true);
     return () => {
-      document.removeEventListener("touchstart", touch);
+      window.clearTimeout(closeTimer);
+      document.removeEventListener("pointerdown", touchDown, true);
+      document.removeEventListener("pointerup", touchUp, true);
+      document.removeEventListener("pointercancel", touchUp, true);
       document.removeEventListener("click", press, true);
       document.removeEventListener("pointerleave", release, true);
       document.removeEventListener("pointerenter", release, true);
