@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct, turkeyName } from "@/lib/format";
 import type { YearRow } from "@/lib/schemas";
+import { Icon } from "./icon/Icon";
 
 type SortKey = "year" | "weight" | "laughter" | "dinner" | "spx3m" | "spx6m";
 
@@ -96,7 +97,9 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
               <th className="px-2 py-2 font-medium">火雞 (候補)</th>
               <th className="px-2 py-2 font-medium">總統</th>
               {header("weight", "體重 lb", "text-right")}
-              <th className="hidden px-2 py-2 font-medium lg:table-cell">產地 → 退休</th>
+              <th className="hidden px-2 py-2 font-medium lg:table-cell">
+                <span className="inline-flex items-center gap-1">產地 <Icon name="arrow" className="text-xs" title="到" /> 退休</span>
+              </th>
               {header("laughter", "笑聲", "text-right")}
               {header("dinner", "晚餐 USD", "text-right")}
               {header("spx3m", "標普 3 月", "text-right")}
@@ -118,7 +121,9 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
                 <td className="px-2 py-2 text-ink-2">{r.president}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.pardoned_weight_lb, r.pardoned_weight_lb && r.pardoned_weight_lb % 1 ? 1 : 0)}</td>
                 <td className="hidden px-2 py-2 text-xs text-ink-2 lg:table-cell">
-                  {r.origin || "-"} → {r.destination || "-"}
+                  <span className="inline-flex items-center gap-1">
+                    {r.origin || "-"} <Icon name="arrow" className="text-xs text-ink-3" title="退休到" /> {r.destination || "-"}
+                  </span>
                 </td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.speech_laughter)}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.dinner_usd, 2)}</td>

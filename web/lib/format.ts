@@ -1,3 +1,4 @@
+import type { IconName } from "@/components/icon/Icon";
 import { type Family, type Grade, type HorizonKey, HorizonSchema } from "./schemas";
 
 export function pct(v: number | null | undefined, digits = 1): string {
@@ -66,11 +67,11 @@ export function turkeyName(name: string): string {
   return name || "(無名)";
 }
 
-export const GRADE_ICON: Record<Grade, string> = {
-  significant: "✔",
-  fragile: "⚠",
-  weak: "ℹ",
-  noise: "⦸",
+export const GRADE_ICON: Record<Grade, IconName> = {
+  significant: "check",
+  fragile: "alert",
+  weak: "signal",
+  noise: "dice",
 };
 
 export const GRADE_ORDER: Grade[] = ["significant", "fragile", "weak", "noise"];

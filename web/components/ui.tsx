@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { Icon, type IconName } from "./icon/Icon";
+import { Tip } from "./icon/Tip";
 
 export function PageHeader({ kicker, title, children }: { kicker?: string; title: string; children?: ReactNode }) {
   return (
@@ -10,10 +12,25 @@ export function PageHeader({ kicker, title, children }: { kicker?: string; title
   );
 }
 
-export function Section({ title, lead, children, id }: { title: string; lead?: ReactNode; children: ReactNode; id?: string }) {
+export function Section({
+  title,
+  lead,
+  children,
+  id,
+  icon,
+}: {
+  title: string;
+  lead?: ReactNode;
+  children: ReactNode;
+  id?: string;
+  icon?: IconName;
+}) {
   return (
     <section id={id} className="mt-14 scroll-mt-20">
-      <h2 className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+      <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
+        {icon && <Icon name={icon} className="text-xl text-brand" />}
+        {title}
+      </h2>
       {lead && <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">{lead}</p>}
       <div className="reveal mt-5">{children}</div>
     </section>
@@ -24,10 +41,17 @@ export function Card({ children, className = "" }: { children: ReactNode; classN
   return <div className={`min-w-0 rounded-2xl border border-line bg-card p-4 sm:p-5 ${className}`}>{children}</div>;
 }
 
-export function Stat({ label, value, note }: { label: string; value: string; note?: string }) {
+export function Stat({ label, value, note, icon, hint }: { label: string; value: string; note?: string; icon?: IconName; hint?: string }) {
   return (
     <div className="reveal rounded-2xl border border-line bg-card p-4">
-      <div className="text-xs text-ink-3">{label}</div>
+      <div className="flex items-center justify-between gap-2 text-xs text-ink-3">
+        {label}
+        {icon && (
+          <Tip label={hint ?? label} align="end">
+            <Icon name={icon} className="text-base" />
+          </Tip>
+        )}
+      </div>
       <div className="mt-1 font-display text-3xl font-semibold tabular-nums">{value}</div>
       {note && <div className="mt-1 text-xs text-ink-2">{note}</div>}
     </div>

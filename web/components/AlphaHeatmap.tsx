@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { GRADE_ICON, HORIZON_LABEL, HORIZONS, pct } from "@/lib/format";
+import { GRADE_ICON, GRADE_LABEL, HORIZON_LABEL, HORIZONS, pct } from "@/lib/format";
+import { Icon } from "./icon/Icon";
 import type { Indicator, Meta } from "@/lib/schemas";
 
 /** Assets x horizons grid of GobbleAlpha (excess vs same-year random start). An HTML table, so
@@ -44,7 +45,7 @@ export function AlphaHeatmap({ indicators, assets }: { indicators: Indicator[]; 
                     >
                       <span className="font-semibold tabular-nums">{pct(v)}</span>
                       {ind.grade && ind.grade !== "noise" && (
-                        <span className="text-[10px] opacity-90">{GRADE_ICON[ind.grade]}</span>
+                        <Icon name={GRADE_ICON[ind.grade]} className="mt-0.5 text-[11px] opacity-90" title={GRADE_LABEL[ind.grade]} />
                       )}
                     </Link>
                   </td>
@@ -55,7 +56,16 @@ export function AlphaHeatmap({ indicators, assets }: { indicators: Indicator[]; 
         </tbody>
       </table>
       <p className="mt-3 text-xs text-ink-3">
-        藍色 (+) = 感恩節後買進贏過同年隨機一天; 橘色 (-) = 輸; ✔ 顯著、⚠ 可能是巧合、ℹ 微弱; 沒標記代表跟隨機沒差
+        <span>藍色 (+) = 感恩節後買進贏過同年隨機一天; 橘色 (-) = 輸; </span>
+        <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 align-middle">
+          {(["significant", "fragile", "weak"] as const).map((g) => (
+            <span key={g} className="inline-flex items-center gap-1">
+              <Icon name={GRADE_ICON[g]} className="text-[12px]" />
+              {GRADE_LABEL[g]}
+            </span>
+          ))}
+        </span>
+        <span>; 沒標記代表跟隨機沒差</span>
       </p>
     </div>
   );

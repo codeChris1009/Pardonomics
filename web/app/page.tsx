@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { AlphaHeatmap } from "@/components/AlphaHeatmap";
 import { GradeBadge } from "@/components/GradeBadge";
+import { Icon } from "@/components/icon/Icon";
+import { Tip } from "@/components/icon/Tip";
 import { IndicatorCard } from "@/components/IndicatorCard";
 import { TerrainLoader } from "@/components/TerrainLoader";
 import { Card, Section, Signed, Stat } from "@/components/ui";
@@ -37,12 +39,24 @@ export default function Home() {
             最後輸出 GobbleAlpha 咯咯超額報酬: 感恩節後 1 週到 12 個月, 九種市場的表現
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/indicators" className="press rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-brand-ink shadow-sm hover:-translate-y-0.5 hover:shadow-md">
-              進入指標實驗室
-            </Link>
-            <Link href="/turkeys" className="press rounded-full border border-line bg-card px-5 py-2.5 text-sm font-semibold hover:-translate-y-0.5 hover:border-feather">
-              翻閱火雞年鑑
-            </Link>
+            <Tip label="全部指標, 可篩選與搜尋">
+              <Link href="/indicators" className="press inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-brand-ink shadow-sm hover:shadow-md">
+                <Icon name="lab" className="text-base" />
+                進入指標實驗室
+              </Link>
+            </Tip>
+            <Tip label="1987 年起每一隻火雞">
+              <Link href="/turkeys" className="press inline-flex items-center gap-2 rounded-full border border-line bg-card px-5 py-2.5 text-sm font-semibold hover:border-feather">
+                <Icon name="book" className="text-base" />
+                翻閱火雞年鑑
+              </Link>
+            </Tip>
+            <Tip label="每個數值與指標代表什麼">
+              <Link href="/glossary" className="press inline-flex items-center gap-2 rounded-full border border-line bg-card px-5 py-2.5 text-sm font-semibold hover:border-feather">
+                <Icon name="glossary" className="text-base" />
+                指標辭典
+              </Link>
+            </Tip>
           </div>
         </div>
         <div className="relative h-[280px] min-w-0 sm:h-[380px]">
@@ -54,13 +68,14 @@ export default function Home() {
       </section>
 
       <section className="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <Stat label="受赦免火雞年份" value={`${years.length}`} note={`${years[0]?.year}-${latest?.year}, 正式赦免始於 1989`} />
-        <Stat label="指標數量" value={`${indicators.length}`} note={`${meta.n_resamples.toLocaleString()} 次排列/重抽樣`} />
-        <Stat label="統計顯著" value={`${significant.length}`} note="通過 BH-FDR 多重檢定校正" />
-        <Stat label="標普 6 個月 GobbleAlpha" value={pct(spx6?.effect)} note={spx6?.grade ? `證據等級: ${GRADE_LABEL[spx6.grade]}` : undefined} />
+        <Stat icon="turkey" hint="資料涵蓋的感恩節年份數" label="受赦免火雞年份" value={`${years.length}`} note={`${years[0]?.year}-${latest?.year}, 正式赦免始於 1989`} />
+        <Stat icon="grid" hint="檢定過的指標總數 (因子 x 市場 x 期間)" label="指標數量" value={`${indicators.length}`} note={`${meta.n_resamples.toLocaleString()} 次排列/重抽樣`} />
+        <Stat icon="check" hint="多重檢定校正後 q < 0.05 的指標數" label="統計顯著" value={`${significant.length}`} note="通過 BH-FDR 多重檢定校正" />
+        <Stat icon="alpha" hint="感恩節後買進持有 6 個月, 比同年隨機一天多賺多少" label="標普 6 個月 GobbleAlpha" value={pct(spx6?.effect)} note={spx6?.grade ? `證據等級: ${GRADE_LABEL[spx6.grade]}` : undefined} />
       </section>
 
       <Section
+        icon="turkey"
         title={`${reading.year} 年火雞讀數: ${reading.turkey} & ${reading.alternate}`}
         lead={`把今年的火雞丟進每一個分組因子, 看它落在哪一組、那一組歷史上之後 6 個月的標普 500 平均比全部年份多或少多少, ${reading.bullish} 個偏多、${reading.bearish} 個偏空; 純屬娛樂`}
       >
@@ -95,10 +110,17 @@ export default function Home() {
           <p className="mt-3 text-xs text-ink-3">
             全部年份平均 {pct(reading.overall_mean)}; 平均傾斜 {pct(reading.mean_tilt)}, 大多數訊號的證據等級是「純屬巧合」, 請當成星座運勢看待
           </p>
+          <Tip label="偏多、偏空與傾斜怎麼算" align="start" className="mt-2">
+            <Link href="/glossary#term-tilt" className="inline-flex items-center gap-1 text-xs font-medium text-brand hover:underline">
+              <Icon name="info" className="text-sm" />
+              這些數字代表什麼
+            </Link>
+          </Tip>
         </Card>
       </Section>
 
       <Section
+        icon="trend"
         title="真的有的趨勢"
         lead="通過多重檢定的結果, 全都是赦免典禮本身的變化, 而不是股市, 總統越來越愛講笑話, 火雞名字越來越像菜單"
       >
@@ -111,6 +133,7 @@ export default function Home() {
 
       {fragile.length > 0 && (
         <Section
+          icon="alert"
           title="最像真的巧合"
           lead={`單看 p < 0.05 很誘人, 但同時測了 ${graded.length} 個假設, 校正後就不成立, 這就是 p-hacking 的長相`}
         >
@@ -122,13 +145,13 @@ export default function Home() {
         </Section>
       )}
 
-      <Section title="GobbleAlpha 熱度圖" lead="感恩節後買進 vs 同一年隨便挑一天買進, 點任一格看每一年的長條圖">
+      <Section icon="alpha" title="GobbleAlpha 熱度圖" lead="感恩節後買進 vs 同一年隨便挑一天買進, 點任一格看每一年的長條圖">
         <Card>
           <AlphaHeatmap indicators={indicators} assets={meta.assets} />
         </Card>
       </Section>
 
-      <Section title="一句話結論">
+      <Section icon="check" title="一句話結論">
         <Card className="text-sm leading-relaxed text-ink-2">
           <p>
             感恩節後 6 個月, 標普 500 有 {plainPct(spx6?.extra.hit ?? null)} 的年份上漲, 但同年隨機挑一天買進也有{" "}

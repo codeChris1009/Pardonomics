@@ -2,11 +2,14 @@
 
 import { useEffect, useState } from "react";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
+import { Icon, type IconName } from "./icon/Icon";
+import { Tip } from "./icon/Tip";
 
 export type ThemeChoice = "system" | "light" | "dark";
 
 const NEXT: Record<ThemeChoice, ThemeChoice> = { system: "light", light: "dark", dark: "system" };
 const LABEL: Record<ThemeChoice, string> = { system: "跟隨系統", light: "淺色", dark: "深色" };
+const ICON: Record<ThemeChoice, IconName> = { system: "monitor", light: "sun", dark: "moon" };
 
 function readChoice(): ThemeChoice {
   const t = document.documentElement.dataset.theme;
@@ -36,16 +39,18 @@ export function ThemeToggle() {
     else apply();
   };
 
+  const label = `色彩模式: ${LABEL[choice]}, 點擊切換為${LABEL[NEXT[choice]]}`;
   return (
-    <button
-      type="button"
-      onClick={cycle}
-      className="inline-flex items-center gap-1.5 rounded-md border border-line px-2.5 py-1.5 text-sm text-ink-2 hover:border-feather hover:text-ink"
-      aria-label={`色彩模式: ${LABEL[choice]}, 點擊切換`}
-      title={`色彩模式: ${LABEL[choice]}`}
-    >
-      <span className="text-xs">{LABEL[choice]}</span>
-    </button>
+    <Tip label={label} side="bottom" align="end">
+      <button
+        type="button"
+        onClick={cycle}
+        className="grid size-9 place-items-center rounded-md border border-line text-ink-2 hover:border-feather hover:text-ink"
+        aria-label={label}
+      >
+        <Icon key={choice} name={ICON[choice]} className="theme-swap text-lg" />
+      </button>
+    </Tip>
   );
 }
 

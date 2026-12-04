@@ -3,6 +3,9 @@
 import { useMemo, useState } from "react";
 import { FAMILY_LABEL, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
 import type { Family, Grade, Indicator } from "@/lib/schemas";
+import { FAMILY_INFO } from "@/lib/glossary";
+import { Icon } from "./icon/Icon";
+import { Tip } from "./icon/Tip";
 import { IndicatorCard } from "./IndicatorCard";
 
 const FAMILIES: Family[] = ["turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "gobblealpha", "trend", "spurious"];
@@ -13,7 +16,7 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`whitespace-nowrap rounded-full border px-3 py-1.5 text-xs ${
+      className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs ${
         on ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-2 hover:border-ink-3"
       }`}
     >
@@ -55,6 +58,7 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
           </Chip>
           {FAMILIES.map((f) => (
             <Chip key={f} on={family === f} onClick={() => setFamily(family === f ? null : f)}>
+              <Icon name={FAMILY_INFO[f].icon} className="text-sm" />
               {FAMILY_LABEL[f]}
             </Chip>
           ))}
@@ -62,7 +66,8 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
         <div className="flex flex-wrap items-center gap-2">
           {GRADE_ORDER.map((g) => (
             <Chip key={g} on={grades.has(g)} onClick={() => toggleGrade(g)}>
-              {GRADE_ICON[g]} {GRADE_LABEL[g]}
+              <Icon name={GRADE_ICON[g]} className="text-sm" />
+              {GRADE_LABEL[g]}
             </Chip>
           ))}
           <label className="ml-auto flex items-center gap-2 text-xs text-ink-2">
@@ -80,14 +85,19 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
               <option value="all">全部</option>
             </select>
           </label>
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="搜尋指標, 例如 笑聲"
-            aria-label="搜尋指標"
-            className="w-full rounded-md border border-line bg-card px-3 py-1.5 text-sm sm:w-56"
-          />
+          <Tip label="搜尋指標名稱或問題" className="w-full sm:w-56">
+            <label className="relative w-full">
+              <Icon name="search" className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-sm text-ink-3" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="搜尋指標, 例如 笑聲"
+                aria-label="搜尋指標"
+                className="w-full rounded-md border border-line bg-card py-1.5 pl-8 pr-3 text-sm"
+              />
+            </label>
+          </Tip>
         </div>
       </div>
       <p className="mt-4 text-xs text-ink-3" aria-live="polite">

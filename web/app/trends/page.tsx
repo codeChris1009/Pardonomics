@@ -26,7 +26,7 @@ export default function TrendsPage() {
         真正在變的是這個傳統本身, 下面先看通過檢定的長期趨勢, 再逛偽相關博物館, 最後是感恩節晚餐帳單與紀錄榜
       </PageHeader>
 
-      <Section title="長期趨勢" lead="每一項都對年份做等級相關; 證據等級在同一個趨勢池裡做多重檢定校正">
+      <Section icon="trend" title="長期趨勢" lead="每一項都對年份做等級相關; 證據等級在同一個趨勢池裡做多重檢定校正">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {trends.map((i) => (
             <IndicatorCard key={i.id} indicator={i} />
@@ -35,6 +35,7 @@ export default function TrendsPage() {
       </Section>
 
       <Section
+        icon="unlink"
         title="偽相關博物館"
         lead="兩個都隨時間長大的東西, 畫在一起就會很像, 看水準值相關有多高, 再看逐年變化的相關剩多少"
       >
@@ -46,6 +47,7 @@ export default function TrendsPage() {
       </Section>
 
       <Section
+        icon="pot"
         title="感恩節晚餐帳單"
         lead={`AFBF 每年調查 10 人份經典感恩節晚餐的成本 (1986 起), 實質值以 10 月 CPI 換算成 ${meta.latest_year} 年美元`}
       >
@@ -66,7 +68,7 @@ export default function TrendsPage() {
         </Card>
       </Section>
 
-      <Section title="紀錄榜">
+      <Section icon="grid" title="紀錄榜">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {records.map((b) => (
             <Card key={b.id}>

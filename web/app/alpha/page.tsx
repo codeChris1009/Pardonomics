@@ -18,7 +18,7 @@ export default function AlphaPage() {
       <Card>
         <AlphaHeatmap indicators={indicators} assets={meta.assets} />
       </Card>
-      <Section title="逐年細看" lead="每根長條是一年, 虛線是同年隨機買進的平均, 點或滑過長條看火雞名字">
+      <Section icon="calendar" title="逐年細看" lead="每根長條是一年, 虛線是同年隨機買進的平均, 點或滑過長條看火雞名字">
         <Card>
           <AlphaExplorer indicators={indicators} assets={meta.assets} />
         </Card>

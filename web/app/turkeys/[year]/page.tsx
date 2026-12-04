@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Icon } from "@/components/icon/Icon";
+import { Tip } from "@/components/icon/Tip";
 import { Card, PageHeader, Signed } from "@/components/ui";
 import { load } from "@/lib/data";
 import { HORIZON_LABEL, HORIZONS, num, pct, turkeyName } from "@/lib/format";
@@ -54,13 +56,30 @@ export default async function YearPage({ params }: Params) {
   const next = years[idx + 1];
   return (
     <>
-      <nav className="mb-4 flex justify-between text-xs text-ink-3">
-        <Link href="/turkeys" className="hover:underline">
-          火雞年鑑
-        </Link>
+      <nav className="mb-4 flex justify-between text-xs text-ink-3" aria-label="年份導覽">
+        <Tip label="回到火雞年鑑" align="start">
+          <Link href="/turkeys" className="inline-flex items-center gap-1 hover:text-ink hover:underline">
+            <Icon name="book" className="text-sm" />
+            火雞年鑑
+          </Link>
+        </Tip>
         <span className="flex gap-4">
-          {prev && <Link href={`/turkeys/${prev.year}`} className="press hover:underline">← {prev.year}</Link>}
-          {next && <Link href={`/turkeys/${next.year}`} className="press hover:underline">{next.year} →</Link>}
+          {prev && (
+            <Tip label={`上一年: ${prev.year}`}>
+              <Link href={`/turkeys/${prev.year}`} className="press inline-flex items-center gap-1 hover:text-ink hover:underline">
+                <Icon name="arrow-left" className="text-sm" />
+                {prev.year}
+              </Link>
+            </Tip>
+          )}
+          {next && (
+            <Tip label={`下一年: ${next.year}`} align="end">
+              <Link href={`/turkeys/${next.year}`} className="press inline-flex items-center gap-1 hover:text-ink hover:underline">
+                {next.year}
+                <Icon name="arrow" className="text-sm" />
+              </Link>
+            </Tip>
+          )}
         </span>
       </nav>
       <PageHeader kicker={`${r.year} · ${r.president}`} title={`${turkeyName(r.pardoned_name)}${r.alternate_name ? ` & ${r.alternate_name}` : ""}`}>
@@ -69,7 +88,10 @@ export default async function YearPage({ params }: Params) {
       </PageHeader>
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
-          <h2 className="text-sm font-semibold">火雞</h2>
+          <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="turkey" className="text-base text-ink-3" />
+            火雞
+          </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label="體重">{r.pardoned_weight_lb ? `${r.pardoned_weight_lb} lb` : "-"}</Row>
             <Row label="候補體重">{r.alternate_weight_lb ? `${r.alternate_weight_lb} lb` : "-"}</Row>
@@ -104,7 +126,10 @@ export default async function YearPage({ params }: Params) {
           )}
         </Card>
         <Card>
-          <h2 className="text-sm font-semibold">典禮與演講</h2>
+          <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="mic" className="text-base text-ink-3" />
+            典禮與演講
+          </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label="典禮日期">{r.ceremony_date ?? "-"}</Row>
             <Row label="提前天數">{r.days_before_thanksgiving ?? "-"}</Row>
@@ -115,13 +140,19 @@ export default async function YearPage({ params }: Params) {
             <Row label="說 turkey">{num(r.speech_turkey_mentions)} 次</Row>
           </dl>
           {r.transcript_url && (
-            <a href={r.transcript_url} className="mt-3 inline-block text-xs text-brand hover:underline" rel="noopener">
-              逐字稿 (American Presidency Project) →
-            </a>
+            <Tip label="官方逐字稿 (另開原始來源)" align="start" className="mt-3">
+              <a href={r.transcript_url} className="inline-flex items-center gap-1 text-xs text-brand hover:underline" rel="noopener">
+                <Icon name="external" className="text-sm" />
+                逐字稿 ({r.transcript_url.includes("govinfo.gov") ? "GovInfo" : "American Presidency Project"})
+              </a>
+            </Tip>
           )}
         </Card>
         <Card>
-          <h2 className="text-sm font-semibold">餐桌與總體</h2>
+          <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="pot" className="text-base text-ink-3" />
+            餐桌與總體
+          </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label="AFBF 晚餐 (10 人)">{r.dinner_usd ? `$${num(r.dinner_usd, 2)}` : "-"}</Row>
             <Row label="晚餐年增">{pct(r.dinner_yoy)}</Row>
@@ -134,7 +165,10 @@ export default async function YearPage({ params }: Params) {
         </Card>
       </div>
       <Card className="mt-4">
-        <h2 className="text-sm font-semibold">感恩節後的市場</h2>
+        <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="alpha" className="text-base text-ink-3" />
+            感恩節後的市場
+          </h2>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[520px] text-sm">
             <thead className="text-left text-xs text-ink-3">

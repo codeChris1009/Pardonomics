@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces } from "next/font/google";
 import Link from "next/link";
+import { Icon } from "@/components/icon/Icon";
+import { IconFx } from "@/components/icon/IconFx";
+import { Tip } from "@/components/icon/Tip";
 import { Nav } from "@/components/Nav";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
 import { load } from "@/lib/data";
@@ -39,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-card focus:px-3 focus:py-2">
           跳到主要內容
         </a>
+        <IconFx />
         <Nav />
         <main id="main" className="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:pt-12">
           {children}
@@ -48,20 +52,27 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p className="leading-relaxed">
               Pardonomics 是娛樂與統計教育專案, 不是投資建議, 每個指標都附上多重檢定後的證據等級; 多數「規律」是巧合, 這正是重點
             </p>
-            <p className="sm:text-right">
-              資料更新 {meta.built_at.slice(0, 10)} ·{" "}
-              <Link href="/method" className="underline">
-                方法與資料來源
-              </Link>{" "}
-              ·{" "}
-              <a href={SITE.apiDocs} className="underline">
-                API 文件
-              </a>{" "}
-              ·{" "}
-              <a href={SITE.repo} className="underline">
-                GitHub
-              </a>
-            </p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:justify-end">
+              <span>資料更新 {meta.built_at.slice(0, 10)}</span>
+              <Tip label="方法、資料來源與自動更新">
+                <Link href="/method" className="inline-flex items-center gap-1 underline-offset-4 hover:text-ink hover:underline">
+                  <Icon name="method" className="text-sm" />
+                  方法與資料來源
+                </Link>
+              </Tip>
+              <Tip label="互動式 API 文件">
+                <a href={SITE.apiDocs} className="inline-flex items-center gap-1 underline-offset-4 hover:text-ink hover:underline">
+                  <Icon name="code" className="text-sm" />
+                  API 文件
+                </a>
+              </Tip>
+              <Tip label="原始碼 (GitHub, 另開新頁)" align="end">
+                <a href={SITE.repo} className="inline-flex items-center gap-1 underline-offset-4 hover:text-ink hover:underline">
+                  <Icon name="external" className="text-sm" />
+                  GitHub
+                </a>
+              </Tip>
+            </div>
           </div>
         </footer>
       </body>

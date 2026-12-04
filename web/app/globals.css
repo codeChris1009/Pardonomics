@@ -236,6 +236,229 @@ select:active,
   animation-timing-function: var(--ease-out);
 }
 
+
+/* Component CSS sits in a layer so Tailwind utilities (md:hidden, size-*) still override it */
+@layer components {
+/* ---------- Icons ----------
+   Authored SVG (components/icon/Icon.tsx). Hover tells each icon's own small story through
+   its .fx-* parts; a press redraws every stroke (pathLength=1, so dash 1 = the whole path). */
+.ico {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ico :where(.fx-a, .fx-b, .fx-c) {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes fx-nudge { 40% { transform: translateX(3px); } }
+@keyframes fx-nudge-down { 40% { transform: translateY(2.5px); } }
+@keyframes fx-nudge-diag { 40% { transform: translate(2px, -2px); } }
+@keyframes fx-rise { 25% { transform: scaleY(0.45); } 70% { transform: scaleY(1.1); } }
+@keyframes fx-bob { 35% { transform: translateY(-3px); } 70% { transform: translateY(0.5px); } }
+@keyframes fx-flip { 45% { transform: scaleX(0.15); } }
+@keyframes fx-swing { 25% { transform: rotate(-14deg); } 60% { transform: rotate(9deg); } 85% { transform: rotate(-3deg); } }
+@keyframes fx-spin { to { transform: rotate(180deg); } }
+@keyframes fx-quarter { to { transform: rotate(90deg); } }
+@keyframes fx-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes fx-spread-a { 45% { transform: translate(-2.5px, 0); } }
+@keyframes fx-spread-b { 45% { transform: translate(2.5px, 0); } }
+@keyframes fx-shake { 20%, 60% { transform: rotate(-8deg); } 40%, 80% { transform: rotate(8deg); } }
+@keyframes fx-roll { 60% { transform: rotate(200deg) scale(0.9); } to { transform: rotate(180deg); } }
+@keyframes fx-steam { 0% { transform: translateY(2px); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(-2.5px); opacity: 0.2; } }
+@keyframes fx-ping { 50% { transform: scaleY(1.6); opacity: 0.4; } }
+@keyframes fx-stretch { 50% { transform: scaleX(0.55); } }
+@keyframes fx-lift { 45% { transform: translateY(-2.5px); } }
+
+/* The theme icon that replaces the old one turns in, like a dial settling on the new mode */
+@keyframes theme-swap {
+  from { opacity: 0; transform: rotate(-90deg) scale(0.6); }
+}
+.theme-swap {
+  animation: theme-swap var(--dur-slow) var(--ease-out);
+}
+
+@keyframes ico-press {
+  30% { transform: scale(0.8); }
+  65% { transform: scale(1.14); }
+}
+@keyframes ico-redraw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@media (hover: hover) {
+  :is(a, button, summary, [data-icon-host]):hover .ico {
+    --fx-d: 420ms;
+  }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="nudge"] .fx-a { animation: fx-nudge var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="nudge-down"] .fx-a { animation: fx-nudge-down var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="nudge-diag"] .fx-a { animation: fx-nudge-diag var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="rise"] :is(.fx-a, .fx-b, .fx-c) { animation: fx-rise var(--fx-d) var(--ease-out); transform-origin: 50% 100%; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="rise"] .fx-b { animation-delay: 70ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="rise"] .fx-c { animation-delay: 140ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="bob"] .fx-a { animation: fx-bob var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="bob"] .fx-b { animation: fx-bob var(--fx-d) var(--ease-out) 90ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="flip"] .fx-a { animation: fx-flip var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="swing"] .fx-a { animation: fx-swing 640ms var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="swing"] .fx-b { animation: fx-swing 640ms var(--ease-out) 80ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="spin"] .fx-a { animation: fx-spin 640ms var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="quarter"] .fx-a { animation: fx-quarter 320ms var(--ease-out) both; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="draw"] :is(.fx-a, .fx-b) { stroke-dasharray: 1; animation: fx-draw 560ms var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="spread"] .fx-a { animation: fx-spread-a var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="spread"] .fx-b { animation: fx-spread-b var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="shake"] .fx-a { animation: fx-shake 480ms var(--ease-out); transform-origin: 50% 90%; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="roll"] .fx-a { animation: fx-roll 600ms var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="steam"] :is(.fx-a, .fx-b) { animation: fx-steam 900ms var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="steam"] .fx-b { animation-delay: 180ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="ping"] .fx-a { animation: fx-ping var(--fx-d) var(--ease-out) 2; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="stretch"] .fx-a { animation: fx-stretch var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="stretch"] .fx-b { animation: fx-stretch var(--fx-d) var(--ease-out) 60ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="stretch"] .fx-c { animation: fx-stretch var(--fx-d) var(--ease-out) 120ms; }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="lift"] .fx-a { animation: fx-lift var(--fx-d) var(--ease-out); }
+  :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="lift"] .fx-b { animation: fx-lift var(--fx-d) var(--ease-out) 70ms; }
+}
+
+/* Press: the whole glyph squashes and springs back while its static strokes redraw; the parts
+   that tell the hover story keep telling it (a click always happens under a hovering pointer) */
+.ico[data-pressed] {
+  animation: ico-press 380ms var(--ease-out);
+}
+.ico[data-pressed] :is(path, circle) {
+  stroke-dasharray: 1;
+  animation: ico-redraw 460ms var(--ease-out) both;
+}
+
+/* ---------- Tooltip ----------
+   Names what an icon does. Hover waits for the pointer to settle (delay on entry only);
+   keyboard focus shows it at once. Hidden on touch, where the control's own label carries. */
+.tip {
+  position: relative;
+  display: inline-flex;
+}
+.tip-bubble {
+  position: absolute;
+  z-index: 50;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  width: max-content;
+  max-width: 16rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 0.45rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: normal;
+  text-align: left;
+  box-shadow: 0 6px 16px -6px var(--shadow);
+  pointer-events: none;
+  opacity: 0;
+  filter: blur(2px);
+  transform: translate(-50%, 4px) scale(0.96);
+  transform-origin: 50% 100%;
+  transition:
+    opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out),
+    filter var(--dur-fast) var(--ease-out);
+}
+.tip-bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  border: 5px solid transparent;
+  border-top-color: var(--ink);
+  transform: translateX(-50%);
+}
+.tip[data-side="bottom"] > .tip-bubble {
+  bottom: auto;
+  top: calc(100% + 8px);
+  transform-origin: 50% 0%;
+  transform: translate(-50%, -4px) scale(0.96);
+}
+.tip[data-side="bottom"] > .tip-bubble::after {
+  top: auto;
+  bottom: 100%;
+  border-top-color: transparent;
+  border-bottom-color: var(--ink);
+}
+.tip[data-align="start"] > .tip-bubble { left: 0; transform: translate(0, 4px) scale(0.96); }
+.tip[data-align="start"] > .tip-bubble::after { left: 0.9rem; }
+.tip[data-align="end"] > .tip-bubble { left: auto; right: 0; transform: translate(0, 4px) scale(0.96); }
+.tip[data-align="end"] > .tip-bubble::after { left: auto; right: 0.9rem; transform: translateX(50%); }
+.tip[data-side="bottom"][data-align="start"] > .tip-bubble,
+.tip[data-side="bottom"][data-align="end"] > .tip-bubble { transform: translate(0, -4px) scale(0.96); }
+
+@media (hover: hover) {
+  .tip:hover > .tip-bubble {
+    transition-delay: 280ms;
+  }
+  .tip:hover > .tip-bubble,
+  .tip:has(:focus-visible) > .tip-bubble {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate(-50%, 0) scale(1);
+  }
+  .tip:is([data-align="start"], [data-align="end"]):is(:hover, :has(:focus-visible)) > .tip-bubble {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* ---------- Progressive disclosure ----------
+   .unfold animates height through grid rows (no measuring); the content arrives slightly
+   blurred and settles, so a new depth reads as surfacing rather than popping in. */
+.unfold {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--dur-slow) var(--ease-out);
+}
+.unfold[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.unfold-inner {
+  min-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  filter: blur(4px);
+  transform: translateY(-6px);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    filter var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+}
+.unfold[data-open="true"] > .unfold-inner {
+  opacity: 1;
+  filter: blur(0);
+  transform: none;
+  transition-delay: 60ms;
+}
+.depth-pip {
+  transition:
+    width var(--dur-slow) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out);
+}
+/* rotate (not transform) so it composes with any icon animation; the turn is its own press feedback */
+.accordion-icon {
+  transition: rotate var(--dur-base) var(--ease-out);
+}
+[aria-expanded="true"] > .accordion-icon,
+details[open] > summary .accordion-icon {
+  rotate: 180deg;
+}
+.ico.accordion-icon[data-pressed] {
+  animation: none;
+}
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -250,5 +473,22 @@ select:active,
   .lift:hover,
   .mark:hover {
     transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    transition-delay: 0s !important;
+  }
+  /* Hover intent is not motion: the tooltip still waits for the pointer to settle */
+  .tip:hover > .tip-bubble {
+    transition-delay: 280ms !important;
+  }
+  /* Disclosure keeps a short fade and its height change, without blur or travel */
+  .unfold-inner,
+  .unfold[data-open="true"] > .unfold-inner {
+    filter: none;
+    transform: none;
+    transition: opacity 150ms var(--ease-out) !important;
   }
 }

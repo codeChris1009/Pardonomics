@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Explain, type Layer, TermList, type TermItem } from "@/components/Explain";
 import { GradeBadge } from "@/components/GradeBadge";
+import { Icon } from "@/components/icon/Icon";
+import { Tip } from "@/components/icon/Tip";
 import { IndicatorChart } from "@/components/IndicatorChart";
 import { Card, PageHeader } from "@/components/ui";
 import { load } from "@/lib/data";
-import { FAMILY_LABEL, GRADE_HINT, pct, pValue, signed } from "@/lib/format";
-import type { Indicator } from "@/lib/schemas";
+import { FAMILY_LABEL, GRADE_HINT, GRADE_LABEL, pct, pValue, signed } from "@/lib/format";
+import { effectTerm, FAMILY_INFO, factorInfo, GRADE_TERM, TERMS } from "@/lib/glossary";
+import type { Chart, Indicator } from "@/lib/schemas";
 
 export function generateStaticParams() {
   return load("indicators").map((i) => ({ id: i.id }));
@@ -37,6 +41,77 @@ const METHOD_TEXT: Record<Indicator["method"], string> = {
     "兩個都隨時間上升的數列, 水準值會高度相關; 改看逐年變化 (差分) 後相關幾乎消失, 這不是檢定, 而是教學展示",
 };
 
+function chartReading(chart: Chart): string {
+  switch (chart.type) {
+    case "bars":
+      return "每根長條是一年感恩節後的報酬, 虛線是同一年隨機挑一天買進的平均; 長條多數高過虛線, 才代表感恩節真的特別";
+    case "groups":
+      return "每一欄是一組年份: 每個點是一年的報酬, 色塊與粗橫線是該組平均, 下方標出平均、上漲比例與年數; 兩組色塊差距就是平均報酬差";
+    case "scatter":
+      return `每個點是一年: 橫軸是${chart.x_label}, 縱軸是${chart.y_label}; 點如果由左下往右上排, 相關為正`;
+  }
+}
+
+function layers(ind: Indicator): Layer[] {
+  const info = factorInfo(ind.id);
+  const term = TERMS[effectTerm(ind)];
+  const verdict = ind.grade ? `${GRADE_LABEL[ind.grade]}: ${GRADE_TERM[ind.grade]}` : TERMS.diff_r.read;
+  return [
+    {
+      title: "一句話",
+      body: (
+        <>
+          <p>{info?.one ?? ind.question_zh}</p>
+          <p className="mt-2 font-medium text-ink">{verdict}</p>
+        </>
+      ),
+    },
+    {
+      title: "怎麼讀這些數字",
+      reveal: "看怎麼讀",
+      body: (
+        <ul className="list-disc space-y-1.5 pl-4">
+          <li>
+            <span className="font-medium text-ink">{ind.effect_label}</span>: {term.read}
+          </li>
+          {info && <li>{info.read}</li>}
+          <li>{chartReading(ind.chart)}</li>
+        </ul>
+      ),
+    },
+    {
+      title: "怎麼算的",
+      reveal: "看完整算法",
+      body: (
+        <>
+          {info && <p>{info.how}</p>}
+          <p className="mt-2">{METHOD_TEXT[ind.method]}</p>
+          <p className="mt-2">{ind.method === "spurious" ? TERMS.level_r.how : TERMS.q.how}</p>
+          <Tip label="這個指標的原始 JSON (另開 API)" align="start" className="mt-3">
+            <a href={`/api/v1/indicators/${ind.id}`} className="inline-flex items-center gap-1 text-xs font-medium text-brand hover:underline">
+              <Icon name="code" className="text-sm" />
+              原始資料 JSON
+            </a>
+          </Tip>
+        </>
+      ),
+    },
+  ];
+}
+
+function stats(ind: Indicator, effectText: string): TermItem[] {
+  const items: TermItem[] = [
+    { key: "effect", term: ind.effect_label, value: effectText, define: TERMS[effectTerm(ind)].one },
+    { key: "n", term: "樣本年數 n", value: ind.n, define: TERMS.n.read },
+    { key: "p", term: "p 值", value: pValue(ind.p), define: `${TERMS.p.one}; ${TERMS.p.read}` },
+    { key: "q", term: "q 值 (FDR)", value: pValue(ind.q), define: TERMS.q.read },
+  ];
+  if (ind.method === "spurious") {
+    items.push({ key: "diff", term: "差分後 r", value: signed(ind.extra.diff_r ?? null), define: TERMS.diff_r.read });
+  }
+  return items;
+}
+
 export default async function IndicatorPage({ params }: Params) {
   const ind = find((await params).id);
   if (!ind) notFound();
@@ -45,44 +120,44 @@ export default async function IndicatorPage({ params }: Params) {
   const effectText = ind.effect == null ? "-" : isReturn ? pct(ind.effect) : signed(ind.effect);
   return (
     <>
-      <nav className="mb-4 text-xs text-ink-3">
-        <Link href="/indicators" className="hover:underline">
-          指標實驗室
-        </Link>{" "}
-        / {FAMILY_LABEL[ind.family]}
+      <nav className="mb-4 flex items-center gap-1 text-xs text-ink-3" aria-label="麵包屑">
+        <Tip label="回到指標實驗室" align="start">
+          <Link href="/indicators" className="inline-flex items-center gap-1 hover:text-ink hover:underline">
+            <Icon name="lab" className="text-sm" />
+            指標實驗室
+          </Link>
+        </Tip>
+        <Icon name="chevron" className="text-xs" />
+        <Tip label={`在指標辭典看「${FAMILY_LABEL[ind.family]}」家族`}>
+          <Link href={`/glossary#${ind.family}`} className="inline-flex items-center gap-1 hover:text-ink hover:underline">
+            <Icon name={FAMILY_INFO[ind.family].icon} className="text-sm" />
+            {FAMILY_LABEL[ind.family]}
+          </Link>
+        </Tip>
       </nav>
       <PageHeader kicker={ind.name_en} title={ind.name_zh}>
         {ind.question_zh}
       </PageHeader>
       <div className="grid gap-6 lg:grid-cols-[1fr_18rem]">
-        <Card>
-          <IndicatorChart indicator={ind} />
-          <p className="mt-4 text-sm leading-relaxed text-ink-2">{ind.summary_zh}</p>
-        </Card>
+        <div className="min-w-0 space-y-6">
+          <Card>
+            <IndicatorChart indicator={ind} />
+            <p className="mt-4 text-sm leading-relaxed text-ink-2">{ind.summary_zh}</p>
+          </Card>
+          <Explain title="這個指標在說什麼" layers={layers(ind)} />
+        </div>
         <aside className="space-y-4">
           <Card>
-            <GradeBadge grade={ind.grade} />
+            <GradeBadge grade={ind.grade} align="start" />
             {ind.grade && <p className="mt-2 text-xs leading-relaxed text-ink-2">{GRADE_HINT[ind.grade]}</p>}
-            <dl className="mt-4 grid grid-cols-2 gap-y-2 text-sm">
-              <dt className="text-ink-3">{ind.effect_label}</dt>
-              <dd className="text-right font-semibold tabular-nums">{effectText}</dd>
-              <dt className="text-ink-3">樣本年數 n</dt>
-              <dd className="text-right tabular-nums">{ind.n}</dd>
-              <dt className="text-ink-3">p 值</dt>
-              <dd className="text-right tabular-nums">{pValue(ind.p)}</dd>
-              <dt className="text-ink-3">q 值 (FDR)</dt>
-              <dd className="text-right tabular-nums">{pValue(ind.q)}</dd>
-              {ind.method === "spurious" && (
-                <>
-                  <dt className="text-ink-3">差分後 r</dt>
-                  <dd className="text-right tabular-nums">{signed(ind.extra.diff_r ?? null)}</dd>
-                </>
-              )}
-            </dl>
+            <TermList className="mt-4" items={stats(ind, effectText)} />
           </Card>
           {ind.latest && (
             <Card>
-              <h2 className="text-sm font-semibold">今年 ({String(ind.latest.year)}) 落在哪?</h2>
+              <h2 className="flex items-center gap-2 text-sm font-semibold">
+                <Icon name="calendar" className="text-base text-ink-3" />
+                今年 ({String(ind.latest.year)}) 落在哪?
+              </h2>
               <p className="mt-2 text-sm text-ink-2">
                 {"group" in ind.latest
                   ? `屬於「${String(ind.latest.group)}」, 這組歷史平均 ${pct(Number(ind.latest.group_mean))}`
@@ -90,13 +165,6 @@ export default async function IndicatorPage({ params }: Params) {
               </p>
             </Card>
           )}
-          <Card>
-            <h2 className="text-sm font-semibold">怎麼算的</h2>
-            <p className="mt-2 text-xs leading-relaxed text-ink-2">{METHOD_TEXT[ind.method]}</p>
-            <a href={`/api/v1/indicators/${ind.id}`} className="mt-3 inline-block text-xs text-brand hover:underline">
-              原始資料 JSON →
-            </a>
-          </Card>
         </aside>
       </div>
       {family.length > 0 && (
