@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from pardonomics import http
+from pardonomics.http import FetchError
 from pardonomics.sources import transcripts, wikidata
 from pardonomics.sources.markets import parse_fred
 
@@ -83,3 +84,37 @@ def test_fetch_raises_on_client_error(tmp_path: Path, monkeypatch: pytest.Monkey
     monkeypatch.setattr(http, "_get", not_found)
     with pytest.raises(urllib.error.HTTPError):
         http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path)
+
+
+def test_president_terms_fall_back_to_the_committed_snapshot(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    terms = [
+        wikidata.Term("Q1", "Ann Example", dt.date(2001, 1, 20), dt.date(2009, 1, 20)),
+        wikidata.Term("Q2", "Bo Example", dt.date(2009, 1, 20), None),
+    ]
+    snapshot = tmp_path / "president_terms.csv"
+
+    def answer(url: str, cache_name: str, **kwargs: object) -> bytes:
+        rows = [
+            {
+                "p": {"value": f"http://www.wikidata.org/entity/{t.qid}"},
+                "pLabel": {"value": t.name},
+                "start": {"value": f"{t.start}T00:00:00Z"},
+                **({"end": {"value": f"{t.end}T00:00:00Z"}} if t.end else {}),
+            }
+            for t in terms
+        ]
+        return json.dumps({"results": {"bindings": rows}}).encode()
+
+    def outage(url: str, cache_name: str, **kwargs: object) -> bytes:
+        raise FetchError("HTTP Error 429")
+
+    monkeypatch.setattr(wikidata, "fetch", answer)
+    assert wikidata.load_terms(snapshot=snapshot) == terms
+    written = snapshot.read_text(encoding="utf-8")
+    assert written.splitlines()[-1] == "Q2,Bo Example,2009-01-20,"
+
+    monkeypatch.setattr(wikidata, "fetch", outage)
+    assert wikidata.load_terms(snapshot=snapshot) == terms
+    assert snapshot.read_text(encoding="utf-8") == written

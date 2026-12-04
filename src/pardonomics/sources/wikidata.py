@@ -2,13 +2,20 @@
 
 from __future__ import annotations
 
+import csv
 import datetime as dt
+import io
 import json
+import logging
+import urllib.error
 import urllib.parse
 from dataclasses import dataclass
+from pathlib import Path
 
-from pardonomics.config import WIKIMEDIA_USER_AGENT
-from pardonomics.http import fetch
+from pardonomics.config import CURATED_DIR, WIKIMEDIA_USER_AGENT
+from pardonomics.http import FetchError, fetch
+
+log = logging.getLogger(__name__)
 
 SPARQL_ENDPOINT = "https://query.wikidata.org/sparql"
 """Wikidata Query Service."""
@@ -57,16 +64,56 @@ def parse_terms(raw: bytes) -> list[Term]:
     return sorted(terms, key=lambda t: t.start)
 
 
-def load_terms(*, offline: bool = False) -> list[Term]:
+TERMS_SNAPSHOT = CURATED_DIR / "president_terms.csv"
+"""Last good terms, committed. Scheduled runs start with a cold download cache (Actions evicts
+caches unused for 7 days), so without it a Wikidata Query Service outage or 429 stops the run."""
+SNAPSHOT_COLUMNS = ("qid", "name", "start", "end")
+
+
+def terms_csv(terms: list[Term]) -> str:
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(SNAPSHOT_COLUMNS)
+    for t in sorted(terms, key=lambda t: t.start):
+        w.writerow([t.qid, t.name, t.start.isoformat(), t.end.isoformat() if t.end else ""])
+    return out.getvalue()
+
+
+def read_snapshot(path: Path) -> list[Term]:
+    with path.open(newline="", encoding="utf-8") as f:
+        terms = [
+            Term(
+                r["qid"],
+                r["name"],
+                dt.date.fromisoformat(r["start"]),
+                dt.date.fromisoformat(r["end"]) if r["end"] else None,
+            )
+            for r in csv.DictReader(f)
+        ]
+    if not terms:
+        raise ValueError(f"{path.name} has no presidential terms")
+    return terms
+
+
+def load_terms(*, offline: bool = False, snapshot: Path = TERMS_SNAPSHOT) -> list[Term]:
+    """Terms from Wikidata, kept in `snapshot`; the snapshot answers when Wikidata cannot."""
     url = f"{SPARQL_ENDPOINT}?{urllib.parse.urlencode({'query': TERMS_QUERY})}"
-    raw = fetch(
-        url,
-        "wikidata/president_terms.json",
-        accept="application/sparql-results+json",
-        user_agent=WIKIMEDIA_USER_AGENT,
-        offline=offline,
-    )
-    return parse_terms(raw)
+    try:
+        raw = fetch(
+            url,
+            "wikidata/president_terms.json",
+            accept="application/sparql-results+json",
+            user_agent=WIKIMEDIA_USER_AGENT,
+            offline=offline,
+        )
+        terms = parse_terms(raw)
+    except (FetchError, urllib.error.URLError, TimeoutError, ValueError) as e:
+        log.warning("Wikidata terms unavailable (%s); using %s", e, snapshot.name)
+        return read_snapshot(snapshot)
+    text = terms_csv(terms)
+    if not snapshot.exists() or snapshot.read_text(encoding="utf-8") != text:
+        snapshot.write_text(text, encoding="utf-8")
+    return terms
 
 
 def term_on(terms: list[Term], day: dt.date) -> Term:
