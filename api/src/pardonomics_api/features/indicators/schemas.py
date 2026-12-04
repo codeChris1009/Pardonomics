@@ -35,10 +35,12 @@ class IndicatorSummary(BaseModel):
     q: float | None = Field(description="Benjamini-Hochberg adjusted p-value")
     grade: Grade | None = Field(description="None for descriptive (spurious) exhibits")
     summary_zh: str
+    summary_en: str
 
 
 class IndicatorDetail(IndicatorSummary):
     question_zh: str
+    question_en: str
     chart: dict[str, JsonValue] = Field(description="Chart-ready points (bars, groups, scatter)")
     latest: dict[str, JsonValue] | None = Field(description="Where the latest year sits")
     extra: dict[str, JsonValue]

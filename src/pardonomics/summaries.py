@@ -8,7 +8,7 @@ from typing import Any
 
 from pardonomics.config import ASSETS, FACTOR_HORIZONS, HORIZONS, MACRO, PRIMARY_ASSET
 from pardonomics.features import YearRecord
-from pardonomics.indicators import Result, price_to_dinner
+from pardonomics.indicators import Result, T, price_to_dinner
 
 Json = dict[str, Any]
 
@@ -99,7 +99,7 @@ def terms(records: Sequence[YearRecord]) -> list[Json]:
             "president_qid": rs[0].president_qid,
             "party": rs[0].party,
             "years": [r.year for r in rs],
-            "turkeys": [r.turkey.pardoned_name or "(無名)" for r in rs],
+            "turkeys": [r.turkey.pardoned_name for r in rs],
             "mean_weight_lb": _mean(weights),
             "mean_laughter": _mean(laughs),
             "mean_words": _mean(words),
@@ -120,7 +120,7 @@ def _board(
     return [
         {
             "year": r.year,
-            "label": r.turkey.pardoned_name or "(無名)",
+            "label": r.turkey.pardoned_name,
             "president": r.turkey.president,
             "value": v,
         }
@@ -132,48 +132,70 @@ def _spx6(r: YearRecord) -> float | None:
     return r.returns[PRIMARY_ASSET]["6m"]
 
 
+def _weight(r: YearRecord) -> float | None:
+    return r.turkey.pardoned_weight_lb
+
+
+def _laughs(r: YearRecord) -> float | None:
+    return r.transcript.laughter if r.transcript else None
+
+
+def _words(r: YearRecord) -> float | None:
+    return r.transcript.words if r.transcript else None
+
+
+def _gobbles(r: YearRecord) -> float | None:
+    return r.transcript.gobble_annotations if r.transcript else None
+
+
+def _lead_days(r: YearRecord) -> float | None:
+    return r.days_before_thanksgiving
+
+
 def records_board(records: Sequence[YearRecord]) -> list[Json]:
     real = real_dinner(records)
-    spx6 = _spx6
-    boards: list[tuple[str, str, Callable[[YearRecord], float | None], bool, str]] = [
-        ("heaviest", "最重的火雞", lambda r: r.turkey.pardoned_weight_lb, True, "lb"),
-        ("lightest", "最輕的火雞", lambda r: r.turkey.pardoned_weight_lb, False, "lb"),
+    dinner = real.get
+    lb, pct, usd = T("lb", "lb"), T("%", "%"), T("USD", "USD")
+    boards: list[tuple[str, T, Callable[[YearRecord], float | None], bool, T]] = [
+        ("heaviest", T("最重的火雞", "Heaviest turkey"), _weight, True, lb),
+        ("lightest", T("最輕的火雞", "Lightest turkey"), _weight, False, lb),
+        ("most_laughs", T("最多笑聲的演講", "Most laughs"), _laughs, True, T("次", "laughs")),
+        ("longest_speech", T("最長的演講", "Longest speech"), _words, True, T("字", "words")),
+        ("shortest_speech", T("最短的演講", "Shortest speech"), _words, False, T("字", "words")),
+        ("most_gobbles", T("火雞最吵", "Loudest turkey"), _gobbles, True, T("次", "gobbles")),
         (
-            "most_laughs",
-            "最多笑聲的演講",
-            lambda r: r.transcript.laughter if r.transcript else None,
+            "earliest_pardon",
+            T("最早赦免", "Earliest pardon"),
+            _lead_days,
             True,
-            "次",
+            T("天前", "days early"),
+        ),
+        ("best_6m", T("赦免後 6 個月最賺", "Best 6 months after"), _spx6, True, pct),
+        ("worst_6m", T("赦免後 6 個月最慘", "Worst 6 months after"), _spx6, False, pct),
+        (
+            "priciest_dinner",
+            T("最貴的晚餐 (實質)", "Priciest dinner (real)"),
+            lambda r: dinner(r.year),
+            True,
+            usd,
         ),
         (
-            "longest_speech",
-            "最長的演講",
-            lambda r: r.transcript.words if r.transcript else None,
-            True,
-            "字",
-        ),
-        (
-            "shortest_speech",
-            "最短的演講",
-            lambda r: r.transcript.words if r.transcript else None,
+            "cheapest_dinner",
+            T("最便宜的晚餐 (實質)", "Cheapest dinner (real)"),
+            lambda r: dinner(r.year),
             False,
-            "字",
+            usd,
         ),
-        (
-            "most_gobbles",
-            "火雞最吵",
-            lambda r: r.transcript.gobble_annotations if r.transcript else None,
-            True,
-            "次",
-        ),
-        ("earliest_pardon", "最早赦免", lambda r: r.days_before_thanksgiving, True, "天前"),
-        ("best_6m", "赦免後 6 個月最賺", spx6, True, "%"),
-        ("worst_6m", "赦免後 6 個月最慘", spx6, False, "%"),
-        ("priciest_dinner", "最貴的晚餐 (實質)", lambda r: real.get(r.year), True, "USD"),
-        ("cheapest_dinner", "最便宜的晚餐 (實質)", lambda r: real.get(r.year), False, "USD"),
     ]
     return [
-        {"id": i, "title_zh": title, "unit": unit, "entries": _board(records, key, reverse=rev)}
+        {
+            "id": i,
+            "title_zh": title.zh,
+            "title_en": title.en,
+            "unit": unit.zh,
+            "unit_en": unit.en,
+            "entries": _board(records, key, reverse=rev),
+        }
         for i, title, key, rev, unit in boards
     ]
 
@@ -195,7 +217,9 @@ def reading(records: Sequence[YearRecord], results: Sequence[Result]) -> Json:
             {
                 "id": res.id,
                 "name_zh": res.name_zh,
+                "name_en": res.name_en,
                 "group": res.latest["group"],
+                "group_en": res.latest["group_en"],
                 "group_mean": res.latest["group_mean"],
                 "tilt": tilt,
                 "grade": res.grade,

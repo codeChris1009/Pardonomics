@@ -8,7 +8,9 @@ from pydantic import BaseModel, Field
 class Signal(BaseModel):
     id: str
     name_zh: str
+    name_en: str
     group: str = Field(description="Group the latest year falls into")
+    group_en: str
     group_mean: float
     tilt: float = Field(description="Group mean minus all-years mean")
     grade: str

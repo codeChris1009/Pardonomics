@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class Entry(BaseModel):
     year: int
-    label: str
+    label: str = Field(description="Turkey name; empty when the turkey was never named")
     president: str
     value: float
 
@@ -15,5 +15,7 @@ class Entry(BaseModel):
 class Board(BaseModel):
     id: str
     title_zh: str
+    title_en: str
     unit: str
+    unit_en: str
     entries: list[Entry]

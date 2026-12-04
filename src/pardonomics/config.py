@@ -100,6 +100,7 @@ PRIMARY_ASSET = "spx"
 class Horizon:
     key: str
     label_zh: str
+    label_en: str
     start_offset_days: int
     """Window starts at the last observation on or before Thanksgiving + this offset."""
     length_days: int
@@ -107,11 +108,11 @@ class Horizon:
 
 
 HORIZONS: tuple[Horizon, ...] = (
-    Horizon("tw", "感恩節週 (週二到黑色星期五)", -2, 3),
-    Horizon("1m", "1 個月", -1, 30),
-    Horizon("3m", "3 個月", -1, 91),
-    Horizon("6m", "6 個月", -1, 182),
-    Horizon("12m", "12 個月", -1, 365),
+    Horizon("tw", "感恩節週 (週二到黑色星期五)", "Thanksgiving week (Tue to Black Friday)", -2, 3),
+    Horizon("1m", "1 個月", "1 month", -1, 30),
+    Horizon("3m", "3 個月", "3 months", -1, 91),
+    Horizon("6m", "6 個月", "6 months", -1, 182),
+    Horizon("12m", "12 個月", "12 months", -1, 365),
 )
 """Forward windows. Calendar-day lengths keep 24/7 markets (Bitcoin) comparable."""
 

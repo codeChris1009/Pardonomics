@@ -44,7 +44,7 @@ def test_thanksgiving_window_anchors_before_holiday() -> None:
     tg = thanksgiving(2020)  # Thursday Nov 26
     data = {tg - dt.timedelta(days=1): 100.0, tg + dt.timedelta(days=1): 105.0}
     data |= {tg + dt.timedelta(days=d): 106.0 for d in range(2, 40)}
-    h = Horizon("x", "x", -1, 30)
+    h = Horizon("x", "x", "x", -1, 30)
     w = thanksgiving_window(Series.from_mapping(data), tg, h)
     assert w is not None
     assert w.start == tg - dt.timedelta(days=1)
@@ -53,5 +53,5 @@ def test_thanksgiving_window_anchors_before_holiday() -> None:
 
 def test_year_pool_only_includes_complete_windows_in_year() -> None:
     s = _daily(dt.date(2020, 12, 28), [1, 2, 3, 4, 5, 6, 7])
-    pool = year_pool(s, 2020, Horizon("x", "x", -1, 2))
+    pool = year_pool(s, 2020, Horizon("x", "x", "x", -1, 2))
     assert len(pool) == 4  # Dec 28-31 each have a 2-day window inside the data
