@@ -52,6 +52,9 @@ MAX_YEARLY_CHANGE: Final = {"classic_dinner_usd": 0.4, "turkey_16lb_usd": 0.5}
 """Largest believable year-over-year change; beyond it a parse error is more likely."""
 NAME_RE: Final = re.compile(r"^[A-Z][A-Za-z' -]{0,30}$")
 """Shape of a turkey name."""
+COMPLETE_BY: Final = (12, 10)
+"""Month and day of the season year by which every REQUIRED value should be in. Official
+releases come out by Thanksgiving week and GovInfo publishes the transcript within days."""
 
 FIELDS: Final[dict[Table, tuple[str, ...]]] = {
     "turkeys": (
@@ -81,6 +84,19 @@ STRICT: Final = frozenset(
     }
 )
 """Fields where two equally ranked sources disagreeing stops the run instead of picking one."""
+REQUIRED: Final[dict[Table, tuple[str, ...]]] = {
+    "ceremonies": ("date", "transcript_url"),
+    "turkeys": (
+        "pardoned_name",
+        "alternate_name",
+        "pardoned_weight_lb",
+        "alternate_weight_lb",
+        "state",
+    ),
+    "afbf_dinner": ("classic_dinner_usd", "turkey_16lb_usd"),
+}
+"""Values a finished season must have. Missing ones do not stop the run, since partial data is
+still worth publishing, but after COMPLETE_BY they are listed so the workflow can alert."""
 
 
 class UpdateRejected(RuntimeError):
@@ -97,6 +113,7 @@ class Report:
     changes: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     problems: list[str] = field(default_factory=list)
+    missing: list[str] = field(default_factory=list)
 
     def markdown(self) -> str:
         def section(title: str, items: list[str], empty: str) -> list[str]:
@@ -107,6 +124,8 @@ class Report:
         lines += section("Problems (nothing written)", self.problems, "None.")
         lines += section("Changes", self.changes, "No changes.")
         lines += section("Kept values that other sources disagree with", self.notes, "None.")
+        if self.missing:
+            lines += section("Missing after the season should be complete", self.missing, "")
         return "\n".join(lines) + "\n"
 
 
@@ -286,6 +305,14 @@ class Tables:
             CsvTable.load(directory / "presidents.csv", provenance=False),
         )
 
+    def table(self, name: Table) -> CsvTable:
+        tables: dict[Table, CsvTable] = {
+            "turkeys": self.turkeys,
+            "ceremonies": self.ceremonies,
+            "afbf_dinner": self.dinners,
+        }
+        return tables[name]
+
     def write(self, directory: Path) -> None:
         self.turkeys.write(directory / "turkeys.csv")
         self.ceremonies.write(directory / "ceremonies.csv")
@@ -407,8 +434,24 @@ def validate(year: int, tables: Tables, terms: list[wikidata.Term]) -> list[str]
     return problems
 
 
+def missing(year: int, tables: Tables) -> list[str]:
+    """REQUIRED values of `year` that are still empty, or whole rows that do not exist yet."""
+    gaps: list[str] = []
+    for name, columns in REQUIRED.items():
+        row = tables.table(name).row(year)
+        if row is None:
+            gaps.append(f"{name} {year}: no row yet")
+        else:
+            gaps += [f"{name}.{c} {year}: empty" for c in columns if not row.get(c)]
+    return gaps
+
+
 def run(
-    today: dt.date | None = None, *, offline: bool = False, directory: Path = CURATED_DIR
+    today: dt.date | None = None,
+    *,
+    offline: bool = False,
+    directory: Path = CURATED_DIR,
+    report_path: Path | None = None,
 ) -> Report:
     today = today or dt.date.today()
     year = season_year(today)
@@ -420,8 +463,11 @@ def run(
     if not report.problems:
         merge(year, today, chosen, tables, terms, report, offline=offline)
         report.problems += validate(year, tables, terms)
-    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    REPORT_PATH.write_text(report.markdown(), encoding="utf-8")
+        if today >= dt.date(year, *COMPLETE_BY):
+            report.missing = missing(year, tables)
+    path = report_path or REPORT_PATH
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(report.markdown(), encoding="utf-8")
     if report.problems:
         raise UpdateRejected(report.problems)
     if report.changes:

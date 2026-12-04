@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pytest
 
-from pardonomics import autoupdate
+from pardonomics import autoupdate, rehearsal
 from pardonomics.calendar import thanksgiving
 from pardonomics.config import CURATED_DIR
 from pardonomics.facts import Fact, Table
@@ -242,3 +242,68 @@ def test_validation_gates_reject_implausible_values(
     with pytest.raises(autoupdate.UpdateRejected, match=message):
         autoupdate.run(s.day(s.new, 5), offline=True, directory=s.directory)
     assert s.unchanged(before)
+
+
+def test_missing_values_are_listed_only_once_the_season_should_be_complete(
+    season: Season, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    s = season
+    partial = [f for f in new_season_facts(s) if f.field != "transcript_url"]
+    serve(monkeypatch, partial)
+    early = autoupdate.run(s.day(s.new, 5), offline=True, directory=s.directory)
+    assert early.missing == []
+
+    late = dt.date(s.new, *autoupdate.COMPLETE_BY)
+    report = autoupdate.run(late, offline=True, directory=s.directory)
+    assert report.missing == [f"ceremonies.transcript_url {s.new}: empty"]
+    assert "Missing after the season should be complete" in report.markdown()
+
+
+def test_missing_rows_are_named(season: Season, monkeypatch: pytest.MonkeyPatch) -> None:
+    s = season
+    serve(monkeypatch, [])
+    report = autoupdate.run(dt.date(s.new, 12, 31), offline=True, directory=s.directory)
+    assert report.missing == [
+        f"ceremonies {s.new}: no row yet",
+        f"turkeys {s.new}: no row yet",
+        f"afbf_dinner {s.new}: no row yet",
+    ]
+
+
+def record_facts(s: Season) -> list[Fact]:
+    """Facts that restate the latest season on record, as official sources would."""
+    sources: dict[Table, str] = {"turkeys": "whitehouse", "ceremonies": "govinfo"}
+    facts: list[Fact] = []
+    for table, columns in autoupdate.FIELDS.items():
+        row = s.row(f"{table}.csv", s.last) or {}
+        source = sources.get(table, "afbf")
+        facts += [fact(table, c, row[c], source) for c in columns if row.get(c)]
+    return facts
+
+
+def test_rehearsal_recovers_the_last_season(
+    season: Season, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    s = season
+    serve(monkeypatch, record_facts(s))
+    before = s.snapshot()
+    result = rehearsal.run(offline=True, directory=s.directory)
+    assert result.year == s.last
+    assert result.ok, result.markdown()
+    assert {c.status for c in result.checks} <= {"match", "missing"}
+    assert s.unchanged(before)
+
+
+def test_rehearsal_fails_when_a_core_value_comes_back_different(
+    season: Season, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    s = season
+    facts = [f for f in record_facts(s) if f.field != "classic_dinner_usd"]
+    on_record = s.row("afbf_dinner.csv", s.last)
+    assert on_record is not None
+    wrong = f"{float(on_record['classic_dinner_usd']) * 1.1:.2f}"
+    serve(monkeypatch, [*facts, fact("afbf_dinner", "classic_dinner_usd", wrong, "afbf")])
+    result = rehearsal.run(offline=True, directory=s.directory)
+    assert not result.ok
+    assert [c.field for c in result.checks if c.failed] == ["classic_dinner_usd"]
+    assert "needs attention" in result.markdown()

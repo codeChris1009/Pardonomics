@@ -36,6 +36,10 @@ data resamples="10000":
 update:
     uv run pardonomics update
 
+# Rebuild last season from official sources and compare with the record (CI runs it Nov 1)
+rehearse:
+    uv run pardonomics rehearse
+
 # Run the production Worker (API + static site) locally on :8787
 dev:
     cd web && pnpm build
