@@ -6,6 +6,7 @@ name: Data update
 # Values come only from official sources (official data > official archive > official news) and
 # must pass validation gates and every check below. Then they are committed to main and deployed.
 # Any failure writes nothing, leaves the live site as it is, and opens an alert issue.
+# From Dec 10 on, values the season still lacks are listed in a "Season data incomplete" issue.
 on:
   schedule:
     - cron: "17 14 1 * *"
@@ -46,7 +47,7 @@ jobs:
           restore-keys: raw-
       - run: uv sync --locked
       - name: Add this season's official data (validation gates)
-        run: uv run pardonomics update
+        run: uv run pardonomics update --missing-out "$RUNNER_TEMP/missing.md"
       - name: Rebuild indicators
         run: uv run pardonomics build --resamples "${{ inputs.resamples || '10000' }}"
       - name: Check pipeline
@@ -91,6 +92,30 @@ jobs:
           git rebase -q origin/main
           git push -q origin HEAD:main
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Alert while the finished season still lacks values
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TITLE: "Season data incomplete"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --repo "$REPO" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -s "$RUNNER_TEMP/missing.md" ]; then
+            {
+              echo "The season should be complete by now, but the official sources have not supplied these values yet. Everything else is published. The daily run keeps trying and closes this issue once nothing is missing."
+              echo
+              cat "$RUNNER_TEMP/missing.md"
+              echo
+              echo "Latest run: ${RUN_URL}"
+            } > "$RUNNER_TEMP/missing-body.md"
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --repo "$REPO" --body-file "$RUNNER_TEMP/missing-body.md"
+            else
+              gh issue create --repo "$REPO" --title "$TITLE" --body-file "$RUNNER_TEMP/missing-body.md"
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" --repo "$REPO" --comment "Every required value is in now (${RUN_URL})."
+          fi
       - name: Show update report
         if: always()
         run: cat data/derived/update_report.md >> "$GITHUB_STEP_SUMMARY" || true
