@@ -13,7 +13,9 @@
   {
    "id": "politics.term_year_2.spx.6m",
    "name_zh": "任期第 2 年",
+   "name_en": "Term Year 2",
    "group": "第 2 年",
+   "group_en": "Year 2",
    "group_mean": 0.087615,
    "tilt": 0.029428,
    "grade": "noise"
@@ -21,7 +23,9 @@
   {
    "id": "politics.term_year_1.spx.6m",
    "name_zh": "任期第 1 年",
+   "name_en": "Term Year 1",
    "group": "其他年",
+   "group_en": "Other years",
    "group_mean": 0.07287,
    "tilt": 0.014683,
    "grade": "fragile"
@@ -29,7 +33,9 @@
   {
    "id": "politics.term_year_3.spx.6m",
    "name_zh": "任期第 3 年",
+   "name_en": "Term Year 3",
    "group": "其他年",
+   "group_en": "Other years",
    "group_mean": 0.059162,
    "tilt": 0.000976,
    "grade": "noise"
@@ -37,7 +43,9 @@
   {
    "id": "turquant.minnesota.spx.6m",
    "name_zh": "明尼蘇達因子",
+   "name_en": "Minnesota Factor",
    "group": "其他州",
+   "group_en": "Other states",
    "group_mean": 0.058703,
    "tilt": 0.000516,
    "grade": "noise"
@@ -45,7 +53,9 @@
   {
    "id": "turquant.food_name.spx.6m",
    "name_zh": "食物名字因子",
+   "name_en": "Food-Name Factor",
    "group": "其他名字",
+   "group_en": "Other name",
    "group_mean": 0.058702,
    "tilt": 0.000515,
    "grade": "noise"
@@ -53,7 +63,9 @@
   {
    "id": "macro.curve_inverted.spx.6m",
    "name_zh": "肉汁曲線倒掛",
+   "name_en": "Gravy-Curve Inversion",
    "group": "正常",
+   "group_en": "Normal",
    "group_mean": 0.057866,
    "tilt": -0.000321,
    "grade": "noise"
@@ -61,7 +73,9 @@
   {
    "id": "politics.party.spx.6m",
    "name_zh": "政黨因子",
+   "name_en": "Party Factor",
    "group": "共和黨",
+   "group_en": "Republican",
    "group_mean": 0.056144,
    "tilt": -0.002042,
    "grade": "noise"
@@ -69,7 +83,9 @@
   {
    "id": "turquant.university.spx.6m",
    "name_zh": "大學退休因子",
+   "name_en": "University-Retirement Factor",
    "group": "大學",
+   "group_en": "University",
    "group_mean": 0.052927,
    "tilt": -0.00526,
    "grade": "noise"
@@ -77,7 +93,9 @@
   {
    "id": "politics.term_year_4.spx.6m",
    "name_zh": "任期第 4 年",
+   "name_en": "Term Year 4",
    "group": "其他年",
+   "group_en": "Other years",
    "group_mean": 0.05166,
    "tilt": -0.006526,
    "grade": "noise"
@@ -85,7 +103,9 @@
   {
    "id": "politics.election_year.spx.6m",
    "name_zh": "大選年火雞",
+   "name_en": "Election-Year Turkey",
    "group": "其他",
+   "group_en": "Others",
    "group_mean": 0.05166,
    "tilt": -0.006526,
    "grade": "noise"
@@ -93,7 +113,9 @@
   {
    "id": "turquant.phrase_pair.spx.6m",
    "name_zh": "成語配對因子",
+   "name_en": "Idiom-Pair Factor",
    "group": "其他配對",
+   "group_en": "Other pair",
    "group_mean": 0.049667,
    "tilt": -0.008519,
    "grade": "noise"
@@ -101,7 +123,9 @@
   {
    "id": "turquant.unnamed.spx.6m",
    "name_zh": "無名火雞效應",
+   "name_en": "Unnamed-Turkey Effect",
    "group": "有名火雞",
+   "group_en": "Named",
    "group_mean": 0.04425,
    "tilt": -0.013937,
    "grade": "noise"
@@ -109,7 +133,9 @@
   {
    "id": "calendar.late_thanksgiving.spx.6m",
    "name_zh": "晚感恩節效應",
+   "name_en": "Late-Thanksgiving Effect",
    "group": "11/25-28",
+   "group_en": "Nov 25-28",
    "group_mean": 0.036902,
    "tilt": -0.021284,
    "grade": "weak"
@@ -117,7 +143,9 @@
   {
    "id": "turquant.patriotic_name.spx.6m",
    "name_zh": "愛國名字因子",
+   "name_en": "Patriotic-Name Factor",
    "group": "愛國名字",
+   "group_en": "Patriotic name",
    "group_mean": 0.036052,
    "tilt": -0.022135,
    "grade": "noise"
