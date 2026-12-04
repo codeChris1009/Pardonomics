@@ -1,4 +1,5 @@
 import type { IconName } from "@/components/icon/Icon";
+import type { L, Lang } from "./i18n";
 import { type Family, type Grade, type HorizonKey, HorizonSchema } from "./schemas";
 
 export function pct(v: number | null | undefined, digits = 1): string {
@@ -27,44 +28,63 @@ export function pValue(p: number | null | undefined): string {
   return p < 0.001 ? "< 0.001" : p.toFixed(3);
 }
 
-export const GRADE_LABEL: Record<Grade, string> = {
-  significant: "統計顯著",
-  fragile: "可能是巧合",
-  weak: "微弱",
-  noise: "純屬巧合",
+export const GRADE_LABEL: L<Record<Grade, string>> = {
+  zh: { significant: "統計顯著", fragile: "可能是巧合", weak: "微弱", noise: "純屬巧合" },
+  en: { significant: "Significant", fragile: "Likely chance", weak: "Weak", noise: "Pure chance" },
 };
 
-export const GRADE_HINT: Record<Grade, string> = {
-  significant: "通過全目錄多重檢定校正 (BH-FDR q < 0.05)",
-  fragile: "單看 p < 0.05, 但多重檢定校正後不成立",
-  weak: "p 介於 0.05 與 0.10",
-  noise: "p >= 0.10, 跟隨機分組沒有差別",
+export const GRADE_HINT: L<Record<Grade, string>> = {
+  zh: {
+    significant: "通過全目錄多重檢定校正 (BH-FDR q < 0.05)",
+    fragile: "單看 p < 0.05, 但多重檢定校正後不成立",
+    weak: "p 介於 0.05 與 0.10",
+    noise: "p >= 0.10, 跟隨機分組沒有差別",
+  },
+  en: {
+    significant: "Survives multiple-testing correction across the whole catalogue (BH-FDR q < 0.05)",
+    fragile: "p < 0.05 on its own, but not after multiple-testing correction",
+    weak: "p between 0.05 and 0.10",
+    noise: "p >= 0.10, no different from a random split",
+  },
 };
 
-export const FAMILY_LABEL: Record<Family, string> = {
-  gobblealpha: "GobbleAlpha 季節性",
-  turquant: "Turquant 火雞特徵",
-  turketrics: "Turketrics 典禮與演講",
-  politics: "政治",
-  calendar: "日曆",
-  kitchen: "火雞廚房經濟",
-  macro: "總體環境",
-  trend: "長期趨勢",
-  spurious: "偽相關",
+export const FAMILY_LABEL: L<Record<Family, string>> = {
+  zh: {
+    gobblealpha: "GobbleAlpha 季節性",
+    turquant: "Turquant 火雞特徵",
+    turketrics: "Turketrics 典禮與演講",
+    politics: "政治",
+    calendar: "日曆",
+    kitchen: "火雞廚房經濟",
+    macro: "Macro 總體環境",
+    trend: "Trend 長期趨勢",
+    spurious: "Spurious 偽相關",
+  },
+  en: {
+    gobblealpha: "GobbleAlpha seasonality",
+    turquant: "Turquant turkey traits",
+    turketrics: "Turketrics ceremony and speech",
+    politics: "Politics",
+    calendar: "Calendar",
+    kitchen: "Turkey kitchen economics",
+    macro: "Macro backdrop",
+    trend: "Long-run trends",
+    spurious: "Spurious correlations",
+  },
 };
 
-export const HORIZON_LABEL: Record<HorizonKey, string> = {
-  tw: "感恩節週",
-  "1m": "1 個月",
-  "3m": "3 個月",
-  "6m": "6 個月",
-  "12m": "12 個月",
+export const HORIZON_LABEL: L<Record<HorizonKey, string>> = {
+  zh: { tw: "感恩節週", "1m": "1 個月", "3m": "3 個月", "6m": "6 個月", "12m": "12 個月" },
+  en: { tw: "Thanksgiving week", "1m": "1 month", "3m": "3 months", "6m": "6 months", "12m": "12 months" },
 };
 
 export const HORIZONS: HorizonKey[] = ["tw", "1m", "3m", "6m", "12m"];
 
-export function turkeyName(name: string): string {
-  return name || "(無名)";
+const UNNAMED: L = { zh: "(無名)", en: "(unnamed)" };
+
+/** Turkey names come from the data in English; an unnamed turkey is an empty string. */
+export function turkeyName(name: string, lang: Lang): string {
+  return name || UNNAMED[lang];
 }
 
 export const GRADE_ICON: Record<Grade, IconName> = {
@@ -76,8 +96,15 @@ export const GRADE_ICON: Record<Grade, IconName> = {
 
 export const GRADE_ORDER: Grade[] = ["significant", "fragile", "weak", "noise"];
 
-export function assetLabel(key: string, assets: { key: string; label_zh: string }[]): string {
-  return assets.find((a) => a.key === key)?.label_zh ?? key;
+type Asset = { key: string; label: string; label_zh: string };
+
+export function assetName(a: Asset, lang: Lang): string {
+  return lang === "zh" ? a.label_zh : a.label;
+}
+
+export function assetLabel(key: string, assets: Asset[], lang: Lang): string {
+  const a = assets.find((x) => x.key === key);
+  return a ? assetName(a, lang) : key;
 }
 
 export function splitTarget(target: string | null): { asset: string; horizon: HorizonKey } | null {

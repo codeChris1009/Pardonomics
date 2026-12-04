@@ -2,12 +2,15 @@
 
 import { scaleBand, scaleLinear } from "d3";
 import { useMemo, useState } from "react";
-import { pct, plainPct } from "@/lib/format";
+import { pct, plainPct, turkeyName } from "@/lib/format";
+import { useLang } from "../LangProvider";
 import type { GroupsChart } from "@/lib/schemas";
 import { MARGIN, type TipState, Tooltip, useWidth, YAxis } from "./kit";
 
 /** Dot strip per group (each dot = one year's return) with the group mean as a bar. */
 export function Groups({ chart, height = 300, compact = false }: { chart: GroupsChart; height?: number; compact?: boolean }) {
+  const lang = useLang();
+  const name = (g: GroupsChart["groups"][number]) => (lang === "zh" ? g.label : g.label_en);
   const [ref, width] = useWidth<HTMLDivElement>();
   const [tip, setTip] = useState<TipState | null>(null);
   const { x, y, jitter } = useMemo(() => {
@@ -27,7 +30,7 @@ export function Groups({ chart, height = 300, compact = false }: { chart: Groups
 
   return (
     <div ref={ref} className="relative w-full min-w-0 overflow-hidden">
-      <svg width={width} height={height} role="img" aria-label={chart.groups.map((g) => `${g.label} 平均 ${pct(g.mean)}`).join(", ")}>
+      <svg width={width} height={height} role="img" aria-label={chart.groups.map((g) => `${name(g)} ${lang === "zh" ? "平均" : "mean"} ${pct(g.mean)}`).join(", ")}>
         <YAxis ticks={y.ticks(compact ? 3 : 5)} scale={y} format={(v) => pct(v, 0)} width={width} />
         <line x1={MARGIN.left} x2={width - MARGIN.right} y1={y(0)} y2={y(0)} stroke="var(--ink-3)" />
         {chart.groups.map((g) => {
@@ -63,10 +66,10 @@ export function Groups({ chart, height = 300, compact = false }: { chart: Groups
                         content: (
                           <>
                             <div className="font-semibold">
-                              {p.year} {p.label}
+                              {p.year} {turkeyName(p.label, lang)}
                             </div>
                             <div className="text-ink-2">
-                              {g.label}: {pct(p.value)}
+                              {name(g)}: {pct(p.value)}
                             </div>
                           </>
                         ),
@@ -77,11 +80,11 @@ export function Groups({ chart, height = 300, compact = false }: { chart: Groups
                 );
               })}
               <text x={gx + bw / 2} y={height - MARGIN.bottom + 16} textAnchor="middle" className="text-[12px] font-medium" fill="var(--ink)">
-                {g.label}
+                {name(g)}
               </text>
               {!compact && (
                 <text x={gx + bw / 2} y={height - MARGIN.bottom + 30} textAnchor="middle" className="text-[11px]" fill="var(--ink-2)">
-                  平均 {pct(g.mean)} · 上漲 {plainPct(g.hit)} · n={g.n}
+                  {lang === "zh" ? `平均 ${pct(g.mean)} · 上漲 ${plainPct(g.hit)}` : `mean ${pct(g.mean)} · up ${plainPct(g.hit)}`} · n={g.n}
                 </text>
               )}
             </g>

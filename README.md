@@ -35,7 +35,7 @@ Wikidata / Wikipedia ┘          Turquant → Turketrics → GobbleAlpha
 | 資料管線 | Python 3.13, uv, 零執行期依賴 | 小樣本統計 (排列檢定、BH-FDR) 純 Python 即可, 可重現 |
 | API | FastAPI on Cloudflare Python Workers, vertical slice | 7 個 slice 各自 router/schemas/service; Pydantic 契約自動產生 OpenAPI |
 | API 文件 | Scalar (`/api/docs`) | 互動式 OpenAPI 文件 |
-| 網站 | Next.js 16 static export, React 19, TypeScript 7 | 164 頁預先算繪 (每個指標、每一年一頁), 可分享、可索引 |
+| 網站 | Next.js 16 static export, React 19, TypeScript 7 | 繁體中文 (`/`) 與英文 (`/en`) 共 329 頁預先算繪 (每個指標、每一年一頁), 兩種語言共用 `web/views/` 的頁面程式, 可分享、可索引 |
 | 樣式 | Tailwind CSS 4, Turkey Feathers 色票, 深淺色模式 | 資料色另外以 dataviz validator 驗證色盲安全 |
 | 圖表 | D3 (scale/shape/delaunay) + React SVG | 宣告式渲染, 每張圖都有 hover/tap tooltip |
 | 3D | Three.js (延遲載入) | 首頁 GobbleAlpha 地形; 無 WebGL 時退回 2D |

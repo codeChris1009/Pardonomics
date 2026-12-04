@@ -6,6 +6,9 @@ const config: NextConfig = {
   output: "export",
   images: { unoptimized: true },
   reactStrictMode: true,
+  // The site has two root layouts (zh at /, en at /en), so the 404 for unmatched URLs comes from
+  // app/global-not-found.tsx; Next marks the file convention experimental.
+  experimental: { globalNotFound: true },
 };
 
 export default config;

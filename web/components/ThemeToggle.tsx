@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import type { L, Lang } from "@/lib/i18n";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
 import { Icon, type IconName } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
@@ -8,7 +9,10 @@ import { Tip } from "./icon/Tip";
 export type ThemeChoice = "system" | "light" | "dark";
 
 const NEXT: Record<ThemeChoice, ThemeChoice> = { system: "light", light: "dark", dark: "system" };
-const LABEL: Record<ThemeChoice, string> = { system: "跟隨系統", light: "淺色", dark: "深色" };
+const LABEL: L<Record<ThemeChoice, string>> = {
+  zh: { system: "跟隨系統", light: "淺色", dark: "深色" },
+  en: { system: "system", light: "light", dark: "dark" },
+};
 const ICON: Record<ThemeChoice, IconName> = { system: "monitor", light: "sun", dark: "moon" };
 
 function readChoice(): ThemeChoice {
@@ -16,7 +20,7 @@ function readChoice(): ThemeChoice {
   return t === "light" || t === "dark" ? t : "system";
 }
 
-export function ThemeToggle() {
+export function ThemeToggle({ lang }: { lang: Lang }) {
   const [choice, setChoice] = useState<ThemeChoice>("system");
   useEffect(() => setChoice(readChoice()), []);
 
@@ -39,13 +43,17 @@ export function ThemeToggle() {
     else apply();
   };
 
-  const label = `色彩模式: ${LABEL[choice]}, 點擊切換為${LABEL[NEXT[choice]]}`;
+  const names = LABEL[lang];
+  const label =
+    lang === "zh"
+      ? `色彩模式: ${names[choice]}, 點擊切換為${names[NEXT[choice]]}`
+      : `Color mode: ${names[choice]}, click for ${names[NEXT[choice]]}`;
   return (
     <Tip label={label} side="bottom" align="end">
       <button
         type="button"
         onClick={cycle}
-        className="grid size-9 place-items-center rounded-md border border-line text-ink-2 hover:border-feather hover:text-ink"
+        className="grid size-9 place-items-center rounded-ctl border border-line text-ink-2 hover:border-feather hover:text-ink"
         aria-label={label}
       >
         <Icon key={choice} name={ICON[choice]} className="icon-swap text-lg" />

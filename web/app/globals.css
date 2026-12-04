@@ -67,6 +67,9 @@
 }
 
 @theme inline {
+  /* Square with a hint of round: controls, badges, chips, bars and tooltips use ctl; cards and panels use box */
+  --radius-ctl: 3px;
+  --radius-box: 5px;
   --color-paper: var(--paper);
   --color-card: var(--card);
   --color-ink: var(--ink);
@@ -111,7 +114,7 @@ body {
 :focus-visible {
   outline: 2px solid var(--brand);
   outline-offset: 2px;
-  border-radius: 4px;
+  border-radius: var(--radius-ctl);
 }
 
 /* ---------- Motion system ----------
@@ -369,7 +372,7 @@ select:active,
   width: max-content;
   max-width: 16rem;
   padding: 0.3rem 0.55rem;
-  border-radius: 0.45rem;
+  border-radius: var(--radius-ctl);
   background: var(--ink);
   color: var(--paper);
   font-size: 0.72rem;
@@ -428,6 +431,34 @@ select:active,
   }
   .tip:is([data-align="start"], [data-align="end"]):is(:hover, :has(:focus-visible)) > .tip-bubble {
     transform: translate(0, 0) scale(1);
+  }
+}
+
+/* An icon control names itself in its tooltip, so its text label is visually hidden and only
+   read by screen readers. Touch screens have no hover and so no tooltip: there the label shows. */
+.icon-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (hover: none) {
+  /* A transparent bubble still widens the page, so it is not rendered where it can never show */
+  .tip-bubble {
+    display: none;
+  }
+  .icon-label {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
   }
 }
 

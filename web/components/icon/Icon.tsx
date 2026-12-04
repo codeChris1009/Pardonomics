@@ -345,6 +345,20 @@ const ICONS = {
       </>
     ),
   },
+  globe: {
+    fx: "flip",
+    body: (
+      <>
+        <C x={12} y={12} r={8.5} />
+        <P d="M3.5 12h17" />
+        <P
+          d="M12 3.5c2.3 2.3 3.5 5.1 3.5 8.5s-1.2 6.2-3.5 8.5c-2.3-2.3-3.5-5.1-3.5-8.5S9.7 5.8 12 3.5z"
+          part="fx-a"
+          origin="50% 50%"
+        />
+      </>
+    ),
+  },
 } satisfies Record<string, { fx: Fx; body: ReactNode }>;
 
 export type IconName = keyof typeof ICONS;

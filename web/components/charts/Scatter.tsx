@@ -2,7 +2,9 @@
 
 import { Delaunay, extent, scaleLinear } from "d3";
 import { useMemo, useState } from "react";
+import { turkeyName } from "@/lib/format";
 import type { ScatterChart } from "@/lib/schemas";
+import { useLang } from "../LangProvider";
 import { MARGIN, type TipState, Tooltip, useWidth, XAxis, YAxis } from "./kit";
 
 interface Props {
@@ -28,6 +30,9 @@ export function Scatter({
   trendLine = true,
   compact = false,
 }: Props) {
+  const lang = useLang();
+  const xLabel = lang === "zh" ? chart.x_label : chart.x_label_en;
+  const yLabel = lang === "zh" ? chart.y_label : chart.y_label_en;
   const [ref, width] = useWidth<HTMLDivElement>();
   const [tip, setTip] = useState<TipState | null>(null);
   const pts = chart.points;
@@ -62,13 +67,13 @@ export function Scatter({
       content: (
         <>
           <div className="font-semibold">
-            {p.year} {p.label}
+            {p.year} {turkeyName(p.label, lang)}
           </div>
           <div className="text-ink-2">
-            {chart.x_label}: {formatX(p.x)}
+            {xLabel}: {formatX(p.x)}
           </div>
           <div className="text-ink-2">
-            {chart.y_label}: {formatY(p.y)}
+            {yLabel}: {formatY(p.y)}
           </div>
         </>
       ),
@@ -77,7 +82,7 @@ export function Scatter({
 
   return (
     <div ref={ref} className="relative w-full min-w-0 overflow-hidden">
-      <svg width={width} height={height} role="img" aria-label={`${chart.x_label} 對 ${chart.y_label} 散布圖, ${pts.length} 個年份`}>
+      <svg width={width} height={height} role="img" aria-label={lang === "zh" ? `${xLabel} 對 ${yLabel} 散布圖, ${pts.length} 個年份` : `Scatter of ${xLabel} against ${yLabel}, ${pts.length} years`}>
         <YAxis ticks={y.ticks(compact ? 3 : 5)} scale={y} format={formatY} width={width} />
         <XAxis ticks={x.ticks(compact ? 3 : 6)} scale={x} format={formatX} height={height} />
         {signed && <line x1={MARGIN.left} x2={width - MARGIN.right} y1={y(0)} y2={y(0)} stroke="var(--ink-3)" />}
@@ -99,7 +104,7 @@ export function Scatter({
         ))}
         {!compact && (
           <text x={width - MARGIN.right} y={height - 4} textAnchor="end" className="text-[11px]" fill="var(--ink-2)">
-            {chart.x_label} →
+            {xLabel} →
           </text>
         )}
         <rect

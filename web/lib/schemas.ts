@@ -27,9 +27,18 @@ const ChartSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("bars"), baseline: num, points: z.array(ValuePoint) }),
   z.object({
     type: z.literal("groups"),
-    groups: z.array(z.object({ label: z.string(), mean: num, hit: num, n: num, points: z.array(ValuePoint) })),
+    groups: z.array(
+      z.object({ label: z.string(), label_en: z.string(), mean: num, hit: num, n: num, points: z.array(ValuePoint) }),
+    ),
   }),
-  z.object({ type: z.literal("scatter"), x_label: z.string(), y_label: z.string(), points: z.array(XYPoint) }),
+  z.object({
+    type: z.literal("scatter"),
+    x_label: z.string(),
+    x_label_en: z.string(),
+    y_label: z.string(),
+    y_label_en: z.string(),
+    points: z.array(XYPoint),
+  }),
 ]);
 
 export const IndicatorSchema = z.object({
@@ -39,6 +48,7 @@ export const IndicatorSchema = z.object({
   name_zh: z.string(),
   name_en: z.string(),
   question_zh: z.string(),
+  question_en: z.string(),
   target: z.string().nullable(),
   n: num,
   effect: optNum,
@@ -47,6 +57,7 @@ export const IndicatorSchema = z.object({
   q: optNum,
   grade: GradeSchema.nullable(),
   summary_zh: z.string(),
+  summary_en: z.string(),
   chart: ChartSchema,
   latest: z.record(z.string(), z.union([num, z.string()])).nullable(),
   extra: z.record(z.string(), optNum),
@@ -114,7 +125,9 @@ export const TermRowSchema = z.object({
 export const RecordBoardSchema = z.object({
   id: z.string(),
   title_zh: z.string(),
+  title_en: z.string(),
   unit: z.string(),
+  unit_en: z.string(),
   entries: z.array(z.object({ year: z.number().int(), label: z.string(), president: z.string(), value: num })),
 });
 
@@ -130,7 +143,16 @@ export const ReadingSchema = z.object({
   bearish: num,
   mean_tilt: optNum,
   signals: z.array(
-    z.object({ id: z.string(), name_zh: z.string(), group: z.string(), group_mean: num, tilt: num, grade: GradeSchema }),
+    z.object({
+      id: z.string(),
+      name_zh: z.string(),
+      name_en: z.string(),
+      group: z.string(),
+      group_en: z.string(),
+      group_mean: num,
+      tilt: num,
+      grade: GradeSchema,
+    }),
   ),
 });
 

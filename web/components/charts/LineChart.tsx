@@ -2,6 +2,7 @@
 
 import { extent, line, scaleLinear } from "d3";
 import { useMemo, useState } from "react";
+import { useLang } from "../LangProvider";
 import { MARGIN, type TipState, Tooltip, useWidth, XAxis, YAxis } from "./kit";
 
 export interface Series {
@@ -29,6 +30,7 @@ export function LineChart({
   height?: number;
   unit?: keyof typeof FORMATS;
 }) {
+  const lang = useLang();
   const formatY = FORMATS[unit];
   const [ref, width] = useWidth<HTMLDivElement>();
   const [tip, setTip] = useState<TipState | null>(null);
@@ -83,7 +85,7 @@ export function LineChart({
           </span>
         ))}
       </div>
-      <svg width={width} height={height} role="img" aria-label={series.map((s) => s.label).join(" 與 ")}>
+      <svg width={width} height={height} role="img" aria-label={series.map((s) => s.label).join(lang === "zh" ? " 與 " : " and ")}>
         <YAxis ticks={y.ticks(5)} scale={y} format={formatY} width={width - 64} />
         <XAxis ticks={x.ticks(6)} scale={x} format={(v) => `${v}`} height={height} />
         {series.map((s) => {

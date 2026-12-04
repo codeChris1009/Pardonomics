@@ -33,7 +33,7 @@ export function Tooltip({ tip, width }: { tip: TipState | null; width: number })
   return (
     <div
       role="status"
-      className="fade-in pointer-events-none absolute z-10 w-48 rounded-lg border border-line bg-card px-3 py-2 text-xs leading-relaxed text-ink shadow-lg"
+      className="fade-in pointer-events-none absolute z-10 w-48 rounded-ctl border border-line bg-card px-3 py-2 text-xs leading-relaxed text-ink shadow-lg"
       style={{ left, top: Math.max(tip.y - 64, 0) }}
     >
       {tip.content}

@@ -38,12 +38,12 @@ export function Section({
 }
 
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`min-w-0 rounded-2xl border border-line bg-card p-4 sm:p-5 ${className}`}>{children}</div>;
+  return <div className={`min-w-0 rounded-box border border-line bg-card p-4 sm:p-5 ${className}`}>{children}</div>;
 }
 
 export function Stat({ label, value, note, icon, hint }: { label: string; value: string; note?: string; icon?: IconName; hint?: string }) {
   return (
-    <div className="reveal rounded-2xl border border-line bg-card p-4">
+    <div className="reveal rounded-box border border-line bg-card p-4">
       <div className="flex items-center justify-between gap-2 text-xs text-ink-3">
         {label}
         {icon && (

@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { useLang } from "./LangProvider";
 import { useThemeVersion } from "./ThemeToggle";
 
 export interface TerrainCell {
@@ -20,6 +21,7 @@ function readColor(name: string, fallback: string): THREE.Color {
 
 export default function AlphaTerrain({ cells, rows, cols }: { cells: TerrainCell[]; rows: number; cols: number }) {
   const host = useRef<HTMLDivElement>(null);
+  const lang = useLang();
   const [failed, setFailed] = useState(false);
   // Colors come from CSS variables, so rebuild the scene when light/dark changes.
   const themeVersion = useThemeVersion();
@@ -112,8 +114,8 @@ export default function AlphaTerrain({ cells, rows, cols }: { cells: TerrainCell
 
   if (failed) {
     return (
-      <div className="flex h-full items-center justify-center rounded-2xl border border-dashed border-line text-sm text-ink-3">
-        此裝置不支援 WebGL, 請看下方 2D 熱度圖
+      <div className="flex h-full items-center justify-center rounded-box border border-dashed border-line text-sm text-ink-3">
+        {lang === "zh" ? "此裝置不支援 WebGL, 請看下方 2D 熱度圖" : "WebGL is not available here; see the 2D heatmap below"}
       </div>
     );
   }

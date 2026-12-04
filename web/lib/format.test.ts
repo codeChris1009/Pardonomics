@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { num, pct, plainPct, pValue, signed } from "./format";
+import { LANGS } from "./i18n";
+import { FAMILY_LABEL, GRADE_HINT, GRADE_LABEL, HORIZON_LABEL, num, pct, plainPct, pValue, signed, turkeyName } from "./format";
 
 describe("format", () => {
   it("signs percentages", () => {
@@ -20,5 +21,22 @@ describe("format", () => {
     expect(plainPct(0.77)).toBe("77%");
     expect(signed(0.2)).toBe("+0.20");
     expect(num(7401.26, 1)).toBe("7,401.3");
+  });
+});
+
+describe("bilingual labels", () => {
+  it("names an unnamed turkey in the reader's language", () => {
+    expect(turkeyName("", "zh")).toBe("(無名)");
+    expect(turkeyName("", "en")).toBe("(unnamed)");
+    expect(turkeyName("Gobble", "en")).toBe("Gobble");
+  });
+
+  it("has every grade, family and horizon label in both languages", () => {
+    for (const lang of LANGS) {
+      for (const table of [GRADE_LABEL, GRADE_HINT, FAMILY_LABEL, HORIZON_LABEL]) {
+        for (const label of Object.values(table[lang])) expect(label.trim()).not.toBe("");
+      }
+      expect(Object.keys(FAMILY_LABEL[lang])).toEqual(Object.keys(FAMILY_LABEL.zh));
+    }
   });
 });

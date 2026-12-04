@@ -2,24 +2,30 @@
 
 import { scaleBand, scaleLinear } from "d3";
 import { useMemo, useState } from "react";
-import { pct } from "@/lib/format";
+import { pct, turkeyName } from "@/lib/format";
+import type { L } from "@/lib/i18n";
+import { useLang } from "../LangProvider";
 import type { ValuePoint } from "@/lib/schemas";
 import { MARGIN, type TipState, Tooltip, useWidth, YAxis } from "./kit";
+
+const T = {
+  baseline: { zh: "同年隨機一天", en: "Random day, same year" },
+  ret: { zh: "報酬", en: "Return" },
+} satisfies Record<string, L>;
 
 /** One bar per year (return after that Thanksgiving) with an optional baseline rule. */
 export function YearBars({
   points,
   baseline,
-  baselineLabel = "同年隨機一天",
   height = 280,
   compact = false,
 }: {
   points: ValuePoint[];
   baseline?: number;
-  baselineLabel?: string;
   height?: number;
   compact?: boolean;
 }) {
+  const lang = useLang();
   const [ref, width] = useWidth<HTMLDivElement>();
   const [tip, setTip] = useState<TipState | null>(null);
   const { x, y } = useMemo(() => {
@@ -36,7 +42,7 @@ export function YearBars({
 
   return (
     <div ref={ref} className="relative w-full min-w-0 overflow-hidden">
-      <svg width={width} height={height} role="img" aria-label={`${points.length} 個年份的報酬長條圖`}>
+      <svg width={width} height={height} role="img" aria-label={lang === "zh" ? `${points.length} 個年份的報酬長條圖` : `Returns for ${points.length} years, one bar each`}>
         <YAxis ticks={y.ticks(compact ? 3 : 5)} scale={y} format={(v) => pct(v, 0)} width={width} />
         {points.map((p, i) => {
           const bx = x(p.year) ?? 0;
@@ -66,14 +72,16 @@ export function YearBars({
                     content: (
                       <>
                         <div className="font-semibold">
-                          {p.year} {p.label}
+                          {p.year} {turkeyName(p.label, lang)}
                         </div>
-                        <div className="text-ink-2">報酬 {pct(p.value)}</div>
+                        <div className="text-ink-2">
+                          {T.ret[lang]} {pct(p.value)}
+                        </div>
                       </>
                     ),
                   })
                 }
-                onPointerDown={() => setTip({ x: bx, y: y(p.value), content: `${p.year} ${p.label}: ${pct(p.value)}` })}
+                onPointerDown={() => setTip({ x: bx, y: y(p.value), content: `${p.year} ${turkeyName(p.label, lang)}: ${pct(p.value)}` })}
                 onPointerLeave={() => setTip(null)}
               />
               {!compact && i % labelEvery === 0 && (
@@ -89,7 +97,7 @@ export function YearBars({
           <g>
             <line x1={MARGIN.left} x2={width - MARGIN.right} y1={y(baseline)} y2={y(baseline)} stroke="var(--ink)" strokeWidth={1.5} strokeDasharray="5 4" />
             <text x={width - MARGIN.right} y={y(baseline) - 6} textAnchor="end" className="text-[11px]" fill="var(--ink)">
-              {baselineLabel} {pct(baseline)}
+              {T.baseline[lang]} {pct(baseline)}
             </text>
           </g>
         )}
