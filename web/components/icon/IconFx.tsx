@@ -12,6 +12,9 @@ const PRESS_MS = 520;
  * inside it and globals.css squashes the glyph and redraws every stroke. A timer then swaps the
  * stamp for data-settled, which holds the hover story still until the pointer leaves or comes
  * back, so the hover animation does not replay right after the press.
+ *
+ * The empty passive touchstart listener makes iOS Safari apply :active, which is how a touch
+ * screen shows an icon's tooltip (press and hold; see globals.css).
  */
 export function IconFx() {
   useEffect(() => {
@@ -38,10 +41,13 @@ export function IconFx() {
         );
       });
     };
+    const touch = () => {};
+    document.addEventListener("touchstart", touch, { passive: true });
     document.addEventListener("click", press, true);
     document.addEventListener("pointerleave", release, true);
     document.addEventListener("pointerenter", release, true);
     return () => {
+      document.removeEventListener("touchstart", touch);
       document.removeEventListener("click", press, true);
       document.removeEventListener("pointerleave", release, true);
       document.removeEventListener("pointerenter", release, true);

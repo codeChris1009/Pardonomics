@@ -15,6 +15,7 @@ const T = {
   only: { zh: "只看", en: "Only " },
   filter: { zh: "篩選", en: "Filter: " },
   target: { zh: "因子目標", en: "Factor target" },
+  grades: { zh: "證據等級篩選", en: "Evidence grade filter" },
   m6: { zh: "6 個月", en: "6 months" },
   m3: { zh: "3 個月", en: "3 months" },
   any: { zh: "全部", en: "All" },
@@ -26,9 +27,21 @@ const T = {
 const FAMILIES: Family[] = ["turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "gobblealpha", "trend", "spurious"];
 
 /** An icon toggle chip; the tooltip names it, and the label stays for screen readers and touch. */
-function Chip({ on, onClick, tip, children }: { on: boolean; onClick: () => void; tip: string; children: React.ReactNode }) {
+function Chip({
+  on,
+  onClick,
+  tip,
+  align = "start",
+  children,
+}: {
+  on: boolean;
+  onClick: () => void;
+  tip: string;
+  align?: "start" | "end";
+  children: React.ReactNode;
+}) {
   return (
-    <Tip label={tip} side="bottom" align="start">
+    <Tip label={tip} side="bottom" align={align}>
       <button
         type="button"
         aria-pressed={on}
@@ -88,19 +101,9 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
             </Chip>
           ))}
         </div>
+        {/* Text controls first and the icon-only grade toggles last, so no text follows an icon */}
         <div className="flex flex-wrap items-center gap-2">
-          {GRADE_ORDER.map((g) => (
-            <Chip
-              key={g}
-              on={grades.has(g)}
-              onClick={() => toggleGrade(g)}
-              tip={`${T.filter[lang]}${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`}
-            >
-              <Icon name={GRADE_ICON[g]} className="text-base" />
-              <span className="icon-label">{GRADE_LABEL[lang][g]}</span>
-            </Chip>
-          ))}
-          <label className="ml-auto flex items-center gap-2 text-xs text-ink-2">
+          <label className="flex items-center gap-2 text-xs text-ink-2">
             {T.target[lang]}
             <select
               value={horizon}
@@ -128,6 +131,19 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
               />
             </label>
           </Tip>
+          <div className="flex items-center gap-2 sm:ml-auto" role="group" aria-label={T.grades[lang]}>
+            {GRADE_ORDER.map((g) => (
+              <Chip
+                key={g}
+                on={grades.has(g)}
+                onClick={() => toggleGrade(g)}
+                tip={`${T.filter[lang]}${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`}
+              >
+                <Icon name={GRADE_ICON[g]} className="text-base" />
+                <span className="icon-label">{GRADE_LABEL[lang][g]}</span>
+              </Chip>
+            ))}
+          </div>
         </div>
       </div>
       <p className="mt-4 text-xs text-ink-3" aria-live="polite">

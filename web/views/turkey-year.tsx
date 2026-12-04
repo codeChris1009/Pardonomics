@@ -163,8 +163,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="turkey" className="text-base text-ink-3" tip={T.turkeyTip[lang]} tipAlign="start" />
             {T.turkey[lang]}
+            <Icon name="turkey" className="text-base text-ink-3" tip={T.turkeyTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.weight[lang]}>{r.pardoned_weight_lb ? `${r.pardoned_weight_lb} lb` : "-"}</Row>
@@ -201,8 +201,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="mic" className="text-base text-ink-3" tip={T.ceremonyTip[lang]} tipAlign="start" />
             {T.ceremony[lang]}
+            <Icon name="mic" className="text-base text-ink-3" tip={T.ceremonyTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.date[lang]}>{r.ceremony_date ?? "-"}</Row>
@@ -230,8 +230,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="pot" className="text-base text-ink-3" tip={T.tableTip[lang]} tipAlign="start" />
             {T.table[lang]}
+            <Icon name="pot" className="text-base text-ink-3" tip={T.tableTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.dinner[lang]}>{r.dinner_usd ? `$${num(r.dinner_usd, 2)}` : "-"}</Row>
@@ -249,8 +249,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
       </div>
       <Card className="mt-4">
         <h2 className="flex items-center gap-2 text-sm font-semibold">
-          <Icon name="alpha" className="text-base text-ink-3" tip={T.marketsTip[lang]} tipAlign="start" />
           {T.markets[lang]}
+          <Icon name="alpha" className="text-base text-ink-3" tip={T.marketsTip[lang]} tipAlign="end" />
         </h2>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[520px] text-sm">

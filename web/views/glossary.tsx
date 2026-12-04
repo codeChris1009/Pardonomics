@@ -74,8 +74,8 @@ export function GlossaryPage({ lang }: { lang: Lang }) {
 
       <section id="terms" className="scroll-mt-24">
         <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
-          <Icon name="info" className="text-xl text-brand" tip={T.termsTip[lang]} tipAlign="start" />
           {T.terms[lang]}
+          <Icon name="info" className="text-xl text-brand" tip={T.termsTip[lang]} tipAlign="end" />
         </h2>
         <ul className="mt-4 max-w-3xl">
           {TERM_KEYS.map((k) => {
@@ -91,8 +91,8 @@ export function GlossaryPage({ lang }: { lang: Lang }) {
         return (
           <section key={family} id={family} className="mt-14 scroll-mt-24">
             <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
-              <Icon name={FAMILY_ICON[family]} className="text-xl text-brand" tip={info.one} tipAlign="start" />
               {FAMILY_LABEL[lang][family]}
+              <Icon name={FAMILY_ICON[family]} className="text-xl text-brand" tip={info.one} tipAlign="end" />
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">
               {info.one}; {info.read}

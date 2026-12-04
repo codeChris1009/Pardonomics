@@ -19,23 +19,23 @@ export function IndicatorCard({ indicator, lang }: { indicator: Indicator; lang:
   return (
     <article className="lift reveal relative flex min-w-0 flex-col rounded-box border border-line bg-card p-4">
       <div className="flex items-start justify-between gap-2">
-        <div className="flex min-w-0 items-start gap-2">
-          <Tip label={`${family}: ${glossary(lang).families[indicator.family].one}`} align="start">
-            <span className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-ink-3">
+        <div className="min-w-0">
+          <h3 className="font-semibold leading-snug">
+            <Link href={href} className="hover:underline">
+              {pick(indicator, "name", lang)}
+            </Link>
+          </h3>
+          {lang === "zh" && indicator.target && <p className="text-[11px] text-ink-3">{indicator.name_en}</p>}
+        </div>
+        <div className="flex shrink-0 items-center gap-1">
+          <Tip label={`${family}: ${glossary(lang).families[indicator.family].one}`} align="end">
+            <span className="inline-flex min-h-6 min-w-6 items-center justify-center text-ink-3">
               <Icon name={FAMILY_ICON[indicator.family]} className="text-[15px]" />
               <span className="icon-label">{family}</span>
             </span>
           </Tip>
-          <div className="min-w-0">
-            <h3 className="font-semibold leading-snug">
-              <Link href={href} className="hover:underline">
-                {pick(indicator, "name", lang)}
-              </Link>
-            </h3>
-            {lang === "zh" && indicator.target && <p className="text-[11px] text-ink-3">{indicator.name_en}</p>}
-          </div>
+          <GradeBadge grade={indicator.grade} lang={lang} />
         </div>
-        <GradeBadge grade={indicator.grade} lang={lang} />
       </div>
       <div className="mt-3">
         <IndicatorChart indicator={indicator} compact />

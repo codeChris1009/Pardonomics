@@ -5,7 +5,6 @@ import { useMemo, useState } from "react";
 import { num, pct, turkeyName } from "@/lib/format";
 import { type L, type Lang, to } from "@/lib/i18n";
 import type { YearRow } from "@/lib/schemas";
-import { Icon } from "./icon/Icon";
 import { useLang } from "./LangProvider";
 
 type SortKey = "year" | "weight" | "laughter" | "dinner" | "spx3m" | "spx6m";
@@ -26,8 +25,6 @@ const T = {
   weight: { zh: "體重 lb", en: "Weight lb" },
   origin: { zh: "產地", en: "From" },
   retired: { zh: "退休", en: "Retired to" },
-  route: { zh: "從產地到退休地點", en: "From the farm to the retirement home" },
-  to: { zh: "退休到", en: "retired to" },
   laughter: { zh: "笑聲", en: "Laughs" },
   dinner: { zh: "晚餐 USD", en: "Dinner USD" },
   spx3m: { zh: "標普 3 月", en: "S&P 3m" },
@@ -125,9 +122,7 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
               <th className="px-2 py-2 font-medium">{T.president[lang]}</th>
               {header("weight", T.weight[lang], "text-right")}
               <th className="hidden px-2 py-2 font-medium lg:table-cell">
-                <span className="inline-flex items-center gap-1">
-                  {T.origin[lang]} <Icon name="arrow" className="text-xs" title={T.to[lang]} tip={T.route[lang]} /> {T.retired[lang]}
-                </span>
+                {T.origin[lang]} → {T.retired[lang]}
               </th>
               {header("laughter", T.laughter[lang], "text-right")}
               {header("dinner", T.dinner[lang], "text-right")}
@@ -150,9 +145,7 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
                 <td className="px-2 py-2 text-ink-2">{r.president}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.pardoned_weight_lb, r.pardoned_weight_lb && r.pardoned_weight_lb % 1 ? 1 : 0)}</td>
                 <td className="hidden px-2 py-2 text-xs text-ink-2 lg:table-cell">
-                  <span className="inline-flex items-center gap-1">
-                    {r.origin || "-"} <Icon name="arrow" className="text-xs text-ink-3" title={T.to[lang]} tip={T.to[lang]} /> {r.destination || "-"}
-                  </span>
+                  {r.origin || "-"} <span className="text-ink-3">→</span> {r.destination || "-"}
                 </td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.speech_laughter)}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.dinner_usd, 2)}</td>

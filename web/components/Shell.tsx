@@ -66,6 +66,10 @@ export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) {
       </head>
       <body className="min-h-dvh antialiased">
         <LangProvider lang={lang}>
+          {/* Clips anything (a hidden tooltip near the edge) that would widen the page. Not on body:
+              body overflow propagates to the viewport, which only hides the scrollbar. clip makes no
+              scroll container, so the sticky nav still sticks. */}
+          <div className="overflow-x-clip">
           <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-ctl focus:bg-card focus:px-3 focus:py-2">
             {T.skip[lang]}
           </a>
@@ -102,6 +106,7 @@ export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) {
               </div>
             </div>
           </footer>
+          </div>
         </LangProvider>
       </body>
     </html>

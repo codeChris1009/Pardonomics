@@ -2,7 +2,7 @@
 
 import { type ReactNode, useId, useState } from "react";
 import type { L } from "@/lib/i18n";
-import { Icon, type IconName } from "./icon/Icon";
+import { Icon } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
 import { useLang } from "./LangProvider";
 
@@ -44,10 +44,10 @@ export function Explain({ title, layers, className = "" }: { title: string; laye
     <section className={`rounded-box border border-line bg-card p-4 sm:p-5 ${className}`} aria-labelledby={`${id}-t`}>
       <header className="flex items-center justify-between gap-3">
         <h2 id={`${id}-t`} className="flex items-center gap-2 text-sm font-semibold">
+          {title}
           <Tip label={T.layered[lang]}>
             <Icon name="depth" className="text-base text-brand" />
           </Tip>
-          {title}
         </h2>
         <ol className="flex items-center gap-1" aria-label={`${T.depth[lang]} ${depth} / ${layers.length}`}>
           {layers.map((l, i) => (
@@ -145,7 +145,6 @@ export function TermList({ items, className = "" }: { items: TermItem[]; classNa
  */
 export function Entry({
   id,
-  icon,
   title,
   one,
   read,
@@ -153,7 +152,6 @@ export function Entry({
   children,
 }: {
   id: string;
-  icon?: IconName;
   title: string;
   one: string;
   read: ReactNode;
@@ -172,7 +170,6 @@ export function Entry({
         onClick={() => setDepth(depth > 0 ? 0 : 1)}
         className="-mx-2 flex w-[calc(100%+1rem)] items-start gap-3 rounded-ctl px-2 py-3 text-left hover:bg-paper"
       >
-        {icon && <Icon name={icon} className="mt-0.5 text-lg text-ink-3" tip={title} tipAlign="start" />}
         <span className="min-w-0 flex-1">
           <span className="block text-sm font-semibold text-ink">{title}</span>
           <span className="mt-0.5 block text-xs leading-relaxed text-ink-2">{one}</span>

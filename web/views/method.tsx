@@ -173,17 +173,14 @@ export function MethodPage({ lang }: { lang: Lang }) {
 
       <Section icon="check" title={T.grades[lang]}>
         <Card className="text-sm leading-relaxed text-ink-2">
-          <dl className="space-y-2">
+          <ul className="space-y-2">
             {GRADE_ORDER.map((g) => (
-              <div key={g} className="flex items-center gap-3">
-                <dt>
-                  <Icon name={GRADE_ICON[g]} className="text-base text-ink" tip={`${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`} tipAlign="start" />
-                  <span className="icon-label">{GRADE_LABEL[lang][g]}</span>
-                </dt>
-                <dd>{GRADE_HINT[lang][g]}</dd>
-              </div>
+              <li key={g} className="flex items-center justify-between gap-3">
+                {GRADE_HINT[lang][g]}
+                <Icon name={GRADE_ICON[g]} className="text-base text-ink" title={GRADE_LABEL[lang][g]} tip={`${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`} tipAlign="end" />
+              </li>
             ))}
-          </dl>
+          </ul>
           <div className="mt-3 flex items-start justify-between gap-3">
             <p>
               {zh

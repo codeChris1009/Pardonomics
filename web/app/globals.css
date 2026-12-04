@@ -434,8 +434,8 @@ select:active,
   }
 }
 
-/* An icon control names itself in its tooltip, so its text label is visually hidden and only
-   read by screen readers. Touch screens have no hover and so no tooltip: there the label shows. */
+/* An icon control names itself in its tooltip; its text label is visually hidden everywhere and
+   only read by screen readers. */
 .icon-label {
   position: absolute;
   width: 1px;
@@ -446,19 +446,16 @@ select:active,
   clip-path: inset(50%);
   white-space: nowrap;
 }
+/* Touch screens have no hover: the tooltip shows while the icon is pressed and held. Otherwise it
+   is not rendered at all, since even a transparent bubble would widen the page. */
 @media (hover: none) {
-  /* A transparent bubble still widens the page, so it is not rendered where it can never show */
   .tip-bubble {
     display: none;
   }
-  .icon-label {
-    position: static;
-    width: auto;
-    height: auto;
-    margin: 0;
-    overflow: visible;
-    clip-path: none;
-    white-space: normal;
+  .tip:active > .tip-bubble {
+    display: block;
+    opacity: 1;
+    filter: none;
   }
 }
 

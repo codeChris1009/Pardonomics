@@ -28,8 +28,8 @@ export function Section({
   return (
     <section id={id} className="mt-14 scroll-mt-20">
       <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
-        {icon && <Icon name={icon} className="text-xl text-brand" tip={title} tipAlign="start" />}
         {title}
+        {icon && <Icon name={icon} className="text-xl text-brand" tip={title} tipAlign="end" />}
       </h2>
       {lead && <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">{lead}</p>}
       <div className="reveal mt-5">{children}</div>

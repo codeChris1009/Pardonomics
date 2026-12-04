@@ -205,15 +205,19 @@ export async function IndicatorPage({ params, lang }: IdParams & { lang: Lang })
         </div>
         <aside className="space-y-4">
           <Card>
-            <GradeBadge grade={ind.grade} lang={lang} align="start" />
-            {ind.grade && <p className="mt-2 text-xs leading-relaxed text-ink-2">{GRADE_HINT[lang][ind.grade]}</p>}
+            <div className="flex items-start justify-between gap-3">
+              <p className="text-xs leading-relaxed text-ink-2">
+                {ind.grade ? GRADE_HINT[lang][ind.grade] : glossary(lang).families.spurious.read}
+              </p>
+              <GradeBadge grade={ind.grade} lang={lang} align="end" />
+            </div>
             <TermList className="mt-4" items={stats(ind, effectText, lang)} />
           </Card>
           {ind.latest && (
             <Card>
               <h2 className="flex items-center gap-2 text-sm font-semibold">
-                <Icon name="calendar" className="text-base text-ink-3" tip={T.latestTip[lang]} tipAlign="start" />
                 {lang === "zh" ? `今年 (${String(ind.latest.year)}) 落在哪?` : `Where does ${String(ind.latest.year)} sit?`}
+                <Icon name="calendar" className="text-base text-ink-3" tip={T.latestTip[lang]} tipAlign="end" />
               </h2>
               <p className="mt-2 text-sm text-ink-2">{latestText(ind.latest, lang)}</p>
             </Card>
