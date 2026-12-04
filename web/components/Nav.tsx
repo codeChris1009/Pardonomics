@@ -43,7 +43,7 @@ export function Nav() {
               aria-label={open ? "關閉選單" : "開啟選單"}
               onClick={() => setOpen((v) => !v)}
             >
-              <Icon key={open ? "close" : "menu"} name={open ? "close" : "menu"} className="fade-in text-lg" />
+              <Icon key={open ? "close" : "menu"} name={open ? "close" : "menu"} className="icon-swap text-lg" />
             </button>
           </Tip>
         </div>

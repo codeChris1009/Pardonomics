@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GRADE_ICON, GRADE_LABEL, HORIZON_LABEL, HORIZONS, pct } from "@/lib/format";
+import { GRADE_HINT, GRADE_ICON, GRADE_LABEL, HORIZON_LABEL, HORIZONS, pct } from "@/lib/format";
 import { Icon } from "./icon/Icon";
 import type { Indicator, Meta } from "@/lib/schemas";
 
@@ -45,7 +45,7 @@ export function AlphaHeatmap({ indicators, assets }: { indicators: Indicator[]; 
                     >
                       <span className="font-semibold tabular-nums">{pct(v)}</span>
                       {ind.grade && ind.grade !== "noise" && (
-                        <Icon name={GRADE_ICON[ind.grade]} className="mt-0.5 text-[11px] opacity-90" title={GRADE_LABEL[ind.grade]} />
+                        <Icon name={GRADE_ICON[ind.grade]} className="mt-0.5 text-[11px] opacity-90" title={GRADE_LABEL[ind.grade]} tip={`證據等級: ${GRADE_HINT[ind.grade]}`} />
                       )}
                     </Link>
                   </td>
@@ -60,7 +60,7 @@ export function AlphaHeatmap({ indicators, assets }: { indicators: Indicator[]; 
         <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 align-middle">
           {(["significant", "fragile", "weak"] as const).map((g) => (
             <span key={g} className="inline-flex items-center gap-1">
-              <Icon name={GRADE_ICON[g]} className="text-[12px]" />
+              <Icon name={GRADE_ICON[g]} className="text-[12px]" tip={GRADE_HINT[g]} />
               {GRADE_LABEL[g]}
             </span>
           ))}

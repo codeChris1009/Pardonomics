@@ -98,7 +98,7 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
               <th className="px-2 py-2 font-medium">總統</th>
               {header("weight", "體重 lb", "text-right")}
               <th className="hidden px-2 py-2 font-medium lg:table-cell">
-                <span className="inline-flex items-center gap-1">產地 <Icon name="arrow" className="text-xs" title="到" /> 退休</span>
+                <span className="inline-flex items-center gap-1">產地 <Icon name="arrow" className="text-xs" title="到" tip="從產地到退休地點" /> 退休</span>
               </th>
               {header("laughter", "笑聲", "text-right")}
               {header("dinner", "晚餐 USD", "text-right")}
@@ -122,7 +122,7 @@ export function TurkeyTable({ rows }: { rows: YearRow[] }) {
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.pardoned_weight_lb, r.pardoned_weight_lb && r.pardoned_weight_lb % 1 ? 1 : 0)}</td>
                 <td className="hidden px-2 py-2 text-xs text-ink-2 lg:table-cell">
                   <span className="inline-flex items-center gap-1">
-                    {r.origin || "-"} <Icon name="arrow" className="text-xs text-ink-3" title="退休到" /> {r.destination || "-"}
+                    {r.origin || "-"} <Icon name="arrow" className="text-xs text-ink-3" title="退休到" tip="退休到" /> {r.destination || "-"}
                   </span>
                 </td>
                 <td className="px-2 py-2 text-right tabular-nums">{num(r.speech_laughter)}</td>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { FAMILY_LABEL, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
+import { FAMILY_LABEL, GRADE_HINT, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
 import type { Family, Grade, Indicator } from "@/lib/schemas";
 import { FAMILY_INFO } from "@/lib/glossary";
 import { Icon } from "./icon/Icon";
@@ -10,18 +10,20 @@ import { IndicatorCard } from "./IndicatorCard";
 
 const FAMILIES: Family[] = ["turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "gobblealpha", "trend", "spurious"];
 
-function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+function Chip({ on, onClick, tip, children }: { on: boolean; onClick: () => void; tip: string; children: React.ReactNode }) {
   return (
-    <button
-      type="button"
-      aria-pressed={on}
-      onClick={onClick}
-      className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs ${
-        on ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-2 hover:border-ink-3"
-      }`}
-    >
-      {children}
-    </button>
+    <Tip label={tip} side="bottom" align="start">
+      <button
+        type="button"
+        aria-pressed={on}
+        onClick={onClick}
+        className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs ${
+          on ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-2 hover:border-ink-3"
+        }`}
+      >
+        {children}
+      </button>
+    </Tip>
   );
 }
 
@@ -52,12 +54,17 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
   return (
     <div>
       <div className="sticky top-[57px] z-20 -mx-4 space-y-2 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur">
-        <div className="flex gap-2 overflow-x-auto pb-1">
-          <Chip on={family === null} onClick={() => setFamily(null)}>
+        <div className="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
+          <Chip on={family === null} onClick={() => setFamily(null)} tip="顯示全部指標家族">
             全部
           </Chip>
           {FAMILIES.map((f) => (
-            <Chip key={f} on={family === f} onClick={() => setFamily(family === f ? null : f)}>
+            <Chip
+              key={f}
+              on={family === f}
+              onClick={() => setFamily(family === f ? null : f)}
+              tip={`只看${FAMILY_LABEL[f]}: ${FAMILY_INFO[f].one}`}
+            >
               <Icon name={FAMILY_INFO[f].icon} className="text-sm" />
               {FAMILY_LABEL[f]}
             </Chip>
@@ -65,7 +72,7 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {GRADE_ORDER.map((g) => (
-            <Chip key={g} on={grades.has(g)} onClick={() => toggleGrade(g)}>
+            <Chip key={g} on={grades.has(g)} onClick={() => toggleGrade(g)} tip={`篩選${GRADE_LABEL[g]}: ${GRADE_HINT[g]}`}>
               <Icon name={GRADE_ICON[g]} className="text-sm" />
               {GRADE_LABEL[g]}
             </Chip>

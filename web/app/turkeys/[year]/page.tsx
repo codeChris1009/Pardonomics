@@ -89,7 +89,7 @@ export default async function YearPage({ params }: Params) {
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="turkey" className="text-base text-ink-3" />
+            <Icon name="turkey" className="text-base text-ink-3" tip="火雞: 名字、體重、產地與出處" tipAlign="start" />
             火雞
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
@@ -127,7 +127,7 @@ export default async function YearPage({ params }: Params) {
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="mic" className="text-base text-ink-3" />
+            <Icon name="mic" className="text-base text-ink-3" tip="典禮與演講: 逐字稿量測" tipAlign="start" />
             典禮與演講
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
@@ -150,7 +150,7 @@ export default async function YearPage({ params }: Params) {
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="pot" className="text-base text-ink-3" />
+            <Icon name="pot" className="text-base text-ink-3" tip="餐桌與總體: 晚餐成本與物價" tipAlign="start" />
             餐桌與總體
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
@@ -166,7 +166,7 @@ export default async function YearPage({ params }: Params) {
       </div>
       <Card className="mt-4">
         <h2 className="flex items-center gap-2 text-sm font-semibold">
-            <Icon name="alpha" className="text-base text-ink-3" />
+            <Icon name="alpha" className="text-base text-ink-3" tip="感恩節後各市場的報酬" tipAlign="start" />
             感恩節後的市場
           </h2>
         <div className="mt-3 overflow-x-auto">

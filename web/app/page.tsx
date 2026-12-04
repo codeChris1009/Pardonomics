@@ -159,10 +159,10 @@ export default function Home() {
             是白宮的幽默感與菜單式命名
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <GradeBadge grade="significant" />
-            <GradeBadge grade="fragile" />
-            <GradeBadge grade="weak" />
-            <GradeBadge grade="noise" />
+            <GradeBadge grade="significant" align="start" />
+            <GradeBadge grade="fragile" align="start" />
+            <GradeBadge grade="weak" align="start" />
+            <GradeBadge grade="noise" align="start" />
           </div>
         </Card>
       </Section>

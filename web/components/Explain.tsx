@@ -32,11 +32,7 @@ export function Explain({ title, layers, className = "" }: { title: string; laye
         </h2>
         <ol className="flex items-center gap-1" aria-label={`目前深度 ${depth} / ${layers.length}`}>
           {layers.map((l, i) => (
-            <li
-              key={l.title}
-              title={l.title}
-              className={`depth-pip h-1.5 rounded-full ${i < depth ? "w-5 bg-brand" : "w-1.5 bg-line"}`}
-            />
+            <li key={l.title} title={l.title} className={`depth-pip h-1.5 rounded-full ${i < depth ? "w-5 bg-brand" : "w-1.5 bg-line"}`} />
           ))}
         </ol>
       </header>
@@ -57,25 +53,29 @@ export function Explain({ title, layers, className = "" }: { title: string; laye
 
       <div className="mt-4 flex flex-wrap gap-2">
         {next && (
-          <button
-            type="button"
-            onClick={() => setDepth((d) => d + 1)}
-            aria-controls={`${id}-${depth}`}
-            className="press inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-xs font-medium text-ink hover:border-feather"
-          >
-            <Icon name="chevron-down" className="text-sm" />
-            {next.reveal ?? `更深一層: ${next.title}`}
-          </button>
+          <Tip label={`展開下一層說明: ${next.title}`} align="start">
+            <button
+              type="button"
+              onClick={() => setDepth((d) => d + 1)}
+              aria-controls={`${id}-${depth}`}
+              className="press inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-xs font-medium text-ink hover:border-feather"
+            >
+              <Icon name="chevron-down" className="text-sm" />
+              {next.reveal ?? `更深一層: ${next.title}`}
+            </button>
+          </Tip>
         )}
         {depth > 1 && (
-          <button
-            type="button"
-            onClick={() => setDepth(1)}
-            className="press inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs text-ink-3 hover:text-ink"
-          >
-            <Icon name="collapse" className="text-sm" />
-            收合
-          </button>
+          <Tip label="收合回第一層">
+            <button
+              type="button"
+              onClick={() => setDepth(1)}
+              className="press inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs text-ink-3 hover:text-ink"
+            >
+              <Icon name="collapse" className="text-sm" />
+              收合
+            </button>
+          </Tip>
         )}
       </div>
     </section>
@@ -155,12 +155,17 @@ export function Entry({
         onClick={() => setDepth(depth > 0 ? 0 : 1)}
         className="-mx-2 flex w-[calc(100%+1rem)] items-start gap-3 rounded-lg px-2 py-3 text-left hover:bg-paper"
       >
-        {icon && <Icon name={icon} className="mt-0.5 text-lg text-ink-3" />}
+        {icon && <Icon name={icon} className="mt-0.5 text-lg text-ink-3" tip={title} tipAlign="start" />}
         <span className="min-w-0 flex-1">
           <span className="block text-sm font-semibold text-ink">{title}</span>
           <span className="mt-0.5 block text-xs leading-relaxed text-ink-2">{one}</span>
         </span>
-        <Icon name="chevron-down" className="accordion-icon mt-1 text-base text-ink-3" />
+        <Icon
+          name="chevron-down"
+          className="accordion-icon mt-1 text-base text-ink-3"
+          tip={depth > 0 ? "收起說明" : "展開說明"}
+          tipAlign="end"
+        />
       </button>
       <div id={panel} className="unfold" data-open={depth > 0} inert={depth === 0}>
         <div className="unfold-inner">
@@ -174,14 +179,16 @@ export function Entry({
                 <div className="mt-1">{how}</div>
               </div>
             </div>
-            <button
-              type="button"
-              onClick={() => setDepth(depth > 1 ? 1 : 2)}
-              className="press mt-3 inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1 text-xs text-ink hover:border-feather"
-            >
-              <Icon name={depth > 1 ? "collapse" : "depth"} className="text-sm" />
-              {depth > 1 ? "收起算法" : "更深一層: 怎麼算"}
-            </button>
+            <Tip label={depth > 1 ? "收起算法" : "展開最深一層: 怎麼算"} align="start" className="mt-3">
+              <button
+                type="button"
+                onClick={() => setDepth(depth > 1 ? 1 : 2)}
+                className="press inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1 text-xs text-ink hover:border-feather"
+              >
+                <Icon name={depth > 1 ? "collapse" : "depth"} className="text-sm" />
+                {depth > 1 ? "收起算法" : "更深一層: 怎麼算"}
+              </button>
+            </Tip>
           </div>
         </div>
       </div>

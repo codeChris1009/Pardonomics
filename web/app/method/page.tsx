@@ -87,7 +87,7 @@ export default function MethodPage() {
           <ul className="space-y-2">
             {GRADE_ORDER.map((g) => (
               <li key={g} className="flex items-center gap-2">
-                <Icon name={GRADE_ICON[g]} className="text-base text-ink" />
+                <Icon name={GRADE_ICON[g]} className="text-base text-ink" tip={`${GRADE_LABEL[g]}: ${GRADE_HINT[g]}`} tipAlign="start" />
                 <span className="font-medium text-ink">{GRADE_LABEL[g]}</span>
                 <span>{GRADE_HINT[g]}</span>
               </li>
@@ -130,7 +130,7 @@ export default function MethodPage() {
           {meta.sources.map((s) => (
             <li key={s.id} className="min-w-0">
               <a href={s.url} className="lift flex items-start gap-3 rounded-xl border border-line bg-card px-4 py-3 text-sm" rel="noopener">
-                <Icon name="external" className="mt-0.5 text-base text-ink-3" />
+                <Icon name="external" className="mt-0.5 text-base text-ink-3" tip="開啟原始資料來源" tipAlign="start" />
                 <span className="min-w-0">
                   {s.title}
                   <span className="mt-0.5 block truncate text-xs text-ink-3">{s.url}</span>
@@ -146,14 +146,14 @@ export default function MethodPage() {
           <p>
             公開 JSON API (FastAPI on Cloudflare Workers), 互動文件由 Scalar 產生:{" "}
             <a href={SITE.apiDocs} className="inline-flex items-center gap-1 text-brand underline">
-              <Icon name="code" className="text-sm" />
+              <Icon name="code" className="text-sm" tip="互動式 API 文件" tipAlign="start" />
               {SITE.apiDocs}
             </a>
           </p>
           <p className="mt-2">
             原始碼與每年自動更新流程:{" "}
             <a href={SITE.repo} className="inline-flex items-center gap-1 text-brand underline">
-              <Icon name="external" className="text-sm" />
+              <Icon name="external" className="text-sm" tip="原始碼 (GitHub)" tipAlign="start" />
               {SITE.repo}
             </a>
           </p>

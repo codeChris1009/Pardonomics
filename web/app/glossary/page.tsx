@@ -57,7 +57,7 @@ export default function GlossaryPage() {
 
       <section id="terms" className="scroll-mt-24">
         <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
-          <Icon name="info" className="text-xl text-brand" />
+          <Icon name="info" className="text-xl text-brand" tip="統計名詞解釋" tipAlign="start" />
           先看懂這幾個數字
         </h2>
         <ul className="mt-4 max-w-3xl">
@@ -74,7 +74,7 @@ export default function GlossaryPage() {
         return (
           <section key={family} id={family} className="mt-14 scroll-mt-24">
             <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
-              <Icon name={info.icon} className="text-xl text-brand" />
+              <Icon name={info.icon} className="text-xl text-brand" tip={info.one} tipAlign="start" />
               {FAMILY_LABEL[family]}
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">
@@ -96,7 +96,7 @@ export default function GlossaryPage() {
                             href={`/indicators/${v.id}`}
                             className="lift press inline-flex items-center gap-2 rounded-full border border-line bg-card px-3 py-1 text-xs"
                           >
-                            <Icon name="arrow" className="text-sm" />
+                            <Icon name="arrow" className="text-sm" tip={`看「${variantLabel(v)}」指標的圖表與統計`} tipAlign="start" />
                             {variantLabel(v)}
                             <GradeBadge grade={v.grade} />
                           </Link>

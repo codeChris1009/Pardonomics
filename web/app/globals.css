@@ -277,12 +277,12 @@ select:active,
 @keyframes fx-stretch { 50% { transform: scaleX(0.55); } }
 @keyframes fx-lift { 45% { transform: translateY(-2.5px); } }
 
-/* The theme icon that replaces the old one turns in, like a dial settling on the new mode */
-@keyframes theme-swap {
+/* An icon that replaces another (theme mode, menu/close) turns in, like a dial settling */
+@keyframes icon-swap {
   from { opacity: 0; transform: rotate(-90deg) scale(0.6); }
 }
-.theme-swap {
-  animation: theme-swap var(--dur-slow) var(--ease-out);
+.icon-swap {
+  animation: icon-swap var(--dur-slow) var(--ease-out);
 }
 
 @keyframes ico-press {
@@ -470,7 +470,7 @@ select:active,
 .accordion-icon {
   transition: rotate var(--dur-base) var(--ease-out);
 }
-[aria-expanded="true"] > .accordion-icon,
+[aria-expanded="true"] .accordion-icon,
 details[open] > summary .accordion-icon {
   rotate: 180deg;
 }

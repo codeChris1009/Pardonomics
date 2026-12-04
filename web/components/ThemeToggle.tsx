@@ -48,7 +48,7 @@ export function ThemeToggle() {
         className="grid size-9 place-items-center rounded-md border border-line text-ink-2 hover:border-feather hover:text-ink"
         aria-label={label}
       >
-        <Icon key={choice} name={ICON[choice]} className="theme-swap text-lg" />
+        <Icon key={choice} name={ICON[choice]} className="icon-swap text-lg" />
       </button>
     </Tip>
   );

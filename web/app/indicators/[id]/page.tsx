@@ -127,7 +127,7 @@ export default async function IndicatorPage({ params }: Params) {
             指標實驗室
           </Link>
         </Tip>
-        <Icon name="chevron" className="text-xs" />
+        <Icon name="chevron" className="text-xs" tip="下一層: 指標家族" />
         <Tip label={`在指標辭典看「${FAMILY_LABEL[ind.family]}」家族`}>
           <Link href={`/glossary#${ind.family}`} className="inline-flex items-center gap-1 hover:text-ink hover:underline">
             <Icon name={FAMILY_INFO[ind.family].icon} className="text-sm" />
@@ -155,7 +155,7 @@ export default async function IndicatorPage({ params }: Params) {
           {ind.latest && (
             <Card>
               <h2 className="flex items-center gap-2 text-sm font-semibold">
-                <Icon name="calendar" className="text-base text-ink-3" />
+                <Icon name="calendar" className="text-base text-ink-3" tip="今年的數值在歷史中的位置" tipAlign="start" />
                 今年 ({String(ind.latest.year)}) 落在哪?
               </h2>
               <p className="mt-2 text-sm text-ink-2">

@@ -5,6 +5,7 @@
 //   an arrow nudges, bars rise, a needle swings, steam lifts, a die rolls
 // - press: IconFx stamps data-pressed and every stroke redraws itself (pathLength=1 dash trick)
 import type { CSSProperties, ReactNode } from "react";
+import { Tip, type TipAlign, type TipSide } from "./Tip";
 
 export type Fx =
   | "nudge"
@@ -348,13 +349,33 @@ const ICONS = {
 
 export type IconName = keyof typeof ICONS;
 
+/** Every icon with its hover story, for the coverage test. */
+export const ICON_FX: Record<IconName, Fx> = Object.fromEntries(
+  Object.entries(ICONS).map(([name, icon]) => [name, icon.fx]),
+) as Record<IconName, Fx>;
+
 /**
  * Decorative by default (aria-hidden): the host control carries the accessible name.
  * Pass `title` only for a standalone meaningful icon with no text next to it.
+ * Pass `tip` to give an icon that is not inside a tooltipped control its own hover tooltip.
  */
-export function Icon({ name, className = "", title }: { name: IconName; className?: string; title?: string }) {
+export function Icon({
+  name,
+  className = "",
+  title,
+  tip,
+  tipAlign = "center",
+  tipSide = "top",
+}: {
+  name: IconName;
+  className?: string;
+  title?: string;
+  tip?: string;
+  tipAlign?: TipAlign;
+  tipSide?: TipSide;
+}) {
   const icon = ICONS[name];
-  return (
+  const svg = (
     <svg
       viewBox="0 0 24 24"
       className={`ico ${className}`}
@@ -367,5 +388,12 @@ export function Icon({ name, className = "", title }: { name: IconName; classNam
     >
       {icon.body}
     </svg>
+  );
+  return tip ? (
+    <Tip label={tip} align={tipAlign} side={tipSide}>
+      {svg}
+    </Tip>
+  ) : (
+    svg
   );
 }
