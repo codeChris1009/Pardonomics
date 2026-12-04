@@ -69,9 +69,15 @@ just dev        # 本機跑正式 Worker: http://localhost:8787 , API 文件 /ap
 - 全部通過才直接 commit 到 main 並部署; 任一失敗什麼都不寫, 網站維持上一版, 並開 issue 通知
 - 典禮舉行後才新增當年火雞; 官方來源沒寫的欄位留空, 不猜
 - 名字分類 (食物、愛國、人名…) 對新年份改用 `src/pardonomics/naming.py` 規則, 舊年份保留人工標註
-- 新總統的政黨從 Wikidata 自動取得
+- 新總統的政黨從 Wikidata 自動取得; 總統任期另存一份在 `data/curated/president_terms.csv`, Wikidata 限流或停機時改用這份
+- 12/10 起當季還缺的值 (逐字稿、體重、州、晚餐價…) 列在「Season data incomplete」issue; 已有的照常上線, 補齊後 issue 自動關閉
 
-本機試跑: `just update` (結果寫在 `data/derived/update_report.md`)
+`Health check` workflow 防止上述流程無聲失效:
+
+- 每月 1 日檢查 Cloudflare token: 剩不到 45 天就開 issue 提醒換新
+- 每年 11/1 季前預演: 複製資料、刪掉上一季, 用官方來源重建再和紀錄比對; 名字、典禮日期、晚餐價對不上就開 issue, 在典禮前就發現網頁改版或新聞稿換寫法
+
+本機試跑: `just update` (結果寫在 `data/derived/update_report.md`), `just rehearse` (季前預演)
 
 ## 部署設定 (一次性)
 
