@@ -8,26 +8,44 @@ const PRESS_MS = 520;
 
 /**
  * One document-level listener gives every icon its press animation, so pages stay server
- * components: a click (mouse, touch or keyboard) on a control re-stamps data-pressed on the
- * icons inside it and globals.css plays the redraw. A timer clears the stamp, since some icons
- * (the accordion chevron) skip the squash and would never fire animationend.
+ * components. A click (mouse, touch or keyboard) on a control stamps data-pressed on the icons
+ * inside it and globals.css squashes the glyph and redraws every stroke. A timer then swaps the
+ * stamp for data-settled, which holds the hover story still until the pointer leaves or comes
+ * back, so the hover animation does not replay right after the press.
  */
 export function IconFx() {
   useEffect(() => {
     const timers = new WeakMap<Element, number>();
+    const release = (e: PointerEvent) => {
+      if (!(e.target instanceof Element)) return;
+      e.target.querySelectorAll("svg.ico[data-settled]").forEach((svg) => svg.removeAttribute("data-settled"));
+    };
     const press = (e: MouseEvent) => {
       const host = e.target instanceof Element ? e.target.closest(HOST) : null;
       host?.querySelectorAll("svg.ico").forEach((svg) => {
         window.clearTimeout(timers.get(svg));
         svg.removeAttribute("data-pressed");
+        svg.removeAttribute("data-settled");
         // Force a style flush so a quick second click restarts the animation.
         void svg.getBoundingClientRect();
         svg.setAttribute("data-pressed", "");
-        timers.set(svg, window.setTimeout(() => svg.removeAttribute("data-pressed"), PRESS_MS));
+        timers.set(
+          svg,
+          window.setTimeout(() => {
+            svg.setAttribute("data-settled", "");
+            svg.removeAttribute("data-pressed");
+          }, PRESS_MS),
+        );
       });
     };
     document.addEventListener("click", press, true);
-    return () => document.removeEventListener("click", press, true);
+    document.addEventListener("pointerleave", release, true);
+    document.addEventListener("pointerenter", release, true);
+    return () => {
+      document.removeEventListener("click", press, true);
+      document.removeEventListener("pointerleave", release, true);
+      document.removeEventListener("pointerenter", release, true);
+    };
   }, []);
   return null;
 }

@@ -326,14 +326,32 @@ select:active,
   :is(a, button, summary, [data-icon-host]):hover .ico[data-fx="lift"] .fx-b { animation: fx-lift var(--fx-d) var(--ease-out) 70ms; }
 }
 
-/* Press: the whole glyph squashes and springs back while its static strokes redraw; the parts
-   that tell the hover story keep telling it (a click always happens under a hovering pointer) */
+/* Press: the whole glyph squashes and springs back while every stroke redraws */
 .ico[data-pressed] {
   animation: ico-press 380ms var(--ease-out);
 }
 .ico[data-pressed] :is(path, circle) {
   stroke-dasharray: 1;
   animation: ico-redraw 460ms var(--ease-out) both;
+}
+/* A click always happens under a hovering pointer, and the hover-story rules are more specific:
+   force the redraw on the story parts too (name only, so reduced motion still clamps duration).
+   Afterwards IconFx stamps data-settled until the pointer leaves, so the story does not replay. */
+.ico[data-pressed] :is(.fx-a, .fx-b, .fx-c) {
+  stroke-dasharray: 1;
+  animation-name: ico-redraw !important;
+  animation-duration: 460ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+}
+.ico[data-settled]:not([data-pressed]) :is(.fx-a, .fx-b, .fx-c) {
+  animation: none !important;
+}
+/* Same layer and later: a layered !important outranks the unlayered reduced-motion clamp */
+@media (prefers-reduced-motion: reduce) {
+  .ico[data-pressed] :is(.fx-a, .fx-b, .fx-c) {
+    animation-duration: 0.01ms !important;
+  }
 }
 
 /* ---------- Tooltip ----------
@@ -419,10 +437,12 @@ select:active,
 .unfold {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows var(--dur-slow) var(--ease-out);
+  /* closing is quicker than opening: the reader already knows what is folding away */
+  transition: grid-template-rows 280ms var(--ease-out);
 }
 .unfold[data-open="true"] {
   grid-template-rows: 1fr;
+  transition-duration: var(--dur-slow);
 }
 .unfold-inner {
   min-height: 0;
