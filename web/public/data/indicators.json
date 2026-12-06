@@ -1356,7 +1356,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "fragile",
   "extra": {
    "mean": 0.007087,
@@ -2260,7 +2260,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991401,
+  "q": 0.991501,
   "grade": "noise",
   "extra": {
    "mean": 0.138922,
@@ -3501,7 +3501,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {
    "mean": 0.005772,
@@ -4441,12 +4441,12 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.098686
+     "value": 0.098684
     },
     {
      "year": 1989,
      "label": "",
-     "value": 0.019379
+     "value": 0.01938
     },
     {
      "year": 1990,
@@ -4461,12 +4461,12 @@
     {
      "year": 1992,
      "label": "",
-     "value": -0.010639
+     "value": -0.010638
     },
     {
      "year": 1993,
      "label": "",
-     "value": 0.028248
+     "value": 0.028249
     },
     {
      "year": 1994,
@@ -4481,12 +4481,12 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": 0.019608
+     "value": 0.019609
     },
     {
      "year": 1997,
      "label": "",
-     "value": -0.031746
+     "value": -0.031745
     },
     {
      "year": 1998,
@@ -4496,17 +4496,17 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": 0.052551
+     "value": 0.05255
     },
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.040133
+     "value": -0.040134
     },
     {
      "year": 2001,
      "label": "Liberty",
-     "value": -0.029996
+     "value": -0.029997
     },
     {
      "year": 2002,
@@ -4521,7 +4521,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.014192
+     "value": 0.014191
     },
     {
      "year": 2005,
@@ -4531,12 +4531,12 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.035432
+     "value": 0.035433
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.025788
+     "value": 0.025787
     },
     {
      "year": 2008,
@@ -4546,7 +4546,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": -0.018039
+     "value": -0.01804
     },
     {
      "year": 2010,
@@ -4556,7 +4556,7 @@
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.004511
+     "value": -0.00451
     },
     {
      "year": 2012,
@@ -4571,7 +4571,7 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.034294
+     "value": 0.034295
     },
     {
      "year": 2015,
@@ -4611,7 +4611,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": 0.002435
+     "value": 0.002434
     },
     {
      "year": 2023,
@@ -4672,7 +4672,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.091464
+     "value": 0.091463
     },
     {
      "year": 1989,
@@ -4687,7 +4687,7 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.006025
+     "value": -0.006024
     },
     {
      "year": 1992,
@@ -4697,7 +4697,7 @@
     {
      "year": 1993,
      "label": "",
-     "value": 0.00565
+     "value": 0.005651
     },
     {
      "year": 1994,
@@ -4707,17 +4707,17 @@
     {
      "year": 1995,
      "label": "",
-     "value": 0.015626
+     "value": 0.015625
     },
     {
      "year": 1996,
      "label": "Carl",
-     "value": 0.047846
+     "value": 0.047847
     },
     {
      "year": 1997,
      "label": "",
-     "value": 0.008064
+     "value": 0.008065
     },
     {
      "year": 1998,
@@ -4727,12 +4727,12 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.043542
+     "value": -0.043541
     },
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.010417
+     "value": -0.010416
     },
     {
      "year": 2001,
@@ -4747,7 +4747,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": -0.013207
+     "value": -0.013208
     },
     {
      "year": 2004,
@@ -4777,7 +4777,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.017853
+     "value": 0.017852
     },
     {
      "year": 2010,
@@ -4797,7 +4797,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": -0.004664
+     "value": -0.004663
     },
     {
      "year": 2014,
@@ -4842,7 +4842,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.071617
+     "value": -0.071618
     },
     {
      "year": 2023,
@@ -4862,7 +4862,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {
    "mean": 0.028999,
@@ -4893,12 +4893,12 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.151708
+     "value": 0.151707
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": -0.007395
+     "value": -0.007396
     },
     {
      "year": 1989,
@@ -4913,7 +4913,7 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.080299
+     "value": -0.0803
     },
     {
      "year": 1992,
@@ -4943,12 +4943,12 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.189323
+     "value": 0.189322
     },
     {
      "year": 1998,
      "label": "",
-     "value": 0.172357
+     "value": 0.172358
     },
     {
      "year": 1999,
@@ -4973,7 +4973,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.058235
+     "value": 0.058234
     },
     {
      "year": 2004,
@@ -5008,7 +5008,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.097793
+     "value": 0.097792
     },
     {
      "year": 2011,
@@ -5023,7 +5023,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.047798
+     "value": 0.047797
     },
     {
      "year": 2014,
@@ -5043,7 +5043,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": -0.041303
+     "value": -0.041304
     },
     {
      "year": 2018,
@@ -5068,7 +5068,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.0706
+     "value": -0.070601
     },
     {
      "year": 2023,
@@ -5088,7 +5088,7 @@
    ]
   },
   "latest": null,
-  "q": 0.885711,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {
    "mean": 0.048891,
@@ -5107,7 +5107,7 @@
   "question_en": "Buy Hormel Foods (Jennie-O) after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "hrl:6m",
   "n": 39,
-  "effect": -0.001684,
+  "effect": -0.001685,
   "effect_label": "超額報酬",
   "p": 0.927707,
   "summary_zh": "感恩節後 6 個月 平均 +5.7% (上漲 72% 的年份), 同年隨機一天買進平均 +5.9% (上漲 65%), GobbleAlpha -0.2%",
@@ -5119,12 +5119,12 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.105248
+     "value": -0.105247
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.212986
+     "value": 0.212987
     },
     {
      "year": 1989,
@@ -5139,7 +5139,7 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.111936
+     "value": -0.111937
     },
     {
      "year": 1992,
@@ -5154,12 +5154,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.010731
+     "value": 0.01073
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.037883
+     "value": 0.037882
     },
     {
      "year": 1996,
@@ -5169,7 +5169,7 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.107403
+     "value": 0.107402
     },
     {
      "year": 1998,
@@ -5184,7 +5184,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": 0.251868
+     "value": 0.251869
     },
     {
      "year": 2001,
@@ -5194,7 +5194,7 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.053193
+     "value": 0.053192
     },
     {
      "year": 2003,
@@ -5204,7 +5204,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.072142
+     "value": 0.072143
     },
     {
      "year": 2005,
@@ -5229,12 +5229,12 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.052143
+     "value": 0.052142
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.178637
+     "value": 0.178636
     },
     {
      "year": 2011,
@@ -5269,7 +5269,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": 0.056472
+     "value": 0.056471
     },
     {
      "year": 2018,
@@ -5279,7 +5279,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": 0.056379
+     "value": 0.056378
     },
     {
      "year": 2020,
@@ -5299,7 +5299,7 @@
     {
      "year": 2023,
      "label": "Liberty",
-     "value": 0.107118
+     "value": 0.107117
     },
     {
      "year": 2024,
@@ -5345,17 +5345,17 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.037994
+     "value": -0.037993
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.613526
+     "value": 0.613528
     },
     {
      "year": 1989,
      "label": "",
-     "value": -0.014644
+     "value": -0.014645
     },
     {
      "year": 1990,
@@ -5365,17 +5365,17 @@
     {
      "year": 1991,
      "label": "",
-     "value": 0.135425
+     "value": 0.135424
     },
     {
      "year": 1992,
      "label": "",
-     "value": -0.023911
+     "value": -0.023912
     },
     {
      "year": 1993,
      "label": "",
-     "value": 0.13331
+     "value": 0.133311
     },
     {
      "year": 1994,
@@ -5385,12 +5385,12 @@
     {
      "year": 1995,
      "label": "",
-     "value": 0.099288
+     "value": 0.099287
     },
     {
      "year": 1996,
      "label": "Carl",
-     "value": 0.213311
+     "value": 0.213312
     },
     {
      "year": 1997,
@@ -5400,7 +5400,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": 0.388801
+     "value": 0.3888
     },
     {
      "year": 1999,
@@ -5420,22 +5420,22 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.19814
+     "value": 0.198141
     },
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.181619
+     "value": 0.181618
     },
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.080783
+     "value": 0.080784
     },
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": 0.175422
+     "value": 0.175421
     },
     {
      "year": 2006,
@@ -5450,22 +5450,22 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.480852
+     "value": 0.480853
     },
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.311976
+     "value": 0.311977
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.175188
+     "value": 0.175187
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.099724
+     "value": 0.099725
     },
     {
      "year": 2012,
@@ -5490,7 +5490,7 @@
     {
      "year": 2016,
      "label": "Tater",
-     "value": -0.006976
+     "value": -0.006975
     },
     {
      "year": 2017,
@@ -5505,7 +5505,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": 0.065201
+     "value": 0.0652
     },
     {
      "year": 2020,
@@ -5581,12 +5581,12 @@
     {
      "year": 1989,
      "label": "",
-     "value": -0.010204
+     "value": -0.010205
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.004167
+     "value": 0.004166
     },
     {
      "year": 1991,
@@ -5596,7 +5596,7 @@
     {
      "year": 1992,
      "label": "",
-     "value": -0.005347
+     "value": -0.005348
     },
     {
      "year": 1993,
@@ -5606,7 +5606,7 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.006383
+     "value": 0.006385
     },
     {
      "year": 1995,
@@ -5621,12 +5621,12 @@
     {
      "year": 1997,
      "label": "",
-     "value": -0.012262
+     "value": -0.012261
     },
     {
      "year": 1998,
      "label": "",
-     "value": -0.007297
+     "value": -0.007298
     },
     {
      "year": 1999,
@@ -5651,7 +5651,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.000732
+     "value": 0.000733
     },
     {
      "year": 2004,
@@ -5661,7 +5661,7 @@
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.00119
+     "value": -0.001191
     },
     {
      "year": 2006,
@@ -5681,7 +5681,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": -0.003258
+     "value": -0.003257
     },
     {
      "year": 2010,
@@ -5706,7 +5706,7 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.024934
+     "value": 0.024933
     },
     {
      "year": 2015,
@@ -5731,7 +5731,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": 0.006833
+     "value": 0.006832
     },
     {
      "year": 2020,
@@ -5741,7 +5741,7 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": -0.022826
+     "value": -0.022825
     },
     {
      "year": 2022,
@@ -5751,7 +5751,7 @@
     {
      "year": 2023,
      "label": "Liberty",
-     "value": 0.00667
+     "value": 0.006669
     },
     {
      "year": 2024,
@@ -5777,7 +5777,7 @@
    "mean": 0.004983,
    "hit": 0.55,
    "baseline_mean": 0.001736,
-   "baseline_hit": 0.501225
+   "baseline_hit": 0.501123
   }
  },
  {
@@ -5802,7 +5802,7 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.091666
+     "value": -0.091667
     },
     {
      "year": 1988,
@@ -5812,22 +5812,22 @@
     {
      "year": 1989,
      "label": "",
-     "value": -0.030928
+     "value": -0.030927
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.020937
+     "value": 0.020936
     },
     {
      "year": 1991,
      "label": "",
-     "value": 0.039735
+     "value": 0.039736
     },
     {
      "year": 1992,
      "label": "",
-     "value": 0.015957
+     "value": 0.015958
     },
     {
      "year": 1993,
@@ -5847,12 +5847,12 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.018727
+     "value": -0.018726
     },
     {
      "year": 1997,
      "label": "",
-     "value": 0.063546
+     "value": 0.063545
     },
     {
      "year": 1998,
@@ -5867,7 +5867,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.048544
+     "value": -0.048543
     },
     {
      "year": 2001,
@@ -5887,7 +5887,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.064415
+     "value": 0.064414
     },
     {
      "year": 2005,
@@ -5897,12 +5897,12 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.072086
+     "value": 0.072087
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.047929
+     "value": 0.04793
     },
     {
      "year": 2008,
@@ -5942,7 +5942,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.085312
+     "value": 0.085311
     },
     {
      "year": 2016,
@@ -5987,7 +5987,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": -0.093511
+     "value": -0.09351
     },
     {
      "year": 2025,
@@ -6003,7 +6003,7 @@
    "mean": 0.010032,
    "hit": 0.615385,
    "baseline_mean": 0.010932,
-   "baseline_hit": 0.547583
+   "baseline_hit": 0.547684
   }
  },
  {
@@ -6033,7 +6033,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": -0.02265
+     "value": -0.022649
     },
     {
      "year": 1989,
@@ -6063,12 +6063,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.105949
+     "value": 0.10595
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.012248
+     "value": 0.012249
     },
     {
      "year": 1996,
@@ -6078,7 +6078,7 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.004689
+     "value": 0.004688
     },
     {
      "year": 1998,
@@ -6098,7 +6098,7 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.095916
+     "value": 0.095915
     },
     {
      "year": 2002,
@@ -6118,7 +6118,7 @@
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.137241
+     "value": -0.137242
     },
     {
      "year": 2006,
@@ -6133,7 +6133,7 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.106537
+     "value": 0.106538
     },
     {
      "year": 2009,
@@ -6153,7 +6153,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.250469
+     "value": 0.250468
     },
     {
      "year": 2013,
@@ -6163,7 +6163,7 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": -0.015931
+     "value": -0.015932
     },
     {
      "year": 2015,
@@ -6173,7 +6173,7 @@
     {
      "year": 2016,
      "label": "Tater",
-     "value": 0.081908
+     "value": 0.081909
     },
     {
      "year": 2017,
@@ -6198,7 +6198,7 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": 0.111361
+     "value": 0.111362
     },
     {
      "year": 2022,
@@ -6259,7 +6259,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.101458
+     "value": 0.101459
     },
     {
      "year": 1989,
@@ -6274,7 +6274,7 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.012176
+     "value": -0.012175
     },
     {
      "year": 1992,
@@ -6284,7 +6284,7 @@
     {
      "year": 1993,
      "label": "",
-     "value": -0.103092
+     "value": -0.103091
     },
     {
      "year": 1994,
@@ -6309,7 +6309,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": -0.011353
+     "value": -0.011352
     },
     {
      "year": 1999,
@@ -6329,12 +6329,12 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": -0.223005
+     "value": -0.223004
     },
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.447132
+     "value": 0.447133
     },
     {
      "year": 2004,
@@ -6349,12 +6349,12 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.41878
+     "value": 0.418779
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.231034
+     "value": 0.231033
     },
     {
      "year": 2008,
@@ -6364,22 +6364,22 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.354623
+     "value": 0.354624
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.1245
+     "value": 0.124499
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.002568
+     "value": 0.002569
     },
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.346357
+     "value": 0.346356
     },
     {
      "year": 2013,
@@ -6389,12 +6389,12 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.018141
+     "value": 0.018142
     },
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.306368
+     "value": 0.306367
     },
     {
      "year": 2016,
@@ -6419,7 +6419,7 @@
     {
      "year": 2020,
      "label": "Corn",
-     "value": 0.241334
+     "value": 0.241333
     },
     {
      "year": 2021,
@@ -6444,12 +6444,12 @@
     {
      "year": 2025,
      "label": "Gobble",
-     "value": 0.159446
+     "value": 0.159445
     }
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {
    "mean": 0.114741,
@@ -6480,22 +6480,22 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.077148
+     "value": 0.077147
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.504808
+     "value": 0.504809
     },
     {
      "year": 1989,
      "label": "",
-     "value": 0.237504
+     "value": 0.237505
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.276281
+     "value": 0.27628
     },
     {
      "year": 1991,
@@ -6510,12 +6510,12 @@
     {
      "year": 1993,
      "label": "",
-     "value": -0.055369
+     "value": -0.055368
     },
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.008875
+     "value": 0.008874
     },
     {
      "year": 1995,
@@ -6525,12 +6525,12 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.155906
+     "value": -0.155905
     },
     {
      "year": 1997,
      "label": "",
-     "value": 0.232206
+     "value": 0.232205
     },
     {
      "year": 1998,
@@ -6540,12 +6540,12 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.224706
+     "value": -0.224707
     },
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.112131
+     "value": -0.11213
     },
     {
      "year": 2001,
@@ -6560,7 +6560,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.21658
+     "value": 0.216581
     },
     {
      "year": 2004,
@@ -6585,7 +6585,7 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.789047
+     "value": 0.789048
     },
     {
      "year": 2009,
@@ -6595,17 +6595,17 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.183215
+     "value": 0.183214
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.000681
+     "value": -0.00068
     },
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.676558
+     "value": 0.676556
     },
     {
      "year": 2013,
@@ -6615,12 +6615,12 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.193396
+     "value": 0.193397
     },
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.188025
+     "value": 0.188024
     },
     {
      "year": 2016,
@@ -6635,7 +6635,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": 0.535891
+     "value": 0.53589
     },
     {
      "year": 2019,
@@ -6645,7 +6645,7 @@
     {
      "year": 2020,
      "label": "Corn",
-     "value": 0.312877
+     "value": 0.312876
     },
     {
      "year": 2021,
@@ -7163,7 +7163,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "fragile",
   "extra": {
    "mean": 0.063013,
@@ -7932,7 +7932,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.70575,
   "grade": "noise",
   "extra": {
    "mean": -0.017056,
@@ -8158,7 +8158,7 @@
    ]
   },
   "latest": null,
-  "q": 0.991401,
+  "q": 0.991501,
   "grade": "noise",
   "extra": {
    "mean": 0.025556,
@@ -8629,14 +8629,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "btc:tw",
   "n": 13,
-  "effect": 0.010202,
+  "effect": 0.010262,
   "effect_label": "超額報酬",
-  "p": 0.523548,
+  "p": 0.515948,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +1.4% (up in 69% of years); a random start in the same year averaged +0.4% (up in 54%); GobbleAlpha +1.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.00404,
+   "baseline": 0.00398,
    "points": [
     {
      "year": 2014,
@@ -8711,8 +8711,8 @@
   "extra": {
    "mean": 0.014242,
    "hit": 0.692308,
-   "baseline_mean": 0.00404,
-   "baseline_hit": 0.539013
+   "baseline_mean": 0.00398,
+   "baseline_hit": 0.538893
   }
  },
  {
@@ -8725,14 +8725,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "btc:1m",
   "n": 12,
-  "effect": 0.060232,
+  "effect": 0.060226,
   "effect_label": "超額報酬",
-  "p": 0.306369,
+  "p": 0.305769,
   "summary_zh": "感恩節後 1 個月 平均 +11.3% (上漲 50% 的年份), 同年隨機一天買進平均 +5.3% (上漲 57%), GobbleAlpha +6.0%",
   "summary_en": "After Thanksgiving, 1 month averaged +11.3% (up in 50% of years); a random start in the same year averaged +5.3% (up in 57%); GobbleAlpha +6.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.053041,
+   "baseline": 0.053048,
    "points": [
     {
      "year": 2014,
@@ -8802,7 +8802,7 @@
   "extra": {
    "mean": 0.113274,
    "hit": 0.5,
-   "baseline_mean": 0.053041,
+   "baseline_mean": 0.053048,
    "baseline_hit": 0.567168
   }
  },
@@ -8816,14 +8816,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "btc:3m",
   "n": 12,
-  "effect": 0.02572,
+  "effect": 0.025698,
   "effect_label": "超額報酬",
   "p": 0.781922,
   "summary_zh": "感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%",
   "summary_en": "After Thanksgiving, 3 months averaged +21.4% (up in 58% of years); a random start in the same year averaged +18.8% (up in 59%); GobbleAlpha +2.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.187836,
+   "baseline": 0.187858,
    "points": [
     {
      "year": 2014,
@@ -8893,7 +8893,7 @@
   "extra": {
    "mean": 0.213556,
    "hit": 0.583333,
-   "baseline_mean": 0.187836,
+   "baseline_mean": 0.187858,
    "baseline_hit": 0.590689
   }
  },
@@ -8907,14 +8907,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "btc:6m",
   "n": 12,
-  "effect": -0.047387,
+  "effect": -0.047412,
   "effect_label": "超額報酬",
   "p": 0.879512,
   "summary_zh": "感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%",
   "summary_en": "After Thanksgiving, 6 months averaged +42.5% (up in 67% of years); a random start in the same year averaged +47.2% (up in 65%); GobbleAlpha -4.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.472304,
+   "baseline": 0.47233,
    "points": [
     {
      "year": 2014,
@@ -8984,7 +8984,7 @@
   "extra": {
    "mean": 0.424917,
    "hit": 0.666667,
-   "baseline_mean": 0.472304,
+   "baseline_mean": 0.47233,
    "baseline_hit": 0.650097
   }
  },
@@ -8998,14 +8998,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "btc:12m",
   "n": 12,
-  "effect": 0.061106,
+  "effect": 0.061567,
   "effect_label": "超額報酬",
-  "p": 0.758524,
-  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.9% (上漲 71%), GobbleAlpha +6.1%",
-  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +129.9% (up in 71%); GobbleAlpha +6.1%",
+  "p": 0.759924,
+  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.9% (上漲 71%), GobbleAlpha +6.2%",
+  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +129.9% (up in 71%); GobbleAlpha +6.2%",
   "chart": {
    "type": "bars",
-   "baseline": 1.299276,
+   "baseline": 1.298815,
    "points": [
     {
      "year": 2014,
@@ -9075,8 +9075,8 @@
   "extra": {
    "mean": 1.360382,
    "hit": 0.583333,
-   "baseline_mean": 1.299276,
-   "baseline_hit": 0.708882
+   "baseline_mean": 1.298815,
+   "baseline_hit": 0.708709
   }
  },
  {
@@ -9091,7 +9091,7 @@
   "n": 25,
   "effect": 0.148842,
   "effect_label": "Spearman rho",
-  "p": 0.477252,
+  "p": 0.483652,
   "summary_zh": "體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 3 months: rho = +0.15 (n=25)",
   "chart": {
@@ -9275,7 +9275,7 @@
   "n": 25,
   "effect": 0.098065,
   "effect_label": "Spearman rho",
-  "p": 0.645535,
+  "p": 0.642936,
   "summary_zh": "體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 6 months: rho = +0.10 (n=25)",
   "chart": {
@@ -9459,7 +9459,7 @@
   "n": 31,
   "effect": -0.006544,
   "effect_label": "平均報酬差",
-  "p": 0.79692,
+  "p": 0.79802,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%",
   "summary_en": "Food name (15 years): S&P 500 over the next 3 months averaged +1.5%, up in 67%; Other name (16 years) averaged +2.2%, up in 56%; difference -0.7%",
   "chart": {
@@ -9663,7 +9663,7 @@
   "n": 31,
   "effect": -0.020703,
   "effect_label": "平均報酬差",
-  "p": 0.484152,
+  "p": 0.483452,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%",
   "summary_en": "Food name (15 years): S&P 500 over the next 6 months averaged +3.8%, up in 73%; Other name (16 years) averaged +5.9%, up in 69%; difference -2.1%",
   "chart": {
@@ -9867,7 +9867,7 @@
   "n": 31,
   "effect": 0.010818,
   "effect_label": "平均報酬差",
-  "p": 0.727227,
+  "p": 0.729627,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 3 months averaged +2.7%, up in 43%; Other name (24 years) averaged +1.6%, up in 67%; difference +1.1%",
   "chart": {
@@ -10071,7 +10071,7 @@
   "n": 31,
   "effect": -0.016317,
   "effect_label": "平均報酬差",
-  "p": 0.642936,
+  "p": 0.642536,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 6 months averaged +3.6%, up in 57%; Other name (24 years) averaged +5.2%, up in 75%; difference -1.6%",
   "chart": {
@@ -10275,7 +10275,7 @@
   "n": 37,
   "effect": 0.048203,
   "effect_label": "平均報酬差",
-  "p": 0.092591,
+  "p": 0.090291,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 3 months averaged +6.2%, up in 88%; Named (29 years) averaged +1.4%, up in 59%; difference +4.8%",
   "chart": {
@@ -10493,7 +10493,7 @@
    "group_mean": 0.013927,
    "overall_mean": 0.027324
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {}
  },
@@ -10509,7 +10509,7 @@
   "n": 37,
   "effect": 0.050757,
   "effect_label": "平均報酬差",
-  "p": 0.10259,
+  "p": 0.105089,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 6 months averaged +9.5%, up in 88%; Named (29 years) averaged +4.4%, up in 69%; difference +5.1%",
   "chart": {
@@ -10727,7 +10727,7 @@
    "group_mean": 0.04425,
    "overall_mean": 0.058186
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "noise",
   "extra": {}
  },
@@ -10743,7 +10743,7 @@
   "n": 31,
   "effect": 0.033667,
   "effect_label": "Spearman rho",
-  "p": 0.858314,
+  "p": 0.855214,
   "summary_zh": "字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 3 months: rho = +0.03 (n=31)",
   "chart": {
@@ -10963,7 +10963,7 @@
   "n": 31,
   "effect": -0.211294,
   "effect_label": "Spearman rho",
-  "p": 0.248075,
+  "p": 0.245775,
   "summary_zh": "字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 6 months: rho = -0.21 (n=31)",
   "chart": {
@@ -11167,7 +11167,7 @@
    "percentile": 0.83871,
    "rho": -0.211294
   },
-  "q": 0.912562,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {}
  },
@@ -11183,7 +11183,7 @@
   "n": 25,
   "effect": 0.010409,
   "effect_label": "平均報酬差",
-  "p": 0.732727,
+  "p": 0.733027,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 3 months averaged +1.8%, up in 60%; Other pair (10 years) averaged +0.8%, up in 60%; difference +1.0%",
   "chart": {
@@ -11357,7 +11357,7 @@
   "n": 25,
   "effect": -0.014502,
   "effect_label": "平均報酬差",
-  "p": 0.662934,
+  "p": 0.655234,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 6 months averaged +3.5%, up in 73%; Other pair (10 years) averaged +5.0%, up in 70%; difference -1.5%",
   "chart": {
@@ -11531,7 +11531,7 @@
   "n": 28,
   "effect": 0.033043,
   "effect_label": "平均報酬差",
-  "p": 0.272473,
+  "p": 0.266973,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 3 months averaged +5.1%, up in 86%; Other states (21 years) averaged +1.8%, up in 62%; difference +3.3%",
   "chart": {
@@ -11704,7 +11704,7 @@
    "group_mean": 0.017717,
    "overall_mean": 0.027324
   },
-  "q": 0.967748,
+  "q": 0.948216,
   "grade": "noise",
   "extra": {}
  },
@@ -11720,7 +11720,7 @@
   "n": 28,
   "effect": -0.005543,
   "effect_label": "平均報酬差",
-  "p": 0.886711,
+  "p": 0.886911,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 6 months averaged +5.3%, up in 57%; Other states (21 years) averaged +5.9%, up in 76%; difference -0.6%",
   "chart": {
@@ -11909,7 +11909,7 @@
   "n": 38,
   "effect": 0.000287,
   "effect_label": "平均報酬差",
-  "p": 0.991401,
+  "p": 0.991501,
   "summary_zh": "大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%",
   "summary_en": "University (9 years): S&P 500 over the next 3 months averaged +2.6%, up in 67%; Not university (29 years) averaged +2.6%, up in 66%; difference +0.0%",
   "chart": {
@@ -12132,7 +12132,7 @@
    "group_mean": 0.026119,
    "overall_mean": 0.027324
   },
-  "q": 0.991401,
+  "q": 0.991501,
   "grade": "noise",
   "extra": {}
  },
@@ -12148,7 +12148,7 @@
   "n": 38,
   "effect": -0.002471,
   "effect_label": "平均報酬差",
-  "p": 0.936206,
+  "p": 0.931107,
   "summary_zh": "大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%",
   "summary_en": "University (9 years): S&P 500 over the next 6 months averaged +5.3%, up in 78%; Not university (29 years) averaged +5.5%, up in 72%; difference -0.2%",
   "chart": {
@@ -12387,7 +12387,7 @@
   "n": 37,
   "effect": -0.305891,
   "effect_label": "Spearman rho",
-  "p": 0.062494,
+  "p": 0.066193,
   "summary_zh": "笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 3 months: rho = -0.31 (n=37)",
   "chart": {
@@ -12622,7 +12622,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {}
  },
@@ -12638,7 +12638,7 @@
   "n": 37,
   "effect": -0.266986,
   "effect_label": "Spearman rho",
-  "p": 0.109989,
+  "p": 0.106489,
   "summary_zh": "笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -12873,7 +12873,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "noise",
   "extra": {}
  },
@@ -12889,7 +12889,7 @@
   "n": 37,
   "effect": -0.066856,
   "effect_label": "Spearman rho",
-  "p": 0.691231,
+  "p": 0.69803,
   "summary_zh": "演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 3 months: rho = -0.07 (n=37)",
   "chart": {
@@ -13140,7 +13140,7 @@
   "n": 37,
   "effect": -0.118065,
   "effect_label": "Spearman rho",
-  "p": 0.477952,
+  "p": 0.491051,
   "summary_zh": "演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 6 months: rho = -0.12 (n=37)",
   "chart": {
@@ -13391,7 +13391,7 @@
   "n": 37,
   "effect": -0.353485,
   "effect_label": "Spearman rho",
-  "p": 0.033297,
+  "p": 0.030797,
   "summary_zh": "每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 3 months: rho = -0.35 (n=37)",
   "chart": {
@@ -13626,7 +13626,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "fragile",
   "extra": {}
  },
@@ -13642,7 +13642,7 @@
   "n": 37,
   "effect": -0.270033,
   "effect_label": "Spearman rho",
-  "p": 0.106689,
+  "p": 0.108189,
   "summary_zh": "每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -13877,7 +13877,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "noise",
   "extra": {}
  },
@@ -13893,7 +13893,7 @@
   "n": 37,
   "effect": -0.039778,
   "effect_label": "平均報酬差",
-  "p": 0.120188,
+  "p": 0.118888,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 3 months averaged -0.4%, up in 36%; Silent (26 years) averaged +3.6%, up in 77%; difference -4.0%",
   "chart": {
@@ -14105,7 +14105,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.70575,
   "grade": "noise",
   "extra": {}
  },
@@ -14121,7 +14121,7 @@
   "n": 37,
   "effect": -0.04743,
   "effect_label": "平均報酬差",
-  "p": 0.089291,
+  "p": 0.091891,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 6 months averaged +2.2%, up in 55%; Silent (26 years) averaged +6.9%, up in 81%; difference -4.7%",
   "chart": {
@@ -14333,7 +14333,7 @@
    ]
   },
   "latest": null,
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {}
  },
@@ -14349,7 +14349,7 @@
   "n": 37,
   "effect": -0.045678,
   "effect_label": "Spearman rho",
-  "p": 0.79562,
+  "p": 0.789121,
   "summary_zh": "turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 3 months: rho = -0.05 (n=37)",
   "chart": {
@@ -14600,7 +14600,7 @@
   "n": 37,
   "effect": -0.091117,
   "effect_label": "Spearman rho",
-  "p": 0.591341,
+  "p": 0.59844,
   "summary_zh": "turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 6 months: rho = -0.09 (n=37)",
   "chart": {
@@ -14851,7 +14851,7 @@
   "n": 37,
   "effect": -0.088868,
   "effect_label": "Spearman rho",
-  "p": 0.59764,
+  "p": 0.59784,
   "summary_zh": "提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 3 months: rho = -0.09 (n=37)",
   "chart": {
@@ -15107,7 +15107,7 @@
   "n": 37,
   "effect": -0.141455,
   "effect_label": "Spearman rho",
-  "p": 0.409059,
+  "p": 0.40386,
   "summary_zh": "提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 6 months: rho = -0.14 (n=37)",
   "chart": {
@@ -15607,7 +15607,7 @@
   "n": 39,
   "effect": -0.003982,
   "effect_label": "平均報酬差",
-  "p": 0.872013,
+  "p": 0.884712,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%",
   "summary_en": "Republican (19 years): S&P 500 over the next 6 months averaged +5.6%, up in 79%; Democratic (20 years) averaged +6.0%, up in 70%; difference -0.4%",
   "chart": {
@@ -15851,7 +15851,7 @@
   "n": 39,
   "effect": -0.032182,
   "effect_label": "平均報酬差",
-  "p": 0.214679,
+  "p": 0.208479,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 3 months averaged +0.3%, up in 60%; Other years (29 years) averaged +3.6%, up in 69%; difference -3.2%",
   "chart": {
@@ -16079,7 +16079,7 @@
    "group_mean": 0.035576,
    "overall_mean": 0.027324
   },
-  "q": 0.885711,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {}
  },
@@ -16095,7 +16095,7 @@
   "n": 39,
   "effect": -0.057265,
   "effect_label": "平均報酬差",
-  "p": 0.046195,
+  "p": 0.049395,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 6 months averaged +1.6%, up in 50%; Other years (29 years) averaged +7.3%, up in 83%; difference -5.7%",
   "chart": {
@@ -16323,7 +16323,7 @@
    "group_mean": 0.07287,
    "overall_mean": 0.058186
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "fragile",
   "extra": {}
  },
@@ -16339,7 +16339,7 @@
   "n": 39,
   "effect": 0.016523,
   "effect_label": "平均報酬差",
-  "p": 0.553245,
+  "p": 0.547645,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 3 months averaged +4.0%, up in 78%; Other years (30 years) averaged +2.4%, up in 63%; difference +1.7%",
   "chart": {
@@ -16583,7 +16583,7 @@
   "n": 39,
   "effect": 0.038257,
   "effect_label": "平均報酬差",
-  "p": 0.208879,
+  "p": 0.215778,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 6 months averaged +8.8%, up in 100%; Other years (30 years) averaged +4.9%, up in 67%; difference +3.8%",
   "chart": {
@@ -16811,7 +16811,7 @@
    "group_mean": 0.087615,
    "overall_mean": 0.058186
   },
-  "q": 0.885711,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {}
  },
@@ -16827,7 +16827,7 @@
   "n": 39,
   "effect": 0.022963,
   "effect_label": "平均報酬差",
-  "p": 0.381462,
+  "p": 0.381362,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 3 months averaged +4.4%, up in 60%; Other years (29 years) averaged +2.1%, up in 69%; difference +2.3%",
   "chart": {
@@ -17071,7 +17071,7 @@
   "n": 39,
   "effect": -0.003806,
   "effect_label": "平均報酬差",
-  "p": 0.893011,
+  "p": 0.89911,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 6 months averaged +5.5%, up in 70%; Other years (29 years) averaged +5.9%, up in 76%; difference -0.4%",
   "chart": {
@@ -17315,7 +17315,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.815418,
+  "p": 0.813219,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Other years (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -17559,7 +17559,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.386061,
+  "p": 0.380062,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Other years (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -17803,7 +17803,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.810719,
+  "p": 0.808419,
   "summary_zh": "大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Election year (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Others (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -18047,7 +18047,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.387061,
+  "p": 0.391161,
   "summary_zh": "大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Election year (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Others (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -18291,7 +18291,7 @@
   "n": 39,
   "effect": -0.03413,
   "effect_label": "平均報酬差",
-  "p": 0.138686,
+  "p": 0.130187,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 3 months averaged +1.2%, up in 64%; Nov 22-24 (17 years) averaged +4.7%, up in 71%; difference -3.4%",
   "chart": {
@@ -18519,7 +18519,7 @@
    "group_mean": 0.012447,
    "overall_mean": 0.027324
   },
-  "q": 0.751825,
+  "q": 0.70575,
   "grade": "noise",
   "extra": {}
  },
@@ -18535,7 +18535,7 @@
   "n": 39,
   "effect": -0.048829,
   "effect_label": "平均報酬差",
-  "p": 0.052295,
+  "p": 0.055194,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 6 months averaged +3.7%, up in 73%; Nov 22-24 (17 years) averaged +8.6%, up in 76%; difference -4.9%",
   "chart": {
@@ -18763,7 +18763,7 @@
    "group_mean": 0.036902,
    "overall_mean": 0.058186
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {}
  },
@@ -18779,7 +18779,7 @@
   "n": 39,
   "effect": -0.016194,
   "effect_label": "Spearman rho",
-  "p": 0.921908,
+  "p": 0.925507,
   "summary_zh": "晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 3 months: rho = -0.02 (n=39)",
   "chart": {
@@ -19047,7 +19047,7 @@
   "n": 39,
   "effect": 0.031984,
   "effect_label": "Spearman rho",
-  "p": 0.843516,
+  "p": 0.847815,
   "summary_zh": "晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 6 months: rho = +0.03 (n=39)",
   "chart": {
@@ -19315,7 +19315,7 @@
   "n": 38,
   "effect": -0.025933,
   "effect_label": "Spearman rho",
-  "p": 0.879212,
+  "p": 0.876812,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 3 months: rho = -0.03 (n=38)",
   "chart": {
@@ -19572,7 +19572,7 @@
   "n": 38,
   "effect": 0.055258,
   "effect_label": "Spearman rho",
-  "p": 0.743926,
+  "p": 0.740426,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 6 months: rho = +0.06 (n=38)",
   "chart": {
@@ -19829,7 +19829,7 @@
   "n": 39,
   "effect": -0.080364,
   "effect_label": "Spearman rho",
-  "p": 0.622038,
+  "p": 0.621838,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.08 (n=39)",
   "chart": {
@@ -20097,7 +20097,7 @@
   "n": 39,
   "effect": 0.043117,
   "effect_label": "Spearman rho",
-  "p": 0.789921,
+  "p": 0.79892,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.04 (n=39)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 6 months: rho = +0.04 (n=39)",
   "chart": {
@@ -20365,7 +20365,7 @@
   "n": 38,
   "effect": -0.074078,
   "effect_label": "Spearman rho",
-  "p": 0.665933,
+  "p": 0.663734,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20627,7 +20627,7 @@
   "n": 38,
   "effect": -0.073859,
   "effect_label": "Spearman rho",
-  "p": 0.649235,
+  "p": 0.659634,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 6 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20889,7 +20889,7 @@
   "n": 39,
   "effect": -0.299798,
   "effect_label": "Spearman rho",
-  "p": 0.062594,
+  "p": 0.061794,
   "summary_zh": "P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 3 months: rho = -0.30 (n=39)",
   "chart": {
@@ -21141,7 +21141,7 @@
    "percentile": 0.974359,
    "rho": -0.299798
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "weak",
   "extra": {}
  },
@@ -21157,7 +21157,7 @@
   "n": 39,
   "effect": -0.265385,
   "effect_label": "Spearman rho",
-  "p": 0.10159,
+  "p": 0.10179,
   "summary_zh": "P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 6 months: rho = -0.27 (n=39)",
   "chart": {
@@ -21409,7 +21409,7 @@
    "percentile": 0.974359,
    "rho": -0.265385
   },
-  "q": 0.706052,
+  "q": 0.696468,
   "grade": "noise",
   "extra": {}
  },
@@ -21425,7 +21425,7 @@
   "n": 36,
   "effect": -0.091634,
   "effect_label": "Spearman rho",
-  "p": 0.591541,
+  "p": 0.589241,
   "summary_zh": "VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 3 months: rho = -0.09 (n=36)",
   "chart": {
@@ -21675,7 +21675,7 @@
   "n": 36,
   "effect": 0.010039,
   "effect_label": "Spearman rho",
-  "p": 0.951605,
+  "p": 0.956604,
   "summary_zh": "VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 6 months: rho = +0.01 (n=36)",
   "chart": {
@@ -21925,7 +21925,7 @@
   "n": 39,
   "effect": -0.010881,
   "effect_label": "平均報酬差",
-  "p": 0.777322,
+  "p": 0.780722,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 3 months averaged +1.8%, up in 50%; Normal (35 years) averaged +2.8%, up in 69%; difference -1.1%",
   "chart": {
@@ -22169,7 +22169,7 @@
   "n": 39,
   "effect": 0.003127,
   "effect_label": "平均報酬差",
-  "p": 0.942506,
+  "p": 0.940806,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 6 months averaged +6.1%, up in 75%; Normal (35 years) averaged +5.8%, up in 74%; difference +0.3%",
   "chart": {
@@ -22413,7 +22413,7 @@
   "n": 39,
   "effect": 0.192944,
   "effect_label": "Spearman rho",
-  "p": 0.236076,
+  "p": 0.234777,
   "summary_zh": "殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 3 months: rho = +0.19 (n=39)",
   "chart": {
@@ -22665,7 +22665,7 @@
    "percentile": 0.641026,
    "rho": 0.192944
   },
-  "q": 0.900588,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {}
  },
@@ -22681,7 +22681,7 @@
   "n": 39,
   "effect": 0.195374,
   "effect_label": "Spearman rho",
-  "p": 0.223178,
+  "p": 0.238376,
   "summary_zh": "殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 6 months: rho = +0.20 (n=39)",
   "chart": {
@@ -22933,7 +22933,7 @@
    "percentile": 0.641026,
    "rho": 0.195374
   },
-  "q": 0.885711,
+  "q": 0.904102,
   "grade": "noise",
   "extra": {}
  },
@@ -23184,7 +23184,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 2.916667,
@@ -23203,7 +23203,7 @@
   "n": 37,
   "effect": 0.619962,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0001,
+  "p": 0.0003,
   "summary_zh": "演講字數與年份 rho = +0.62; 1989-2000 平均 762 → 2014-2025 平均 1.16e+03",
   "summary_en": "Words vs year rho = +0.62; 1989-2000 mean 762 → 2014-2025 mean 1.16e+03",
   "chart": {
@@ -23438,7 +23438,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0008,
   "grade": "significant",
   "extra": {
    "early_mean": 761.666667,
@@ -23457,7 +23457,7 @@
   "n": 37,
   "effect": 0.512091,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0014,
+  "p": 0.0016,
   "summary_zh": "每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37",
   "summary_en": "Laughs per 100 words vs year rho = +0.51; 1989-2000 mean 0.517 → 2014-2025 mean 1.37",
   "chart": {
@@ -23692,7 +23692,7 @@
    ]
   },
   "latest": null,
-  "q": 0.0028,
+  "q": 0.0032,
   "grade": "significant",
   "extra": {
    "early_mean": 0.517024,
@@ -23711,7 +23711,7 @@
   "n": 26,
   "effect": -0.243724,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.233277,
+  "p": 0.233977,
   "summary_zh": "體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7",
   "summary_en": "Weight (lb) vs year rho = -0.24; 1994-2002 mean 48.5 → 2018-2026 mean 43.7",
   "chart": {
@@ -23880,7 +23880,7 @@
    ]
   },
   "latest": null,
-  "q": 0.266602,
+  "q": 0.267402,
   "grade": "noise",
   "extra": {
    "early_mean": 48.5,
@@ -23899,7 +23899,7 @@
   "n": 38,
   "effect": 0.080948,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.626637,
+  "p": 0.630237,
   "summary_zh": "提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42",
   "summary_en": "Days early vs year rho = +0.08; 1989-2000 mean 2.33 → 2015-2026 mean 2.42",
   "chart": {
@@ -24140,7 +24140,7 @@
    ]
   },
   "latest": null,
-  "q": 0.626637,
+  "q": 0.630237,
   "grade": "noise",
   "extra": {
    "early_mean": 2.333333,
@@ -24159,7 +24159,7 @@
   "n": 32,
   "effect": 0.444247,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.014299,
+  "p": 0.012199,
   "summary_zh": "食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7",
   "summary_en": "Food name vs year rho = +0.44; 1987-2004 mean 0.1 → 2017-2026 mean 0.7",
   "chart": {
@@ -24364,7 +24364,7 @@
    ]
   },
   "latest": null,
-  "q": 0.022878,
+  "q": 0.019518,
   "grade": "significant",
   "extra": {
    "early_mean": 0.1,
@@ -24630,7 +24630,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 0.0,
@@ -24649,7 +24649,7 @@
   "n": 37,
   "effect": 0.230893,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.160984,
+  "p": 0.173383,
   "summary_zh": "turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2",
   "summary_en": "Mentions of turkey vs year rho = +0.23; 1989-2000 mean 9.75 → 2014-2025 mean 11.2",
   "chart": {
@@ -24884,7 +24884,7 @@
    ]
   },
   "latest": null,
-  "q": 0.214645,
+  "q": 0.231177,
   "grade": "noise",
   "extra": {
    "early_mean": 9.75,
