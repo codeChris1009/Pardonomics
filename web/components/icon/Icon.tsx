@@ -373,6 +373,11 @@ export const ICON_FX: Record<IconName, Fx> = Object.fromEntries(
  * Pass `title` only for a standalone meaningful icon with no text next to it.
  * Pass `tip` to give an icon that is not inside a tooltipped control its own hover tooltip.
  */
+/**
+ * `word` is the one word shown to the right of the icon (lib/words.ts), so a glance tells what it
+ * is or does; the control around it lays the two out (inline-flex with a gap). Icons inside a
+ * chart, or beside a heading or link text that already names them, go without one.
+ */
 export function Icon({
   name,
   className = "",
@@ -380,6 +385,7 @@ export function Icon({
   tip,
   tipAlign = "center",
   tipSide = "top",
+  word,
 }: {
   name: IconName;
   className?: string;
@@ -387,6 +393,7 @@ export function Icon({
   tip?: string;
   tipAlign?: TipAlign;
   tipSide?: TipSide;
+  word?: string;
 }) {
   const icon = ICONS[name];
   const svg = (
@@ -403,11 +410,21 @@ export function Icon({
       {icon.body}
     </svg>
   );
-  return tip ? (
-    <Tip label={tip} align={tipAlign} side={tipSide}>
+  const body = word ? (
+    <>
       {svg}
-    </Tip>
+      <span data-icon-word className="whitespace-nowrap">
+        {word}
+      </span>
+    </>
   ) : (
     svg
+  );
+  return tip ? (
+    <Tip label={tip} align={tipAlign} side={tipSide}>
+      {body}
+    </Tip>
+  ) : (
+    body
   );
 }

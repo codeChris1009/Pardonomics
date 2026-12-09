@@ -3,13 +3,14 @@ import { assetName, GRADE_HINT, GRADE_ICON, GRADE_LABEL, HORIZON_LABEL, HORIZONS
 import { type L, type Lang, pick, to } from "@/lib/i18n";
 import type { Indicator, Meta } from "@/lib/schemas";
 import { Icon } from "./icon/Icon";
+import { Tip } from "./icon/Tip";
 
 const T = {
   caption: { zh: "GobbleAlpha 超額報酬, 列為市場, 欄為持有期間", en: "GobbleAlpha excess return, markets by holding period" },
   market: { zh: "市場", en: "Market" },
   grade: { zh: "證據等級", en: "Evidence grade" },
   win: { zh: "藍色 (+) = 感恩節後買進贏過同年隨機一天; 橘色 (-) = 輸; ", en: "Blue (+) = buying after Thanksgiving beat a random day of the same year; orange (-) = it lost; " },
-  marks: { zh: "沒標記代表跟隨機沒差, 有標記的證據等級 (滑過看說明):", en: "no mark means no different from chance; marked grades (hover for details):" },
+  marks: { zh: "沒標記代表跟隨機沒差, 有標記的是證據等級:", en: "no mark means no different from chance; marks are evidence grades:" },
 } satisfies Record<string, L>;
 
 /** Assets x horizons grid of GobbleAlpha (excess vs same-year random start). An HTML table, so
@@ -72,12 +73,13 @@ export function AlphaHeatmap({ indicators, assets, lang }: { indicators: Indicat
       <p className="mt-3 text-xs text-ink-3">
         {T.win[lang]}
         {T.marks[lang]}
-        <span className="ml-1 inline-flex items-center gap-1.5 align-middle">
+        <span className="ml-1 inline-flex flex-wrap items-center gap-x-3 gap-y-1 align-middle">
           {(["significant", "fragile", "weak"] as const).map((g) => (
-            <span key={g} className="inline-flex">
-              <Icon name={GRADE_ICON[g]} className="text-[13px]" tip={`${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`} />
-              <span className="icon-label">{GRADE_LABEL[lang][g]}</span>
-            </span>
+            <Tip key={g} label={`${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`}>
+              <span className="inline-flex items-center gap-1">
+                <Icon name={GRADE_ICON[g]} className="text-[13px]" word={GRADE_LABEL[lang][g]} />
+              </span>
+            </Tip>
           ))}
         </span>
       </p>

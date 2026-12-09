@@ -434,20 +434,10 @@ select:active,
   }
 }
 
-/* An icon control names itself in its tooltip; its text label is visually hidden everywhere and
-   only read by screen readers. */
-.icon-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-/* Touch screens have no hover: a finger on the icon opens its tooltip and it stays briefly after
-   the finger lifts (IconFx sets data-touch-open). Closed bubbles are not rendered at all. */
+/* Every icon outside a chart shows its one word to the right (Icon's `word`); the tooltip adds the
+   longer explanation. Touch screens have no hover: a finger on the icon opens its tooltip and it
+   stays briefly after the finger lifts (IconFx sets data-touch-open). Closed bubbles are not
+   rendered at all. */
 @media (hover: none) {
   .tip-bubble {
     display: none;

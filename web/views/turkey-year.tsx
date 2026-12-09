@@ -8,6 +8,7 @@ import { Card, PageHeader, Signed } from "@/components/ui";
 import { load } from "@/lib/data";
 import { assetName, HORIZON_LABEL, HORIZONS, num, pct, turkeyName } from "@/lib/format";
 import { alternates, type L, type Lang, to } from "@/lib/i18n";
+import { WORD } from "@/lib/words";
 
 export type YearParams = { params: Promise<{ year: string }> };
 
@@ -112,7 +113,7 @@ function Row({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
-const STEP = "press inline-flex min-h-7 min-w-7 items-center justify-center gap-1 rounded-ctl hover:bg-card hover:text-ink";
+const STEP = "press inline-flex min-h-7 items-center justify-center gap-1 whitespace-nowrap rounded-ctl px-1 hover:bg-card hover:text-ink";
 
 export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang }) {
   const years = load("years");
@@ -129,24 +130,21 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
       <nav className="mb-4 flex justify-between text-xs text-ink-3" aria-label={T.nav[lang]}>
         <Tip label={T.almanac[lang]} align="start">
           <Link href={to(lang, "/turkeys")} className={STEP}>
-            <Icon name="book" className="text-base" />
-            <span className="icon-label">{T.almanac[lang]}</span>
+            <Icon name="book" className="text-base" word={WORD.almanac[lang]} />
           </Link>
         </Tip>
         <span className="flex gap-2">
           {prev && (
             <Tip label={`${T.prev[lang]}: ${prev.year}`}>
               <Link href={to(lang, `/turkeys/${prev.year}`)} className={STEP}>
-                <Icon name="arrow-left" className="text-base" />
-                <span className="icon-label">{`${T.prev[lang]}: ${prev.year}`}</span>
+                <Icon name="arrow-left" className="text-base" word={String(prev.year)} />
               </Link>
             </Tip>
           )}
           {next && (
             <Tip label={`${T.next[lang]}: ${next.year}`} align="end">
               <Link href={to(lang, `/turkeys/${next.year}`)} className={STEP}>
-                <Icon name="arrow" className="text-base" />
-                <span className="icon-label">{`${T.next[lang]}: ${next.year}`}</span>
+                <Icon name="arrow" className="text-base" word={String(next.year)} />
               </Link>
             </Tip>
           )}
@@ -163,8 +161,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="turkey" className="shrink-0 text-base text-ink-3" tip={T.turkeyTip[lang]} tipAlign="start" />
             {T.turkey[lang]}
-            <Icon name="turkey" className="text-base text-ink-3" tip={T.turkeyTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.weight[lang]}>{r.pardoned_weight_lb ? `${r.pardoned_weight_lb} lb` : "-"}</Row>
@@ -201,8 +199,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="mic" className="shrink-0 text-base text-ink-3" tip={T.ceremonyTip[lang]} tipAlign="start" />
             {T.ceremony[lang]}
-            <Icon name="mic" className="text-base text-ink-3" tip={T.ceremonyTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.date[lang]}>{r.ceremony_date ?? "-"}</Row>
@@ -219,19 +217,18 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
             <Tip label={`${T.transcript[lang]}: ${r.transcript_url.includes("govinfo.gov") ? "GovInfo" : "American Presidency Project"}`} align="start" className="mt-3">
               <a
                 href={r.transcript_url}
-                className="press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-1.5 text-xs text-brand hover:border-feather"
+                className="press inline-flex min-h-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-2 text-xs text-brand hover:border-feather"
                 rel="noopener"
               >
-                <Icon name="external" className="text-base" />
-                <span className="icon-label">{T.transcript[lang]}</span>
+                <Icon name="external" className="text-base" word={WORD.transcript[lang]} />
               </a>
             </Tip>
           )}
         </Card>
         <Card>
           <h2 className="flex items-center gap-2 text-sm font-semibold">
+            <Icon name="pot" className="shrink-0 text-base text-ink-3" tip={T.tableTip[lang]} tipAlign="start" />
             {T.table[lang]}
-            <Icon name="pot" className="text-base text-ink-3" tip={T.tableTip[lang]} tipAlign="end" />
           </h2>
           <dl className="mt-3 grid grid-cols-2 gap-y-2 text-sm">
             <Row label={T.dinner[lang]}>{r.dinner_usd ? `$${num(r.dinner_usd, 2)}` : "-"}</Row>
@@ -249,8 +246,8 @@ export async function TurkeyYearPage({ params, lang }: YearParams & { lang: Lang
       </div>
       <Card className="mt-4">
         <h2 className="flex items-center gap-2 text-sm font-semibold">
+          <Icon name="alpha" className="shrink-0 text-base text-ink-3" tip={T.marketsTip[lang]} tipAlign="start" />
           {T.markets[lang]}
-          <Icon name="alpha" className="text-base text-ink-3" tip={T.marketsTip[lang]} tipAlign="end" />
         </h2>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[520px] text-sm">

@@ -60,7 +60,7 @@ export const EN = {
     grade: {
       label: "Evidence grade",
       one: "The p-value and q-value translated into four plain-language grades",
-      read: "Significant (q < 0.05) > Likely chance (p < 0.05 but not after correction) > Weak (p 0.05 to 0.10) > Pure chance (p ≥ 0.10)",
+      read: "Significant (q < 0.05) > Fragile (p < 0.05 but not after correction) > Weak (p 0.05 to 0.10) > Chance (p ≥ 0.10)",
       how: "Grades depend only on p and q, not on effect size; significant does not mean useful, the history is only about 40 years long",
     },
     horizon: {
@@ -78,7 +78,7 @@ export const EN = {
     tilt: {
       label: "Tilt (bullish / bearish)",
       one: "How much the historical average return of this year's group differs from the all-years average",
-      read: "Positive counts as bullish, negative as bearish; most factors grade as pure chance, so this reading is for fun only",
+      read: "Positive counts as bullish, negative as bearish; most factors are graded Chance, so this reading is for fun only",
       how: "The group's historical 6-month S&P 500 average return minus the all-years average",
     },
   },

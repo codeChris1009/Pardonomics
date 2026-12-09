@@ -1,10 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { FAMILY_LABEL, GRADE_HINT, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
+import { FAMILY_LABEL, FAMILY_WORD, GRADE_HINT, GRADE_ICON, GRADE_LABEL, GRADE_ORDER } from "@/lib/format";
 import type { L } from "@/lib/i18n";
 import type { Family, Grade, Indicator } from "@/lib/schemas";
 import { FAMILY_ICON, glossary } from "@/lib/glossary";
+import { WORD } from "@/lib/words";
 import { Icon } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
 import { IndicatorCard } from "./IndicatorCard";
@@ -26,7 +27,7 @@ const T = {
 
 const FAMILIES: Family[] = ["turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "gobblealpha", "trend", "spurious"];
 
-/** An icon toggle chip; the tooltip names it, and the label stays for screen readers and touch. */
+/** A toggle chip: an icon and its one word; the tooltip says what it filters. */
 function Chip({
   on,
   onClick,
@@ -46,7 +47,7 @@ function Chip({
         type="button"
         aria-pressed={on}
         onClick={onClick}
-        className={`press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 whitespace-nowrap rounded-ctl border px-1.5 text-xs ${
+        className={`press inline-flex min-h-8 items-center justify-center gap-1.5 whitespace-nowrap rounded-ctl border px-2 text-xs ${
           on ? "border-ink bg-ink text-paper" : "border-line bg-card text-ink-2 hover:border-ink-3"
         }`}
       >
@@ -86,8 +87,7 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
       <div className="sticky top-[57px] z-20 -mx-4 space-y-2 border-b border-line bg-paper/95 px-4 py-3 backdrop-blur">
         <div className="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
           <Chip on={family === null} onClick={() => setFamily(null)} tip={T.all[lang]}>
-            <Icon name="grid" className="text-base" />
-            <span className="icon-label">{T.all[lang]}</span>
+            <Icon name="grid" className="text-base" word={WORD.all[lang]} />
           </Chip>
           {FAMILIES.map((f) => (
             <Chip
@@ -96,12 +96,10 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
               onClick={() => setFamily(family === f ? null : f)}
               tip={`${T.only[lang]}${FAMILY_LABEL[lang][f]}: ${glossary(lang).families[f].one}`}
             >
-              <Icon name={FAMILY_ICON[f]} className="text-base" />
-              <span className="icon-label">{FAMILY_LABEL[lang][f]}</span>
+              <Icon name={FAMILY_ICON[f]} className="text-base" word={FAMILY_WORD[lang][f]} />
             </Chip>
           ))}
         </div>
-        {/* Text controls first and the icon-only grade toggles last, so no text follows an icon */}
         <div className="flex flex-wrap items-center gap-2">
           <label className="flex items-center gap-2 text-xs text-ink-2">
             {T.target[lang]}
@@ -139,8 +137,7 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
                 onClick={() => toggleGrade(g)}
                 tip={`${T.filter[lang]}${GRADE_LABEL[lang][g]}: ${GRADE_HINT[lang][g]}`}
               >
-                <Icon name={GRADE_ICON[g]} className="text-base" />
-                <span className="icon-label">{GRADE_LABEL[lang][g]}</span>
+                <Icon name={GRADE_ICON[g]} className="text-base" word={GRADE_LABEL[lang][g]} />
               </Chip>
             ))}
           </div>

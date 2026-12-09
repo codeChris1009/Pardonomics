@@ -1,18 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { L, Lang } from "@/lib/i18n";
+import type { Lang } from "@/lib/i18n";
 import { THEME_STORAGE_KEY } from "@/lib/theme";
+import { THEME_WORD } from "@/lib/words";
 import { Icon, type IconName } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
 
 export type ThemeChoice = "system" | "light" | "dark";
 
 const NEXT: Record<ThemeChoice, ThemeChoice> = { system: "light", light: "dark", dark: "system" };
-const LABEL: L<Record<ThemeChoice, string>> = {
-  zh: { system: "跟隨系統", light: "淺色", dark: "深色" },
-  en: { system: "system", light: "light", dark: "dark" },
-};
 const ICON: Record<ThemeChoice, IconName> = { system: "monitor", light: "sun", dark: "moon" };
 
 function readChoice(): ThemeChoice {
@@ -43,7 +40,7 @@ export function ThemeToggle({ lang }: { lang: Lang }) {
     else apply();
   };
 
-  const names = LABEL[lang];
+  const names = THEME_WORD[lang];
   const label =
     lang === "zh"
       ? `色彩模式: ${names[choice]}, 點擊切換為${names[NEXT[choice]]}`
@@ -53,10 +50,10 @@ export function ThemeToggle({ lang }: { lang: Lang }) {
       <button
         type="button"
         onClick={cycle}
-        className="grid size-9 place-items-center rounded-ctl border border-line text-ink-2 hover:border-feather hover:text-ink"
+        className="inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-ctl border border-line px-2.5 text-sm text-ink-2 hover:border-feather hover:text-ink"
         aria-label={label}
       >
-        <Icon key={choice} name={ICON[choice]} className="icon-swap text-lg" />
+        <Icon key={choice} name={ICON[choice]} className="icon-swap text-lg" word={names[choice]} />
       </button>
     </Tip>
   );

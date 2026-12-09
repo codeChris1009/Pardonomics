@@ -6,6 +6,7 @@ import { load } from "@/lib/data";
 import { HTML_LANG, type L, type Lang, to } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
+import { WORD } from "@/lib/words";
 import { Icon } from "./icon/Icon";
 import { IconFx } from "./icon/IconFx";
 import { Tip } from "./icon/Tip";
@@ -53,7 +54,7 @@ export const viewport: Viewport = {
   ],
 };
 
-const footLink = "press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl px-1.5 hover:bg-card hover:text-ink";
+const footLink = "press inline-flex min-h-8 items-center justify-center gap-1.5 rounded-ctl px-2 hover:bg-card hover:text-ink";
 
 /** The document for one language: <html lang>, nav, footer and the client-side language. */
 export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) {
@@ -87,20 +88,17 @@ export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) {
                 </span>
                 <Tip label={`${T.method[lang]}: ${T.methodHint[lang]}`}>
                   <Link href={to(lang, "/method")} className={footLink}>
-                    <Icon name="method" className="text-base" />
-                    <span className="icon-label">{T.method[lang]}</span>
+                    <Icon name="method" className="text-base" word={WORD.method[lang]} />
                   </Link>
                 </Tip>
                 <Tip label={`${T.api[lang]}: ${T.apiHint[lang]}`}>
                   <a href={SITE.apiDocs} className={footLink}>
-                    <Icon name="code" className="text-base" />
-                    <span className="icon-label">{T.api[lang]}</span>
+                    <Icon name="code" className="text-base" word={WORD.api[lang]} />
                   </a>
                 </Tip>
                 <Tip label={`${T.repo[lang]}: ${T.repoHint[lang]}`} align="end">
                   <a href={SITE.repo} className={footLink}>
-                    <Icon name="external" className="text-base" />
-                    <span className="icon-label">{T.repo[lang]}</span>
+                    <Icon name="external" className="text-base" word={WORD.github[lang]} />
                   </a>
                 </Tip>
               </div>
