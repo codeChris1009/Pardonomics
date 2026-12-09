@@ -179,7 +179,7 @@ export function HomePage({ lang }: { lang: Lang }) {
       </Section>
 
       <Section icon="trend" title={T.trends[lang]} lead={T.trendsLead[lang]}>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2">
           {significant.map((i) => (
             <IndicatorCard key={i.id} indicator={i} lang={lang} />
           ))}
@@ -196,7 +196,7 @@ export function HomePage({ lang }: { lang: Lang }) {
               : `p < 0.05 on its own is tempting, but ${graded.length} hypotheses were tested at once and these fail after correction: this is what p-hacking looks like`
           }
         >
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2">
             {fragile.map((i) => (
               <IndicatorCard key={i.id} indicator={i} lang={lang} />
             ))}
