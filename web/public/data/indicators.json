@@ -4441,17 +4441,17 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.098684
+     "value": 0.098685
     },
     {
      "year": 1989,
      "label": "",
-     "value": 0.019379
+     "value": 0.01938
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.015874
+     "value": 0.015873
     },
     {
      "year": 1991,
@@ -4461,7 +4461,7 @@
     {
      "year": 1992,
      "label": "",
-     "value": -0.010639
+     "value": -0.010638
     },
     {
      "year": 1993,
@@ -4471,12 +4471,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.005182
+     "value": 0.005181
     },
     {
      "year": 1995,
      "label": "",
-     "value": -0.005209
+     "value": -0.005208
     },
     {
      "year": 1996,
@@ -4491,7 +4491,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": -0.013806
+     "value": -0.013807
     },
     {
      "year": 1999,
@@ -4511,7 +4511,7 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": -0.004455
+     "value": -0.004454
     },
     {
      "year": 2003,
@@ -4536,7 +4536,7 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.025786
+     "value": 0.025787
     },
     {
      "year": 2008,
@@ -4556,7 +4556,7 @@
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.00451
+     "value": -0.004511
     },
     {
      "year": 2012,
@@ -4566,7 +4566,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.001558
+     "value": 0.001557
     },
     {
      "year": 2014,
@@ -4576,7 +4576,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.051738
+     "value": 0.051739
     },
     {
      "year": 2016,
@@ -4586,7 +4586,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": -0.003186
+     "value": -0.003187
     },
     {
      "year": 2018,
@@ -4611,7 +4611,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": 0.002434
+     "value": 0.002435
     },
     {
      "year": 2023,
@@ -4672,7 +4672,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.091463
+     "value": 0.091464
     },
     {
      "year": 1989,
@@ -4682,7 +4682,7 @@
     {
      "year": 1990,
      "label": "",
-     "value": 0.222223
+     "value": 0.222222
     },
     {
      "year": 1991,
@@ -4702,7 +4702,7 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.071428
+     "value": 0.071429
     },
     {
      "year": 1995,
@@ -4727,7 +4727,7 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.043542
+     "value": -0.043541
     },
     {
      "year": 2000,
@@ -4742,12 +4742,12 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.005328
+     "value": 0.005329
     },
     {
      "year": 2003,
      "label": "Stars",
-     "value": -0.013207
+     "value": -0.013208
     },
     {
      "year": 2004,
@@ -4767,7 +4767,7 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.114102
+     "value": 0.114101
     },
     {
      "year": 2008,
@@ -4777,7 +4777,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.017853
+     "value": 0.017852
     },
     {
      "year": 2010,
@@ -4797,7 +4797,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": -0.004663
+     "value": -0.004664
     },
     {
      "year": 2014,
@@ -4817,7 +4817,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": 0.071782
+     "value": 0.071783
     },
     {
      "year": 2018,
@@ -4903,7 +4903,7 @@
     {
      "year": 1989,
      "label": "",
-     "value": -0.104215
+     "value": -0.104216
     },
     {
      "year": 1990,
@@ -4923,7 +4923,7 @@
     {
      "year": 1993,
      "label": "",
-     "value": -0.050948
+     "value": -0.050947
     },
     {
      "year": 1994,
@@ -4978,7 +4978,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.018237
+     "value": 0.018236
     },
     {
      "year": 2005,
@@ -5023,7 +5023,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.047797
+     "value": 0.047798
     },
     {
      "year": 2014,
@@ -5043,7 +5043,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": -0.041304
+     "value": -0.041303
     },
     {
      "year": 2018,
@@ -5119,7 +5119,7 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.105248
+     "value": -0.105247
     },
     {
      "year": 1988,
@@ -5134,7 +5134,7 @@
     {
      "year": 1990,
      "label": "",
-     "value": 0.263901
+     "value": 0.2639
     },
     {
      "year": 1991,
@@ -5154,12 +5154,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.01073
+     "value": 0.010731
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.037883
+     "value": 0.037882
     },
     {
      "year": 1996,
@@ -5169,7 +5169,7 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.107403
+     "value": 0.107402
     },
     {
      "year": 1998,
@@ -5179,12 +5179,12 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.173462
+     "value": -0.173461
     },
     {
      "year": 2000,
      "label": "Jerry",
-     "value": 0.251869
+     "value": 0.251868
     },
     {
      "year": 2001,
@@ -5219,12 +5219,12 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.113155
+     "value": 0.113154
     },
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.318127
+     "value": 0.318128
     },
     {
      "year": 2009,
@@ -5234,7 +5234,7 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.178636
+     "value": 0.178637
     },
     {
      "year": 2011,
@@ -5345,12 +5345,12 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.037993
+     "value": -0.037994
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.613526
+     "value": 0.613527
     },
     {
      "year": 1989,
@@ -5400,7 +5400,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": 0.388801
+     "value": 0.3888
     },
     {
      "year": 1999,
@@ -5415,7 +5415,7 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": -0.072923
+     "value": -0.072924
     },
     {
      "year": 2002,
@@ -5470,7 +5470,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.430762
+     "value": 0.430763
     },
     {
      "year": 2013,
@@ -5490,7 +5490,7 @@
     {
      "year": 2016,
      "label": "Tater",
-     "value": -0.006975
+     "value": -0.006976
     },
     {
      "year": 2017,
@@ -5530,7 +5530,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": -0.241594
+     "value": -0.241593
     },
     {
      "year": 2025,
@@ -5581,7 +5581,7 @@
     {
      "year": 1989,
      "label": "",
-     "value": -0.010205
+     "value": -0.010204
     },
     {
      "year": 1990,
@@ -5626,7 +5626,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": -0.007297
+     "value": -0.007298
     },
     {
      "year": 1999,
@@ -5641,7 +5641,7 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.005132
+     "value": 0.005133
     },
     {
      "year": 2002,
@@ -5666,7 +5666,7 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.007096
+     "value": 0.007097
     },
     {
      "year": 2007,
@@ -5706,7 +5706,7 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.024934
+     "value": 0.024933
     },
     {
      "year": 2015,
@@ -5731,7 +5731,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": 0.006833
+     "value": 0.006832
     },
     {
      "year": 2020,
@@ -5756,7 +5756,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": 0.018717
+     "value": 0.018716
     },
     {
      "year": 2025,
@@ -5777,7 +5777,7 @@
    "mean": 0.004983,
    "hit": 0.55,
    "baseline_mean": 0.001731,
-   "baseline_hit": 0.501276
+   "baseline_hit": 0.501378
   }
  },
  {
@@ -5802,7 +5802,7 @@
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.091666
+     "value": -0.091667
     },
     {
      "year": 1988,
@@ -5822,7 +5822,7 @@
     {
      "year": 1991,
      "label": "",
-     "value": 0.039736
+     "value": 0.039735
     },
     {
      "year": 1992,
@@ -5877,7 +5877,7 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": -0.068219
+     "value": -0.06822
     },
     {
      "year": 2003,
@@ -5887,17 +5887,17 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.064415
+     "value": 0.064414
     },
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": 0.046725
+     "value": 0.046724
     },
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.072087
+     "value": 0.072086
     },
     {
      "year": 2007,
@@ -5912,22 +5912,22 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.004847
+     "value": 0.004846
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.071149
+     "value": 0.07115
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.092995
+     "value": 0.092994
     },
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.033387
+     "value": 0.033388
     },
     {
      "year": 2013,
@@ -5942,7 +5942,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.085311
+     "value": 0.085312
     },
     {
      "year": 2016,
@@ -6058,7 +6058,7 @@
     {
      "year": 1993,
      "label": "",
-     "value": -0.087999
+     "value": -0.088
     },
     {
      "year": 1994,
@@ -6093,7 +6093,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.046855
+     "value": -0.046856
     },
     {
      "year": 2001,
@@ -6113,7 +6113,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.009629
+     "value": 0.009628
     },
     {
      "year": 2005,
@@ -6128,7 +6128,7 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.016505
+     "value": 0.016506
     },
     {
      "year": 2008,
@@ -6153,7 +6153,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.250467
+     "value": 0.250468
     },
     {
      "year": 2013,
@@ -6229,7 +6229,7 @@
    "mean": 0.028215,
    "hit": 0.589744,
    "baseline_mean": 0.030126,
-   "baseline_hit": 0.552875
+   "baseline_hit": 0.552977
   }
  },
  {
@@ -6259,7 +6259,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.101459
+     "value": 0.101458
     },
     {
      "year": 1989,
@@ -6274,12 +6274,12 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.012175
+     "value": -0.012176
     },
     {
      "year": 1992,
      "label": "",
-     "value": -0.009918
+     "value": -0.009917
     },
     {
      "year": 1993,
@@ -6294,7 +6294,7 @@
     {
      "year": 1995,
      "label": "",
-     "value": 0.057595
+     "value": 0.057594
     },
     {
      "year": 1996,
@@ -6309,7 +6309,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": -0.011354
+     "value": -0.011353
     },
     {
      "year": 1999,
@@ -6319,12 +6319,12 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.032576
+     "value": -0.032577
     },
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.190385
+     "value": 0.190386
     },
     {
      "year": 2002,
@@ -6334,7 +6334,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.447134
+     "value": 0.447133
     },
     {
      "year": 2004,
@@ -6344,12 +6344,12 @@
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.013622
+     "value": -0.013623
     },
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.418779
+     "value": 0.41878
     },
     {
      "year": 2007,
@@ -6429,7 +6429,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.217093
+     "value": -0.217094
     },
     {
      "year": 2023,
@@ -6444,7 +6444,7 @@
     {
      "year": 2025,
      "label": "Gobble",
-     "value": 0.159446
+     "value": 0.159445
     }
    ]
   },
@@ -6490,7 +6490,7 @@
     {
      "year": 1989,
      "label": "",
-     "value": 0.237505
+     "value": 0.237504
     },
     {
      "year": 1990,
@@ -6500,12 +6500,12 @@
     {
      "year": 1991,
      "label": "",
-     "value": 0.247542
+     "value": 0.247541
     },
     {
      "year": 1992,
      "label": "",
-     "value": 0.022806
+     "value": 0.022807
     },
     {
      "year": 1993,
@@ -6520,7 +6520,7 @@
     {
      "year": 1995,
      "label": "",
-     "value": 0.424595
+     "value": 0.424594
     },
     {
      "year": 1996,
@@ -6530,12 +6530,12 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.232207
+     "value": 0.232206
     },
     {
      "year": 1998,
      "label": "",
-     "value": -0.232616
+     "value": -0.232615
     },
     {
      "year": 1999,
@@ -6545,7 +6545,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.11213
+     "value": -0.112131
     },
     {
      "year": 2001,
@@ -6590,7 +6590,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.330232
+     "value": 0.330231
     },
     {
      "year": 2010,
@@ -6605,7 +6605,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.676556
+     "value": 0.676557
     },
     {
      "year": 2013,
@@ -6620,7 +6620,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.188024
+     "value": 0.188025
     },
     {
      "year": 2016,
@@ -7343,14 +7343,14 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "gold:12m",
   "n": 26,
-  "effect": -0.01078,
+  "effect": -0.010779,
   "effect_label": "超額報酬",
-  "p": 0.605139,
+  "p": 0.605339,
   "summary_zh": "感恩節後 12 個月 平均 +11.8% (上漲 69% 的年份), 同年隨機一天買進平均 +12.9% (上漲 75%), GobbleAlpha -1.1%",
   "summary_en": "After Thanksgiving, 12 months averaged +11.8% (up in 69% of years); a random start in the same year averaged +12.9% (up in 75%); GobbleAlpha -1.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.128931,
+   "baseline": 0.12893,
    "points": [
     {
      "year": 2000,
@@ -7490,7 +7490,7 @@
   "extra": {
    "mean": 0.11815,
    "hit": 0.692308,
-   "baseline_mean": 0.128931,
+   "baseline_mean": 0.12893,
    "baseline_hit": 0.752444
   }
  },
@@ -8629,14 +8629,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "btc:tw",
   "n": 13,
-  "effect": 0.010107,
+  "effect": 0.010108,
   "effect_label": "超額報酬",
   "p": 0.524148,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +1.4% (up in 69% of years); a random start in the same year averaged +0.4% (up in 54%); GobbleAlpha +1.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.004135,
+   "baseline": 0.004134,
    "points": [
     {
      "year": 2014,
@@ -8711,7 +8711,7 @@
   "extra": {
    "mean": 0.014242,
    "hit": 0.692308,
-   "baseline_mean": 0.004135,
+   "baseline_mean": 0.004134,
    "baseline_hit": 0.539203
   }
  },
@@ -8998,14 +8998,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "btc:12m",
   "n": 12,
-  "effect": 0.061469,
+  "effect": 0.06147,
   "effect_label": "超額報酬",
   "p": 0.761524,
   "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.9% (上漲 71%), GobbleAlpha +6.1%",
   "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +129.9% (up in 71%); GobbleAlpha +6.1%",
   "chart": {
    "type": "bars",
-   "baseline": 1.298913,
+   "baseline": 1.298912,
    "points": [
     {
      "year": 2014,
@@ -9075,7 +9075,7 @@
   "extra": {
    "mean": 1.360382,
    "hit": 0.583333,
-   "baseline_mean": 1.298913,
+   "baseline_mean": 1.298912,
    "baseline_hit": 0.708191
   }
  },
