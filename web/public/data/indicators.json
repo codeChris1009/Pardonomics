@@ -221,7 +221,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.002832,
@@ -447,7 +447,7 @@
    ]
   },
   "latest": null,
-  "q": 0.982908,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.015171,
@@ -673,7 +673,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.027324,
@@ -899,7 +899,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.058186,
@@ -918,14 +918,14 @@
   "question_en": "Buy S&P 500 after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "spx:12m",
   "n": 39,
-  "effect": -0.000808,
+  "effect": -0.001044,
   "effect_label": "超額報酬",
-  "p": 0.965503,
+  "p": 0.961304,
   "summary_zh": "感恩節後 12 個月 平均 +9.8% (上漲 79% 的年份), 同年隨機一天買進平均 +9.9% (上漲 79%), GobbleAlpha -0.1%",
   "summary_en": "After Thanksgiving, 12 months averaged +9.8% (up in 79% of years); a random start in the same year averaged +9.9% (up in 79%); GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.099248,
+   "baseline": 0.099483,
    "points": [
     {
      "year": 1987,
@@ -1125,13 +1125,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.098439,
    "hit": 0.794872,
-   "baseline_mean": 0.099248,
-   "baseline_hit": 0.791497
+   "baseline_mean": 0.099483,
+   "baseline_hit": 0.791518
   }
  },
  {
@@ -1144,14 +1144,14 @@
   "question_en": "Buy Nasdaq Composite after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "nasdaq:tw",
   "n": 40,
-  "effect": 0.006053,
+  "effect": 0.006013,
   "effect_label": "超額報酬",
-  "p": 0.045195,
+  "p": 0.051995,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.7% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 57%), GobbleAlpha +0.6%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.7% (up in 88% of years); a random start in the same year averaged +0.1% (up in 57%); GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001034,
+   "baseline": 0.001074,
    "points": [
     {
      "year": 1987,
@@ -1356,13 +1356,13 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
-  "grade": "fragile",
+  "q": 0.708206,
+  "grade": "weak",
   "extra": {
    "mean": 0.007087,
    "hit": 0.875,
-   "baseline_mean": 0.001034,
-   "baseline_hit": 0.567973
+   "baseline_mean": 0.001074,
+   "baseline_hit": 0.567799
   }
  },
  {
@@ -1375,14 +1375,14 @@
   "question_en": "Buy Nasdaq Composite after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "nasdaq:1m",
   "n": 39,
-  "effect": 0.006179,
+  "effect": 0.006166,
   "effect_label": "超額報酬",
   "p": 0.516548,
   "summary_zh": "感恩節後 1 個月 平均 +1.7% (上漲 72% 的年份), 同年隨機一天買進平均 +1.1% (上漲 63%), GobbleAlpha +0.6%",
   "summary_en": "After Thanksgiving, 1 month averaged +1.7% (up in 72% of years); a random start in the same year averaged +1.1% (up in 63%); GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.010808,
+   "baseline": 0.010822,
    "points": [
     {
      "year": 1987,
@@ -1582,12 +1582,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.016988,
    "hit": 0.717949,
-   "baseline_mean": 0.010808,
+   "baseline_mean": 0.010822,
    "baseline_hit": 0.632404
   }
  },
@@ -1601,14 +1601,14 @@
   "question_en": "Buy Nasdaq Composite after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "nasdaq:3m",
   "n": 39,
-  "effect": 0.011541,
+  "effect": 0.011544,
   "effect_label": "超額報酬",
-  "p": 0.445955,
+  "p": 0.445755,
   "summary_zh": "感恩節後 3 個月 平均 +4.4% (上漲 74% 的年份), 同年隨機一天買進平均 +3.2% (上漲 68%), GobbleAlpha +1.2%",
   "summary_en": "After Thanksgiving, 3 months averaged +4.4% (up in 74% of years); a random start in the same year averaged +3.2% (up in 68%); GobbleAlpha +1.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.032436,
+   "baseline": 0.032433,
    "points": [
     {
      "year": 1987,
@@ -1808,12 +1808,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.043977,
    "hit": 0.74359,
-   "baseline_mean": 0.032436,
+   "baseline_mean": 0.032433,
    "baseline_hit": 0.675453
   }
  },
@@ -1827,14 +1827,14 @@
   "question_en": "Buy Nasdaq Composite after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "nasdaq:6m",
   "n": 39,
-  "effect": 0.00572,
+  "effect": 0.005722,
   "effect_label": "超額報酬",
   "p": 0.762724,
   "summary_zh": "感恩節後 6 個月 平均 +7.1% (上漲 77% 的年份), 同年隨機一天買進平均 +6.6% (上漲 72%), GobbleAlpha +0.6%",
   "summary_en": "After Thanksgiving, 6 months averaged +7.1% (up in 77% of years); a random start in the same year averaged +6.6% (up in 72%); GobbleAlpha +0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.06578,
+   "baseline": 0.065778,
    "points": [
     {
      "year": 1987,
@@ -2034,12 +2034,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.0715,
    "hit": 0.769231,
-   "baseline_mean": 0.06578,
+   "baseline_mean": 0.065778,
    "baseline_hit": 0.721657
   }
  },
@@ -2053,14 +2053,14 @@
   "question_en": "Buy Nasdaq Composite after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "nasdaq:12m",
   "n": 39,
-  "effect": -0.000436,
+  "effect": -0.000551,
   "effect_label": "超額報酬",
-  "p": 0.989901,
-  "summary_zh": "感恩節後 12 個月 平均 +13.9% (上漲 79% 的年份), 同年隨機一天買進平均 +13.9% (上漲 78%), GobbleAlpha -0.0%",
-  "summary_en": "After Thanksgiving, 12 months averaged +13.9% (up in 79% of years); a random start in the same year averaged +13.9% (up in 78%); GobbleAlpha -0.0%",
+  "p": 0.985701,
+  "summary_zh": "感恩節後 12 個月 平均 +13.9% (上漲 79% 的年份), 同年隨機一天買進平均 +13.9% (上漲 78%), GobbleAlpha -0.1%",
+  "summary_en": "After Thanksgiving, 12 months averaged +13.9% (up in 79% of years); a random start in the same year averaged +13.9% (up in 78%); GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.139358,
+   "baseline": 0.139473,
    "points": [
     {
      "year": 1987,
@@ -2260,13 +2260,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.138922,
    "hit": 0.794872,
-   "baseline_mean": 0.139358,
-   "baseline_hit": 0.781505
+   "baseline_mean": 0.139473,
+   "baseline_hit": 0.781527
   }
  },
  {
@@ -2279,14 +2279,14 @@
   "question_en": "Buy Dow Jones Industrial after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "dji:tw",
   "n": 35,
-  "effect": 0.002495,
+  "effect": 0.00249,
   "effect_label": "超額報酬",
-  "p": 0.305369,
+  "p": 0.308569,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 66% 的年份), 同年隨機一天買進平均 +0.0% (上漲 55%), GobbleAlpha +0.2%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.3% (up in 66% of years); a random start in the same year averaged +0.0% (up in 55%); GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000485,
+   "baseline": 0.000491,
    "points": [
     {
      "year": 1992,
@@ -2466,12 +2466,12 @@
    ]
   },
   "latest": null,
-  "q": 0.982908,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.002981,
    "hit": 0.657143,
-   "baseline_mean": 0.000485,
+   "baseline_mean": 0.000491,
    "baseline_hit": 0.549691
   }
  },
@@ -2485,14 +2485,14 @@
   "question_en": "Buy Dow Jones Industrial after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "dji:1m",
   "n": 34,
-  "effect": 0.005446,
+  "effect": 0.005414,
   "effect_label": "超額報酬",
-  "p": 0.456354,
+  "p": 0.458154,
   "summary_zh": "感恩節後 1 個月 平均 +1.3% (上漲 74% 的年份), 同年隨機一天買進平均 +0.8% (上漲 63%), GobbleAlpha +0.5%",
   "summary_en": "After Thanksgiving, 1 month averaged +1.3% (up in 74% of years); a random start in the same year averaged +0.8% (up in 63%); GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.007548,
+   "baseline": 0.007581,
    "points": [
     {
      "year": 1992,
@@ -2667,12 +2667,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.012994,
    "hit": 0.735294,
-   "baseline_mean": 0.007548,
+   "baseline_mean": 0.007581,
    "baseline_hit": 0.631936
   }
  },
@@ -2686,14 +2686,14 @@
   "question_en": "Buy Dow Jones Industrial after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "dji:3m",
   "n": 34,
-  "effect": -0.001951,
+  "effect": -0.001954,
   "effect_label": "超額報酬",
   "p": 0.838916,
   "summary_zh": "感恩節後 3 個月 平均 +2.1% (上漲 71% 的年份), 同年隨機一天買進平均 +2.3% (上漲 68%), GobbleAlpha -0.2%",
   "summary_en": "After Thanksgiving, 3 months averaged +2.1% (up in 71% of years); a random start in the same year averaged +2.3% (up in 68%); GobbleAlpha -0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.022622,
+   "baseline": 0.022625,
    "points": [
     {
      "year": 1992,
@@ -2868,12 +2868,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.020671,
    "hit": 0.705882,
-   "baseline_mean": 0.022622,
+   "baseline_mean": 0.022625,
    "baseline_hit": 0.682747
   }
  },
@@ -2887,14 +2887,14 @@
   "question_en": "Buy Dow Jones Industrial after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "dji:6m",
   "n": 34,
-  "effect": 0.004144,
+  "effect": 0.004155,
   "effect_label": "超額報酬",
-  "p": 0.742926,
+  "p": 0.742126,
   "summary_zh": "感恩節後 6 個月 平均 +4.9% (上漲 71% 的年份), 同年隨機一天買進平均 +4.5% (上漲 73%), GobbleAlpha +0.4%",
   "summary_en": "After Thanksgiving, 6 months averaged +4.9% (up in 71% of years); a random start in the same year averaged +4.5% (up in 73%); GobbleAlpha +0.4%",
   "chart": {
    "type": "bars",
-   "baseline": 0.045316,
+   "baseline": 0.045306,
    "points": [
     {
      "year": 1992,
@@ -3069,12 +3069,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.049461,
    "hit": 0.705882,
-   "baseline_mean": 0.045316,
+   "baseline_mean": 0.045306,
    "baseline_hit": 0.725499
   }
  },
@@ -3088,14 +3088,14 @@
   "question_en": "Buy Dow Jones Industrial after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "dji:12m",
   "n": 34,
-  "effect": -0.006989,
+  "effect": -0.006838,
   "effect_label": "超額報酬",
-  "p": 0.660934,
+  "p": 0.663734,
   "summary_zh": "感恩節後 12 個月 平均 +8.7% (上漲 79% 的年份), 同年隨機一天買進平均 +9.4% (上漲 80%), GobbleAlpha -0.7%",
   "summary_en": "After Thanksgiving, 12 months averaged +8.7% (up in 79% of years); a random start in the same year averaged +9.4% (up in 80%); GobbleAlpha -0.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.093993,
+   "baseline": 0.093842,
    "points": [
     {
      "year": 1992,
@@ -3270,13 +3270,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.087004,
    "hit": 0.794118,
-   "baseline_mean": 0.093993,
-   "baseline_hit": 0.798806
+   "baseline_mean": 0.093842,
+   "baseline_hit": 0.79883
   }
  },
  {
@@ -3289,14 +3289,14 @@
   "question_en": "Buy Russell 2000 after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "rut:tw",
   "n": 40,
-  "effect": 0.004903,
+  "effect": 0.004905,
   "effect_label": "超額報酬",
-  "p": 0.09759,
+  "p": 0.09739,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.6% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.5%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.6% (up in 88% of years); a random start in the same year averaged +0.1% (up in 56%); GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000869,
+   "baseline": 0.000867,
    "points": [
     {
      "year": 1987,
@@ -3501,12 +3501,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {
    "mean": 0.005772,
    "hit": 0.875,
-   "baseline_mean": 0.000869,
+   "baseline_mean": 0.000867,
    "baseline_hit": 0.559398
   }
  },
@@ -3520,14 +3520,14 @@
   "question_en": "Buy Russell 2000 after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "rut:1m",
   "n": 39,
-  "effect": 0.013151,
+  "effect": 0.013141,
   "effect_label": "超額報酬",
-  "p": 0.165583,
+  "p": 0.166183,
   "summary_zh": "感恩節後 1 個月 平均 +2.0% (上漲 77% 的年份), 同年隨機一天買進平均 +0.7% (上漲 61%), GobbleAlpha +1.3%",
   "summary_en": "After Thanksgiving, 1 month averaged +2.0% (up in 77% of years); a random start in the same year averaged +0.7% (up in 61%); GobbleAlpha +1.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.006797,
+   "baseline": 0.006807,
    "points": [
     {
      "year": 1987,
@@ -3727,12 +3727,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.77804,
   "grade": "noise",
   "extra": {
    "mean": 0.019948,
    "hit": 0.769231,
-   "baseline_mean": 0.006797,
+   "baseline_mean": 0.006807,
    "baseline_hit": 0.612372
   }
  },
@@ -3746,14 +3746,14 @@
   "question_en": "Buy Russell 2000 after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "rut:3m",
   "n": 39,
-  "effect": 0.02096,
+  "effect": 0.020961,
   "effect_label": "超額報酬",
   "p": 0.165383,
   "summary_zh": "感恩節後 3 個月 平均 +4.5% (上漲 74% 的年份), 同年隨機一天買進平均 +2.5% (上漲 63%), GobbleAlpha +2.1%",
   "summary_en": "After Thanksgiving, 3 months averaged +4.5% (up in 74% of years); a random start in the same year averaged +2.5% (up in 63%); GobbleAlpha +2.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.024515,
+   "baseline": 0.024513,
    "points": [
     {
      "year": 1987,
@@ -3953,12 +3953,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.77804,
   "grade": "noise",
   "extra": {
    "mean": 0.045474,
    "hit": 0.74359,
-   "baseline_mean": 0.024515,
+   "baseline_mean": 0.024513,
    "baseline_hit": 0.630919
   }
  },
@@ -3972,14 +3972,14 @@
   "question_en": "Buy Russell 2000 after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "rut:6m",
   "n": 39,
-  "effect": 0.017423,
+  "effect": 0.017419,
   "effect_label": "超額報酬",
   "p": 0.324768,
   "summary_zh": "感恩節後 6 個月 平均 +6.8% (上漲 77% 的年份), 同年隨機一天買進平均 +5.1% (上漲 67%), GobbleAlpha +1.7%",
   "summary_en": "After Thanksgiving, 6 months averaged +6.8% (up in 77% of years); a random start in the same year averaged +5.1% (up in 67%); GobbleAlpha +1.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.050794,
+   "baseline": 0.050798,
    "points": [
     {
      "year": 1987,
@@ -4179,12 +4179,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.068216,
    "hit": 0.769231,
-   "baseline_mean": 0.050794,
+   "baseline_mean": 0.050798,
    "baseline_hit": 0.666149
   }
  },
@@ -4198,14 +4198,14 @@
   "question_en": "Buy Russell 2000 after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "rut:12m",
   "n": 39,
-  "effect": -0.006317,
+  "effect": -0.006109,
   "effect_label": "超額報酬",
-  "p": 0.776722,
+  "p": 0.780922,
   "summary_zh": "感恩節後 12 個月 平均 +9.3% (上漲 72% 的年份), 同年隨機一天買進平均 +9.9% (上漲 71%), GobbleAlpha -0.6%",
   "summary_en": "After Thanksgiving, 12 months averaged +9.3% (up in 72% of years); a random start in the same year averaged +9.9% (up in 71%); GobbleAlpha -0.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.099144,
+   "baseline": 0.098936,
    "points": [
     {
      "year": 1987,
@@ -4405,13 +4405,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.092827,
    "hit": 0.717949,
-   "baseline_mean": 0.099144,
-   "baseline_hit": 0.713826
+   "baseline_mean": 0.098936,
+   "baseline_hit": 0.713856
   }
  },
  {
@@ -4424,54 +4424,54 @@
   "question_en": "Buy Hormel Foods (Jennie-O) after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "hrl:tw",
   "n": 40,
-  "effect": 0.001947,
+  "effect": 0.001951,
   "effect_label": "超額報酬",
-  "p": 0.564344,
+  "p": 0.566143,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 52% 的年份), 同年隨機一天買進平均 +0.1% (上漲 51%), GobbleAlpha +0.2%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.3% (up in 52% of years); a random start in the same year averaged +0.1% (up in 51%); GobbleAlpha +0.2%",
   "chart": {
    "type": "bars",
-   "baseline": 0.000967,
+   "baseline": 0.000963,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.005682
+     "value": -0.005681
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.098685
+     "value": 0.098684
     },
     {
      "year": 1989,
      "label": "",
-     "value": 0.019381
+     "value": 0.019379
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.015873
+     "value": 0.015874
     },
     {
      "year": 1991,
      "label": "",
-     "value": -0.035502
+     "value": -0.035503
     },
     {
      "year": 1992,
      "label": "",
-     "value": -0.010638
+     "value": -0.010639
     },
     {
      "year": 1993,
      "label": "",
-     "value": 0.028248
+     "value": 0.028249
     },
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.005181
+     "value": 0.005182
     },
     {
      "year": 1995,
@@ -4491,7 +4491,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": -0.013807
+     "value": -0.013806
     },
     {
      "year": 1999,
@@ -4521,7 +4521,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.014192
+     "value": 0.014191
     },
     {
      "year": 2005,
@@ -4536,7 +4536,7 @@
     {
      "year": 2007,
      "label": "May",
-     "value": 0.025787
+     "value": 0.025786
     },
     {
      "year": 2008,
@@ -4551,12 +4551,12 @@
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.008139
+     "value": 0.008138
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.004511
+     "value": -0.00451
     },
     {
      "year": 2012,
@@ -4566,7 +4566,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.001557
+     "value": 0.001558
     },
     {
      "year": 2014,
@@ -4576,7 +4576,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.051739
+     "value": 0.051738
     },
     {
      "year": 2016,
@@ -4611,7 +4611,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": 0.002435
+     "value": 0.002434
     },
     {
      "year": 2023,
@@ -4636,13 +4636,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.002914,
    "hit": 0.525,
-   "baseline_mean": 0.000967,
-   "baseline_hit": 0.50546
+   "baseline_mean": 0.000963,
+   "baseline_hit": 0.505358
   }
  },
  {
@@ -4655,24 +4655,24 @@
   "question_en": "Buy Hormel Foods (Jennie-O) after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "hrl:1m",
   "n": 39,
-  "effect": 0.01872,
+  "effect": 0.018746,
   "effect_label": "超額報酬",
-  "p": 0.056194,
+  "p": 0.055994,
   "summary_zh": "感恩節後 1 個月 平均 +2.9% (上漲 72% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +1.9%",
   "summary_en": "After Thanksgiving, 1 month averaged +2.9% (up in 72% of years); a random start in the same year averaged +1.0% (up in 57%); GobbleAlpha +1.9%",
   "chart": {
    "type": "bars",
-   "baseline": 0.010279,
+   "baseline": 0.010253,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.017241
+     "value": 0.017242
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.091464
+     "value": 0.091463
     },
     {
      "year": 1989,
@@ -4682,17 +4682,17 @@
     {
      "year": 1990,
      "label": "",
-     "value": 0.222222
+     "value": 0.222223
     },
     {
      "year": 1991,
      "label": "",
-     "value": -0.006025
+     "value": -0.006024
     },
     {
      "year": 1992,
      "label": "",
-     "value": 0.027026
+     "value": 0.027027
     },
     {
      "year": 1993,
@@ -4717,7 +4717,7 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.008064
+     "value": 0.008065
     },
     {
      "year": 1998,
@@ -4727,7 +4727,7 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.043541
+     "value": -0.043542
     },
     {
      "year": 2000,
@@ -4747,7 +4747,7 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": -0.013208
+     "value": -0.013207
     },
     {
      "year": 2004,
@@ -4762,7 +4762,7 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.002112
+     "value": 0.002113
     },
     {
      "year": 2007,
@@ -4772,12 +4772,12 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.162993
+     "value": 0.162994
     },
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.017852
+     "value": 0.017853
     },
     {
      "year": 2010,
@@ -4817,7 +4817,7 @@
     {
      "year": 2017,
      "label": "Drumstick",
-     "value": 0.071783
+     "value": 0.071782
     },
     {
      "year": 2018,
@@ -4832,17 +4832,17 @@
     {
      "year": 2020,
      "label": "Corn",
-     "value": 0.0064
+     "value": 0.006401
     },
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": 0.112482
+     "value": 0.112483
     },
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.071617
+     "value": -0.071618
     },
     {
      "year": 2023,
@@ -4862,13 +4862,13 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {
    "mean": 0.028999,
    "hit": 0.717949,
-   "baseline_mean": 0.010279,
-   "baseline_hit": 0.574046
+   "baseline_mean": 0.010253,
+   "baseline_hit": 0.573944
   }
  },
  {
@@ -4881,19 +4881,19 @@
   "question_en": "Buy Hormel Foods (Jennie-O) after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "hrl:3m",
   "n": 39,
-  "effect": 0.018788,
+  "effect": 0.018793,
   "effect_label": "超額報酬",
   "p": 0.223178,
   "summary_zh": "感恩節後 3 個月 平均 +4.9% (上漲 69% 的年份), 同年隨機一天買進平均 +3.0% (上漲 63%), GobbleAlpha +1.9%",
   "summary_en": "After Thanksgiving, 3 months averaged +4.9% (up in 69% of years); a random start in the same year averaged +3.0% (up in 63%); GobbleAlpha +1.9%",
   "chart": {
    "type": "bars",
-   "baseline": 0.030103,
+   "baseline": 0.030098,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": 0.151706
+     "value": 0.151707
     },
     {
      "year": 1988,
@@ -4903,7 +4903,7 @@
     {
      "year": 1989,
      "label": "",
-     "value": -0.104216
+     "value": -0.104215
     },
     {
      "year": 1990,
@@ -4923,7 +4923,7 @@
     {
      "year": 1993,
      "label": "",
-     "value": -0.050947
+     "value": -0.050948
     },
     {
      "year": 1994,
@@ -4948,7 +4948,7 @@
     {
      "year": 1998,
      "label": "",
-     "value": 0.172359
+     "value": 0.172358
     },
     {
      "year": 1999,
@@ -4973,12 +4973,12 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.058235
+     "value": 0.058234
     },
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.018236
+     "value": 0.018237
     },
     {
      "year": 2005,
@@ -4998,7 +4998,7 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.25394
+     "value": 0.253941
     },
     {
      "year": 2009,
@@ -5053,7 +5053,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": -0.015791
+     "value": -0.01579
     },
     {
      "year": 2020,
@@ -5088,12 +5088,12 @@
    ]
   },
   "latest": null,
-  "q": 0.884127,
+  "q": 0.903258,
   "grade": "noise",
   "extra": {
    "mean": 0.048891,
    "hit": 0.692308,
-   "baseline_mean": 0.030103,
+   "baseline_mean": 0.030098,
    "baseline_hit": 0.628499
   }
  },
@@ -5109,7 +5109,7 @@
   "n": 39,
   "effect": -0.001712,
   "effect_label": "超額報酬",
-  "p": 0.926107,
+  "p": 0.925907,
   "summary_zh": "感恩節後 6 個月 平均 +5.7% (上漲 72% 的年份), 同年隨機一天買進平均 +5.9% (上漲 65%), GobbleAlpha -0.2%",
   "summary_en": "After Thanksgiving, 6 months averaged +5.7% (up in 72% of years); a random start in the same year averaged +5.9% (up in 65%); GobbleAlpha -0.2%",
   "chart": {
@@ -5124,7 +5124,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.212987
+     "value": 0.212986
     },
     {
      "year": 1989,
@@ -5134,27 +5134,27 @@
     {
      "year": 1990,
      "label": "",
-     "value": 0.2639
+     "value": 0.263901
     },
     {
      "year": 1991,
      "label": "",
-     "value": -0.111937
+     "value": -0.111936
     },
     {
      "year": 1992,
      "label": "",
-     "value": -0.08306
+     "value": -0.083059
     },
     {
      "year": 1993,
      "label": "",
-     "value": -0.073383
+     "value": -0.073384
     },
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.010731
+     "value": 0.01073
     },
     {
      "year": 1995,
@@ -5184,7 +5184,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": 0.251868
+     "value": 0.251869
     },
     {
      "year": 2001,
@@ -5194,7 +5194,7 @@
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.053193
+     "value": 0.053192
     },
     {
      "year": 2003,
@@ -5209,17 +5209,17 @@
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": 0.043478
+     "value": 0.043479
     },
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.04691
+     "value": 0.046911
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.113154
+     "value": 0.113155
     },
     {
      "year": 2008,
@@ -5229,12 +5229,12 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.052143
+     "value": 0.052142
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.178637
+     "value": 0.178636
     },
     {
      "year": 2011,
@@ -5249,7 +5249,7 @@
     {
      "year": 2013,
      "label": "Popcorn",
-     "value": 0.068594
+     "value": 0.068593
     },
     {
      "year": 2014,
@@ -5314,7 +5314,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.057144,
@@ -5333,24 +5333,24 @@
   "question_en": "Buy Hormel Foods (Jennie-O) after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "hrl:12m",
   "n": 39,
-  "effect": -0.001178,
+  "effect": -0.000874,
   "effect_label": "超額報酬",
-  "p": 0.960104,
-  "summary_zh": "感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.7% (上漲 71%), GobbleAlpha -0.1%",
-  "summary_en": "After Thanksgiving, 12 months averaged +11.5% (up in 64% of years); a random start in the same year averaged +11.7% (up in 71%); GobbleAlpha -0.1%",
+  "p": 0.969303,
+  "summary_zh": "感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.6% (上漲 71%), GobbleAlpha -0.1%",
+  "summary_en": "After Thanksgiving, 12 months averaged +11.5% (up in 64% of years); a random start in the same year averaged +11.6% (up in 71%); GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.116673,
+   "baseline": 0.116369,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.037994
+     "value": -0.037993
     },
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.613528
+     "value": 0.613526
     },
     {
      "year": 1989,
@@ -5370,7 +5370,7 @@
     {
      "year": 1992,
      "label": "",
-     "value": -0.023912
+     "value": -0.023911
     },
     {
      "year": 1993,
@@ -5455,7 +5455,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.311977
+     "value": 0.311976
     },
     {
      "year": 2010,
@@ -5470,7 +5470,7 @@
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.430763
+     "value": 0.430762
     },
     {
      "year": 2013,
@@ -5540,13 +5540,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.115495,
    "hit": 0.641026,
-   "baseline_mean": 0.116673,
-   "baseline_hit": 0.708503
+   "baseline_mean": 0.116369,
+   "baseline_hit": 0.708431
   }
  },
  {
@@ -5559,9 +5559,9 @@
   "question_en": "Buy Tyson Foods after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "tsn:tw",
   "n": 40,
-  "effect": 0.003253,
+  "effect": 0.003252,
   "effect_label": "超額報酬",
-  "p": 0.467753,
+  "p": 0.467953,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.5% (上漲 55% 的年份), 同年隨機一天買進平均 +0.2% (上漲 50%), GobbleAlpha +0.3%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.5% (up in 55% of years); a random start in the same year averaged +0.2% (up in 50%); GobbleAlpha +0.3%",
   "chart": {
@@ -5576,12 +5576,12 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.000621
+     "value": 0.00062
     },
     {
      "year": 1989,
      "label": "",
-     "value": -0.010204
+     "value": -0.010205
     },
     {
      "year": 1990,
@@ -5606,7 +5606,7 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.006385
+     "value": 0.006384
     },
     {
      "year": 1995,
@@ -5621,12 +5621,12 @@
     {
      "year": 1997,
      "label": "",
-     "value": -0.012261
+     "value": -0.012262
     },
     {
      "year": 1998,
      "label": "",
-     "value": -0.007298
+     "value": -0.007297
     },
     {
      "year": 1999,
@@ -5641,7 +5641,7 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.005133
+     "value": 0.005132
     },
     {
      "year": 2002,
@@ -5676,12 +5676,12 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.077046
+     "value": 0.077047
     },
     {
      "year": 2009,
      "label": "Courage",
-     "value": -0.003256
+     "value": -0.003257
     },
     {
      "year": 2010,
@@ -5706,7 +5706,7 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.024933
+     "value": 0.024934
     },
     {
      "year": 2015,
@@ -5731,7 +5731,7 @@
     {
      "year": 2019,
      "label": "Butter",
-     "value": 0.006832
+     "value": 0.006833
     },
     {
      "year": 2020,
@@ -5741,7 +5741,7 @@
     {
      "year": 2021,
      "label": "Peanut Butter",
-     "value": -0.022825
+     "value": -0.022826
     },
     {
      "year": 2022,
@@ -5771,13 +5771,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.004983,
    "hit": 0.55,
    "baseline_mean": 0.001731,
-   "baseline_hit": 0.501378
+   "baseline_hit": 0.501276
   }
  },
  {
@@ -5790,19 +5790,19 @@
   "question_en": "Buy Tyson Foods after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "tsn:1m",
   "n": 39,
-  "effect": -0.000897,
+  "effect": -0.000859,
   "effect_label": "超額報酬",
-  "p": 0.949705,
+  "p": 0.952305,
   "summary_zh": "感恩節後 1 個月 平均 +1.0% (上漲 62% 的年份), 同年隨機一天買進平均 +1.1% (上漲 55%), GobbleAlpha -0.1%",
   "summary_en": "After Thanksgiving, 1 month averaged +1.0% (up in 62% of years); a random start in the same year averaged +1.1% (up in 55%); GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.010929,
+   "baseline": 0.01089,
    "points": [
     {
      "year": 1987,
      "label": "Charlie",
-     "value": -0.091667
+     "value": -0.091666
     },
     {
      "year": 1988,
@@ -5822,12 +5822,12 @@
     {
      "year": 1991,
      "label": "",
-     "value": 0.039735
+     "value": 0.039736
     },
     {
      "year": 1992,
      "label": "",
-     "value": 0.015958
+     "value": 0.015957
     },
     {
      "year": 1993,
@@ -5837,12 +5837,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": -0.068238
+     "value": -0.068237
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.144281
+     "value": 0.14428
     },
     {
      "year": 1996,
@@ -5862,7 +5862,7 @@
     {
      "year": 1999,
      "label": "Harry",
-     "value": -0.029942
+     "value": -0.029941
     },
     {
      "year": 2000,
@@ -5887,7 +5887,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.064414
+     "value": 0.064415
     },
     {
      "year": 2005,
@@ -5897,7 +5897,7 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.072086
+     "value": 0.072087
     },
     {
      "year": 2007,
@@ -5912,22 +5912,22 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.004846
+     "value": 0.004847
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.07115
+     "value": 0.071149
     },
     {
      "year": 2011,
      "label": "Liberty",
-     "value": 0.092994
+     "value": 0.092995
     },
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.033388
+     "value": 0.033387
     },
     {
      "year": 2013,
@@ -5942,7 +5942,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.085312
+     "value": 0.085311
     },
     {
      "year": 2016,
@@ -5957,7 +5957,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": -0.116065
+     "value": -0.116064
     },
     {
      "year": 2019,
@@ -5987,7 +5987,7 @@
     {
      "year": 2024,
      "label": "Peach",
-     "value": -0.093511
+     "value": -0.09351
     },
     {
      "year": 2025,
@@ -5997,13 +5997,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.010032,
    "hit": 0.615385,
-   "baseline_mean": 0.010929,
-   "baseline_hit": 0.547684
+   "baseline_mean": 0.01089,
+   "baseline_hit": 0.547583
   }
  },
  {
@@ -6018,7 +6018,7 @@
   "n": 39,
   "effect": -0.001912,
   "effect_label": "超額報酬",
-  "p": 0.953105,
+  "p": 0.952905,
   "summary_zh": "感恩節後 3 個月 平均 +2.8% (上漲 59% 的年份), 同年隨機一天買進平均 +3.0% (上漲 55%), GobbleAlpha -0.2%",
   "summary_en": "After Thanksgiving, 3 months averaged +2.8% (up in 59% of years); a random start in the same year averaged +3.0% (up in 55%); GobbleAlpha -0.2%",
   "chart": {
@@ -6033,7 +6033,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": -0.022651
+     "value": -0.02265
     },
     {
      "year": 1989,
@@ -6043,7 +6043,7 @@
     {
      "year": 1990,
      "label": "",
-     "value": 0.166785
+     "value": 0.166784
     },
     {
      "year": 1991,
@@ -6063,22 +6063,22 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.105949
+     "value": 0.10595
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.012247
+     "value": 0.012248
     },
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.026946
+     "value": -0.026945
     },
     {
      "year": 1997,
      "label": "",
-     "value": 0.004688
+     "value": 0.004689
     },
     {
      "year": 1998,
@@ -6093,7 +6093,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.046856
+     "value": -0.046855
     },
     {
      "year": 2001,
@@ -6113,22 +6113,22 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.009628
+     "value": 0.009629
     },
     {
      "year": 2005,
      "label": "Marshmallow",
-     "value": -0.137241
+     "value": -0.137242
     },
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.218807
+     "value": 0.218806
     },
     {
      "year": 2007,
      "label": "May",
-     "value": 0.016506
+     "value": 0.016505
     },
     {
      "year": 2008,
@@ -6138,7 +6138,7 @@
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.346526
+     "value": 0.346527
     },
     {
      "year": 2010,
@@ -6148,12 +6148,12 @@
     {
      "year": 2011,
      "label": "Liberty",
-     "value": -0.023049
+     "value": -0.023048
     },
     {
      "year": 2012,
      "label": "Cobbler",
-     "value": 0.250468
+     "value": 0.250467
     },
     {
      "year": 2013,
@@ -6223,13 +6223,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.028215,
    "hit": 0.589744,
    "baseline_mean": 0.030126,
-   "baseline_hit": 0.552977
+   "baseline_hit": 0.552875
   }
  },
  {
@@ -6242,14 +6242,14 @@
   "question_en": "Buy Tyson Foods after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "tsn:6m",
   "n": 39,
-  "effect": 0.054562,
+  "effect": 0.054573,
   "effect_label": "超額報酬",
   "p": 0.075992,
   "summary_zh": "感恩節後 6 個月 平均 +11.5% (上漲 67% 的年份), 同年隨機一天買進平均 +6.0% (上漲 58%), GobbleAlpha +5.5%",
   "summary_en": "After Thanksgiving, 6 months averaged +11.5% (up in 67% of years); a random start in the same year averaged +6.0% (up in 58%); GobbleAlpha +5.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.060179,
+   "baseline": 0.060168,
    "points": [
     {
      "year": 1987,
@@ -6259,7 +6259,7 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.101458
+     "value": 0.101459
     },
     {
      "year": 1989,
@@ -6274,12 +6274,12 @@
     {
      "year": 1991,
      "label": "",
-     "value": -0.012176
+     "value": -0.012175
     },
     {
      "year": 1992,
      "label": "",
-     "value": -0.009917
+     "value": -0.009918
     },
     {
      "year": 1993,
@@ -6299,12 +6299,12 @@
     {
      "year": 1996,
      "label": "Carl",
-     "value": -0.104555
+     "value": -0.104556
     },
     {
      "year": 1997,
      "label": "",
-     "value": 0.128599
+     "value": 0.1286
     },
     {
      "year": 1998,
@@ -6319,7 +6319,7 @@
     {
      "year": 2000,
      "label": "Jerry",
-     "value": -0.032577
+     "value": -0.032576
     },
     {
      "year": 2001,
@@ -6334,12 +6334,12 @@
     {
      "year": 2003,
      "label": "Stars",
-     "value": 0.447133
+     "value": 0.447134
     },
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.13147
+     "value": 0.131471
     },
     {
      "year": 2005,
@@ -6349,7 +6349,7 @@
     {
      "year": 2006,
      "label": "Flyer",
-     "value": 0.41878
+     "value": 0.418779
     },
     {
      "year": 2007,
@@ -6359,12 +6359,12 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.959703
+     "value": 0.959702
     },
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.354623
+     "value": 0.354624
     },
     {
      "year": 2010,
@@ -6389,12 +6389,12 @@
     {
      "year": 2014,
      "label": "Cheese",
-     "value": 0.018142
+     "value": 0.018141
     },
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.306367
+     "value": 0.306368
     },
     {
      "year": 2016,
@@ -6409,7 +6409,7 @@
     {
      "year": 2018,
      "label": "Peas",
-     "value": 0.397026
+     "value": 0.397027
     },
     {
      "year": 2019,
@@ -6419,7 +6419,7 @@
     {
      "year": 2020,
      "label": "Corn",
-     "value": 0.241334
+     "value": 0.241333
     },
     {
      "year": 2021,
@@ -6449,12 +6449,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {
    "mean": 0.114741,
    "hit": 0.666667,
-   "baseline_mean": 0.060179,
+   "baseline_mean": 0.060168,
    "baseline_hit": 0.577812
   }
  },
@@ -6468,14 +6468,14 @@
   "question_en": "Buy Tyson Foods after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "tsn:12m",
   "n": 39,
-  "effect": -0.004232,
+  "effect": -0.004335,
   "effect_label": "超額報酬",
-  "p": 0.911309,
+  "p": 0.90111,
   "summary_zh": "感恩節後 12 個月 平均 +11.1% (上漲 64% 的年份), 同年隨機一天買進平均 +11.5% (上漲 63%), GobbleAlpha -0.4%",
   "summary_en": "After Thanksgiving, 12 months averaged +11.1% (up in 64% of years); a random start in the same year averaged +11.5% (up in 63%); GobbleAlpha -0.4%",
   "chart": {
    "type": "bars",
-   "baseline": 0.114808,
+   "baseline": 0.114912,
    "points": [
     {
      "year": 1987,
@@ -6485,27 +6485,27 @@
     {
      "year": 1988,
      "label": "Woody",
-     "value": 0.50481
+     "value": 0.504809
     },
     {
      "year": 1989,
      "label": "",
-     "value": 0.237503
+     "value": 0.237505
     },
     {
      "year": 1990,
      "label": "",
-     "value": 0.276281
+     "value": 0.27628
     },
     {
      "year": 1991,
      "label": "",
-     "value": 0.24754
+     "value": 0.247542
     },
     {
      "year": 1992,
      "label": "",
-     "value": 0.022807
+     "value": 0.022806
     },
     {
      "year": 1993,
@@ -6515,12 +6515,12 @@
     {
      "year": 1994,
      "label": "Tom",
-     "value": 0.008874
+     "value": 0.008875
     },
     {
      "year": 1995,
      "label": "",
-     "value": 0.424594
+     "value": 0.424595
     },
     {
      "year": 1996,
@@ -6530,12 +6530,12 @@
     {
      "year": 1997,
      "label": "",
-     "value": 0.232206
+     "value": 0.232207
     },
     {
      "year": 1998,
      "label": "",
-     "value": -0.232615
+     "value": -0.232616
     },
     {
      "year": 1999,
@@ -6550,12 +6550,12 @@
     {
      "year": 2001,
      "label": "Liberty",
-     "value": 0.054102
+     "value": 0.054103
     },
     {
      "year": 2002,
      "label": "Katie",
-     "value": 0.163982
+     "value": 0.163981
     },
     {
      "year": 2003,
@@ -6565,7 +6565,7 @@
     {
      "year": 2004,
      "label": "Biscuits",
-     "value": 0.000677
+     "value": 0.000678
     },
     {
      "year": 2005,
@@ -6585,17 +6585,17 @@
     {
      "year": 2008,
      "label": "Pecan",
-     "value": 0.789048
+     "value": 0.789047
     },
     {
      "year": 2009,
      "label": "Courage",
-     "value": 0.330231
+     "value": 0.330232
     },
     {
      "year": 2010,
      "label": "Apple",
-     "value": 0.183215
+     "value": 0.183214
     },
     {
      "year": 2011,
@@ -6620,7 +6620,7 @@
     {
      "year": 2015,
      "label": "Abe",
-     "value": 0.188025
+     "value": 0.188024
     },
     {
      "year": 2016,
@@ -6655,7 +6655,7 @@
     {
      "year": 2022,
      "label": "Chocolate",
-     "value": -0.260713
+     "value": -0.260714
     },
     {
      "year": 2023,
@@ -6675,13 +6675,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.110577,
    "hit": 0.641026,
-   "baseline_mean": 0.114808,
-   "baseline_hit": 0.632545
+   "baseline_mean": 0.114912,
+   "baseline_hit": 0.632582
   }
  },
  {
@@ -6694,7 +6694,7 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "gold:tw",
   "n": 27,
-  "effect": 0.001859,
+  "effect": 0.001858,
   "effect_label": "超額報酬",
   "p": 0.551545,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.1% (上漲 54%), GobbleAlpha +0.2%",
@@ -6841,7 +6841,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.002784,
@@ -6860,14 +6860,14 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "gold:1m",
   "n": 26,
-  "effect": 0.002668,
+  "effect": 0.002655,
   "effect_label": "超額報酬",
-  "p": 0.758124,
+  "p": 0.758524,
   "summary_zh": "感恩節後 1 個月 平均 +1.3% (上漲 62% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +0.3%",
   "summary_en": "After Thanksgiving, 1 month averaged +1.3% (up in 62% of years); a random start in the same year averaged +1.0% (up in 57%); GobbleAlpha +0.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.009867,
+   "baseline": 0.00988,
    "points": [
     {
      "year": 2000,
@@ -7002,12 +7002,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.012535,
    "hit": 0.615385,
-   "baseline_mean": 0.009867,
+   "baseline_mean": 0.00988,
    "baseline_hit": 0.57062
   }
  },
@@ -7021,14 +7021,14 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "gold:3m",
   "n": 26,
-  "effect": 0.033093,
+  "effect": 0.033095,
   "effect_label": "超額報酬",
   "p": 0.014199,
   "summary_zh": "感恩節後 3 個月 平均 +6.3% (上漲 77% 的年份), 同年隨機一天買進平均 +3.0% (上漲 64%), GobbleAlpha +3.3%",
   "summary_en": "After Thanksgiving, 3 months averaged +6.3% (up in 77% of years); a random start in the same year averaged +3.0% (up in 64%); GobbleAlpha +3.3%",
   "chart": {
    "type": "bars",
-   "baseline": 0.029921,
+   "baseline": 0.029918,
    "points": [
     {
      "year": 2000,
@@ -7163,12 +7163,12 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "fragile",
   "extra": {
    "mean": 0.063013,
    "hit": 0.769231,
-   "baseline_mean": 0.029921,
+   "baseline_mean": 0.029918,
    "baseline_hit": 0.64407
   }
  },
@@ -7182,14 +7182,14 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "gold:6m",
   "n": 26,
-  "effect": 0.015607,
+  "effect": 0.015619,
   "effect_label": "超額報酬",
-  "p": 0.355564,
+  "p": 0.355164,
   "summary_zh": "感恩節後 6 個月 平均 +7.8% (上漲 81% 的年份), 同年隨機一天買進平均 +6.2% (上漲 71%), GobbleAlpha +1.6%",
   "summary_en": "After Thanksgiving, 6 months averaged +7.8% (up in 81% of years); a random start in the same year averaged +6.2% (up in 71%); GobbleAlpha +1.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.062127,
+   "baseline": 0.062115,
    "points": [
     {
      "year": 2000,
@@ -7324,12 +7324,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.077734,
    "hit": 0.807692,
-   "baseline_mean": 0.062127,
+   "baseline_mean": 0.062115,
    "baseline_hit": 0.711859
   }
  },
@@ -7343,14 +7343,14 @@
   "question_en": "Buy Gold futures after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "gold:12m",
   "n": 26,
-  "effect": -0.010873,
+  "effect": -0.01078,
   "effect_label": "超額報酬",
-  "p": 0.60454,
+  "p": 0.605139,
   "summary_zh": "感恩節後 12 個月 平均 +11.8% (上漲 69% 的年份), 同年隨機一天買進平均 +12.9% (上漲 75%), GobbleAlpha -1.1%",
   "summary_en": "After Thanksgiving, 12 months averaged +11.8% (up in 69% of years); a random start in the same year averaged +12.9% (up in 75%); GobbleAlpha -1.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.129023,
+   "baseline": 0.128931,
    "points": [
     {
      "year": 2000,
@@ -7485,13 +7485,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.11815,
    "hit": 0.692308,
-   "baseline_mean": 0.129023,
-   "baseline_hit": 0.752563
+   "baseline_mean": 0.128931,
+   "baseline_hit": 0.752444
   }
  },
  {
@@ -7504,14 +7504,14 @@
   "question_en": "Buy WTI crude after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "oil:tw",
   "n": 38,
-  "effect": 0.000917,
+  "effect": 0.000907,
   "effect_label": "超額報酬",
-  "p": 0.89791,
+  "p": 0.89771,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.2% (上漲 55% 的年份), 同年隨機一天買進平均 +0.1% (上漲 53%), GobbleAlpha +0.1%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +0.2% (up in 55% of years); a random start in the same year averaged +0.1% (up in 53%); GobbleAlpha +0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.001253,
+   "baseline": 0.001263,
    "points": [
     {
      "year": 1987,
@@ -7706,12 +7706,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.00217,
    "hit": 0.552632,
-   "baseline_mean": 0.001253,
+   "baseline_mean": 0.001263,
    "baseline_hit": 0.532584
   }
  },
@@ -7725,14 +7725,14 @@
   "question_en": "Buy WTI crude after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "oil:1m",
   "n": 39,
-  "effect": -0.025199,
+  "effect": -0.02521,
   "effect_label": "超額報酬",
-  "p": 0.123988,
+  "p": 0.123788,
   "summary_zh": "感恩節後 1 個月 平均 -1.7% (上漲 49% 的年份), 同年隨機一天買進平均 +0.8% (上漲 53%), GobbleAlpha -2.5%",
   "summary_en": "After Thanksgiving, 1 month averaged -1.7% (up in 49% of years); a random start in the same year averaged +0.8% (up in 53%); GobbleAlpha -2.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.008143,
+   "baseline": 0.008154,
    "points": [
     {
      "year": 1987,
@@ -7932,12 +7932,12 @@
    ]
   },
   "latest": null,
-  "q": 0.709485,
+  "q": 0.70834,
   "grade": "noise",
   "extra": {
    "mean": -0.017056,
    "hit": 0.487179,
-   "baseline_mean": 0.008143,
+   "baseline_mean": 0.008154,
    "baseline_hit": 0.526651
   }
  },
@@ -7951,14 +7951,14 @@
   "question_en": "Buy WTI crude after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "oil:3m",
   "n": 39,
-  "effect": -0.000957,
+  "effect": -0.000945,
   "effect_label": "超額報酬",
-  "p": 0.990301,
+  "p": 0.989901,
   "summary_zh": "感恩節後 3 個月 平均 +2.6% (上漲 64% 的年份), 同年隨機一天買進平均 +2.7% (上漲 55%), GobbleAlpha -0.1%",
   "summary_en": "After Thanksgiving, 3 months averaged +2.6% (up in 64% of years); a random start in the same year averaged +2.7% (up in 55%); GobbleAlpha -0.1%",
   "chart": {
    "type": "bars",
-   "baseline": 0.026513,
+   "baseline": 0.026501,
    "points": [
     {
      "year": 1987,
@@ -8158,12 +8158,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.025556,
    "hit": 0.641026,
-   "baseline_mean": 0.026513,
+   "baseline_mean": 0.026501,
    "baseline_hit": 0.547423
   }
  },
@@ -8177,14 +8177,14 @@
   "question_en": "Buy WTI crude after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "oil:6m",
   "n": 39,
-  "effect": 0.049126,
+  "effect": 0.049124,
   "effect_label": "超額報酬",
   "p": 0.163784,
   "summary_zh": "感恩節後 6 個月 平均 +9.9% (上漲 67% 的年份), 同年隨機一天買進平均 +5.0% (上漲 54%), GobbleAlpha +4.9%",
   "summary_en": "After Thanksgiving, 6 months averaged +9.9% (up in 67% of years); a random start in the same year averaged +5.0% (up in 54%); GobbleAlpha +4.9%",
   "chart": {
    "type": "bars",
-   "baseline": 0.050072,
+   "baseline": 0.050074,
    "points": [
     {
      "year": 1987,
@@ -8384,12 +8384,12 @@
    ]
   },
   "latest": null,
-  "q": 0.775232,
+  "q": 0.77804,
   "grade": "noise",
   "extra": {
    "mean": 0.099198,
    "hit": 0.666667,
-   "baseline_mean": 0.050072,
+   "baseline_mean": 0.050074,
    "baseline_hit": 0.538521
   }
  },
@@ -8403,14 +8403,14 @@
   "question_en": "Buy WTI crude after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "oil:12m",
   "n": 39,
-  "effect": 0.004999,
+  "effect": 0.005004,
   "effect_label": "超額報酬",
   "p": 0.871113,
   "summary_zh": "感恩節後 12 個月 平均 +10.3% (上漲 54% 的年份), 同年隨機一天買進平均 +9.8% (上漲 54%), GobbleAlpha +0.5%",
   "summary_en": "After Thanksgiving, 12 months averaged +10.3% (up in 54% of years); a random start in the same year averaged +9.8% (up in 54%); GobbleAlpha +0.5%",
   "chart": {
    "type": "bars",
-   "baseline": 0.097711,
+   "baseline": 0.097706,
    "points": [
     {
      "year": 1987,
@@ -8610,12 +8610,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.102709,
    "hit": 0.538462,
-   "baseline_mean": 0.097711,
+   "baseline_mean": 0.097706,
    "baseline_hit": 0.544063
   }
  },
@@ -8629,14 +8629,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "btc:tw",
   "n": 13,
-  "effect": 0.010137,
+  "effect": 0.010107,
   "effect_label": "超額報酬",
-  "p": 0.523348,
+  "p": 0.524148,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +1.4% (up in 69% of years); a random start in the same year averaged +0.4% (up in 54%); GobbleAlpha +1.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.004105,
+   "baseline": 0.004135,
    "points": [
     {
      "year": 2014,
@@ -8706,13 +8706,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.014242,
    "hit": 0.692308,
-   "baseline_mean": 0.004105,
-   "baseline_hit": 0.539099
+   "baseline_mean": 0.004135,
+   "baseline_hit": 0.539203
   }
  },
  {
@@ -8725,14 +8725,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "btc:1m",
   "n": 12,
-  "effect": 0.06034,
+  "effect": 0.060197,
   "effect_label": "超額報酬",
-  "p": 0.30497,
+  "p": 0.306169,
   "summary_zh": "感恩節後 1 個月 平均 +11.3% (上漲 50% 的年份), 同年隨機一天買進平均 +5.3% (上漲 57%), GobbleAlpha +6.0%",
   "summary_en": "After Thanksgiving, 1 month averaged +11.3% (up in 50% of years); a random start in the same year averaged +5.3% (up in 57%); GobbleAlpha +6.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.052934,
+   "baseline": 0.053076,
    "points": [
     {
      "year": 2014,
@@ -8797,12 +8797,12 @@
    ]
   },
   "latest": null,
-  "q": 0.982908,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.113274,
    "hit": 0.5,
-   "baseline_mean": 0.052934,
+   "baseline_mean": 0.053076,
    "baseline_hit": 0.567168
   }
  },
@@ -8816,14 +8816,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "btc:3m",
   "n": 12,
-  "effect": 0.025598,
+  "effect": 0.025627,
   "effect_label": "超額報酬",
-  "p": 0.783322,
+  "p": 0.782922,
   "summary_zh": "感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%",
   "summary_en": "After Thanksgiving, 3 months averaged +21.4% (up in 58% of years); a random start in the same year averaged +18.8% (up in 59%); GobbleAlpha +2.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.187958,
+   "baseline": 0.187929,
    "points": [
     {
      "year": 2014,
@@ -8888,12 +8888,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.213556,
    "hit": 0.583333,
-   "baseline_mean": 0.187958,
+   "baseline_mean": 0.187929,
    "baseline_hit": 0.590689
   }
  },
@@ -8907,14 +8907,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "btc:6m",
   "n": 12,
-  "effect": -0.047295,
+  "effect": -0.047239,
   "effect_label": "超額報酬",
-  "p": 0.879712,
+  "p": 0.879512,
   "summary_zh": "感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%",
   "summary_en": "After Thanksgiving, 6 months averaged +42.5% (up in 67% of years); a random start in the same year averaged +47.2% (up in 65%); GobbleAlpha -4.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.472212,
+   "baseline": 0.472156,
    "points": [
     {
      "year": 2014,
@@ -8979,12 +8979,12 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 0.424917,
    "hit": 0.666667,
-   "baseline_mean": 0.472212,
+   "baseline_mean": 0.472156,
    "baseline_hit": 0.650097
   }
  },
@@ -8998,14 +8998,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "btc:12m",
   "n": 12,
-  "effect": 0.060752,
+  "effect": 0.061469,
   "effect_label": "超額報酬",
-  "p": 0.763524,
-  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +130.0% (上漲 71%), GobbleAlpha +6.1%",
-  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +130.0% (up in 71%); GobbleAlpha +6.1%",
+  "p": 0.761524,
+  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.9% (上漲 71%), GobbleAlpha +6.1%",
+  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +129.9% (up in 71%); GobbleAlpha +6.1%",
   "chart": {
    "type": "bars",
-   "baseline": 1.29963,
+   "baseline": 1.298913,
    "points": [
     {
      "year": 2014,
@@ -9070,13 +9070,13 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {
    "mean": 1.360382,
    "hit": 0.583333,
-   "baseline_mean": 1.29963,
-   "baseline_hit": 0.708364
+   "baseline_mean": 1.298913,
+   "baseline_hit": 0.708191
   }
  },
  {
@@ -9091,7 +9091,7 @@
   "n": 25,
   "effect": 0.148842,
   "effect_label": "Spearman rho",
-  "p": 0.474853,
+  "p": 0.478852,
   "summary_zh": "體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 3 months: rho = +0.15 (n=25)",
   "chart": {
@@ -9259,7 +9259,7 @@
    "percentile": 0.36,
    "rho": 0.148842
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -9275,7 +9275,7 @@
   "n": 25,
   "effect": 0.098065,
   "effect_label": "Spearman rho",
-  "p": 0.630337,
+  "p": 0.640236,
   "summary_zh": "體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 6 months: rho = +0.10 (n=25)",
   "chart": {
@@ -9443,7 +9443,7 @@
    "percentile": 0.36,
    "rho": 0.098065
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -9459,7 +9459,7 @@
   "n": 31,
   "effect": -0.006544,
   "effect_label": "平均報酬差",
-  "p": 0.80082,
+  "p": 0.805019,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%",
   "summary_en": "Food name (15 years): S&P 500 over the next 3 months averaged +1.5%, up in 67%; Other name (16 years) averaged +2.2%, up in 56%; difference -0.7%",
   "chart": {
@@ -9647,7 +9647,7 @@
    "group_mean": 0.021509,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -9663,7 +9663,7 @@
   "n": 31,
   "effect": -0.020703,
   "effect_label": "平均報酬差",
-  "p": 0.487551,
+  "p": 0.488751,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%",
   "summary_en": "Food name (15 years): S&P 500 over the next 6 months averaged +3.8%, up in 73%; Other name (16 years) averaged +5.9%, up in 69%; difference -2.1%",
   "chart": {
@@ -9851,7 +9851,7 @@
    "group_mean": 0.058702,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -9867,7 +9867,7 @@
   "n": 31,
   "effect": 0.010818,
   "effect_label": "平均報酬差",
-  "p": 0.734127,
+  "p": 0.729827,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 3 months averaged +2.7%, up in 43%; Other name (24 years) averaged +1.6%, up in 67%; difference +1.1%",
   "chart": {
@@ -10055,7 +10055,7 @@
    "group_mean": 0.026717,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -10071,7 +10071,7 @@
   "n": 31,
   "effect": -0.016317,
   "effect_label": "平均報酬差",
-  "p": 0.643636,
+  "p": 0.642036,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 6 months averaged +3.6%, up in 57%; Other name (24 years) averaged +5.2%, up in 75%; difference -1.6%",
   "chart": {
@@ -10259,7 +10259,7 @@
    "group_mean": 0.036052,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -10275,7 +10275,7 @@
   "n": 37,
   "effect": 0.048203,
   "effect_label": "平均報酬差",
-  "p": 0.088091,
+  "p": 0.090691,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 3 months averaged +6.2%, up in 88%; Named (29 years) averaged +1.4%, up in 59%; difference +4.8%",
   "chart": {
@@ -10493,7 +10493,7 @@
    "group_mean": 0.013927,
    "overall_mean": 0.027324
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {}
  },
@@ -10509,7 +10509,7 @@
   "n": 37,
   "effect": 0.050757,
   "effect_label": "平均報酬差",
-  "p": 0.107389,
+  "p": 0.110289,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 6 months averaged +9.5%, up in 88%; Named (29 years) averaged +4.4%, up in 69%; difference +5.1%",
   "chart": {
@@ -10727,7 +10727,7 @@
    "group_mean": 0.04425,
    "overall_mean": 0.058186
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "noise",
   "extra": {}
  },
@@ -10743,7 +10743,7 @@
   "n": 31,
   "effect": 0.033667,
   "effect_label": "Spearman rho",
-  "p": 0.853815,
+  "p": 0.860114,
   "summary_zh": "字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 3 months: rho = +0.03 (n=31)",
   "chart": {
@@ -10947,7 +10947,7 @@
    "percentile": 0.83871,
    "rho": 0.033667
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -10963,7 +10963,7 @@
   "n": 31,
   "effect": -0.211294,
   "effect_label": "Spearman rho",
-  "p": 0.261274,
+  "p": 0.251575,
   "summary_zh": "字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 6 months: rho = -0.21 (n=31)",
   "chart": {
@@ -11167,7 +11167,7 @@
    "percentile": 0.83871,
    "rho": -0.211294
   },
-  "q": 0.932945,
+  "q": 0.925436,
   "grade": "noise",
   "extra": {}
  },
@@ -11183,7 +11183,7 @@
   "n": 25,
   "effect": 0.010409,
   "effect_label": "平均報酬差",
-  "p": 0.731427,
+  "p": 0.728027,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 3 months averaged +1.8%, up in 60%; Other pair (10 years) averaged +0.8%, up in 60%; difference +1.0%",
   "chart": {
@@ -11341,7 +11341,7 @@
    "group_mean": 0.007722,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -11357,7 +11357,7 @@
   "n": 25,
   "effect": -0.014502,
   "effect_label": "平均報酬差",
-  "p": 0.663734,
+  "p": 0.659634,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 6 months averaged +3.5%, up in 73%; Other pair (10 years) averaged +5.0%, up in 70%; difference -1.5%",
   "chart": {
@@ -11515,7 +11515,7 @@
    "group_mean": 0.049667,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -11531,7 +11531,7 @@
   "n": 28,
   "effect": 0.033043,
   "effect_label": "平均報酬差",
-  "p": 0.262674,
+  "p": 0.277472,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 3 months averaged +5.1%, up in 86%; Other states (21 years) averaged +1.8%, up in 62%; difference +3.3%",
   "chart": {
@@ -11704,7 +11704,7 @@
    "group_mean": 0.017717,
    "overall_mean": 0.027324
   },
-  "q": 0.932945,
+  "q": 0.985505,
   "grade": "noise",
   "extra": {}
  },
@@ -11720,7 +11720,7 @@
   "n": 28,
   "effect": -0.005543,
   "effect_label": "平均報酬差",
-  "p": 0.883312,
+  "p": 0.885011,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 6 months averaged +5.3%, up in 57%; Other states (21 years) averaged +5.9%, up in 76%; difference -0.6%",
   "chart": {
@@ -11893,7 +11893,7 @@
    "group_mean": 0.058703,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -11909,7 +11909,7 @@
   "n": 38,
   "effect": 0.000287,
   "effect_label": "平均報酬差",
-  "p": 0.990701,
+  "p": 0.992901,
   "summary_zh": "大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%",
   "summary_en": "University (9 years): S&P 500 over the next 3 months averaged +2.6%, up in 67%; Not university (29 years) averaged +2.6%, up in 66%; difference +0.0%",
   "chart": {
@@ -12132,7 +12132,7 @@
    "group_mean": 0.026119,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -12148,7 +12148,7 @@
   "n": 38,
   "effect": -0.002471,
   "effect_label": "平均報酬差",
-  "p": 0.938106,
+  "p": 0.934207,
   "summary_zh": "大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%",
   "summary_en": "University (9 years): S&P 500 over the next 6 months averaged +5.3%, up in 78%; Not university (29 years) averaged +5.5%, up in 72%; difference -0.2%",
   "chart": {
@@ -12371,7 +12371,7 @@
    "group_mean": 0.052927,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -12387,7 +12387,7 @@
   "n": 37,
   "effect": -0.305891,
   "effect_label": "Spearman rho",
-  "p": 0.069193,
+  "p": 0.066293,
   "summary_zh": "笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 3 months: rho = -0.31 (n=37)",
   "chart": {
@@ -12622,7 +12622,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {}
  },
@@ -12638,7 +12638,7 @@
   "n": 37,
   "effect": -0.266986,
   "effect_label": "Spearman rho",
-  "p": 0.108489,
+  "p": 0.107489,
   "summary_zh": "笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -12873,7 +12873,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "noise",
   "extra": {}
  },
@@ -12889,7 +12889,7 @@
   "n": 37,
   "effect": -0.066856,
   "effect_label": "Spearman rho",
-  "p": 0.690131,
+  "p": 0.691831,
   "summary_zh": "演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 3 months: rho = -0.07 (n=37)",
   "chart": {
@@ -13124,7 +13124,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -13140,7 +13140,7 @@
   "n": 37,
   "effect": -0.118065,
   "effect_label": "Spearman rho",
-  "p": 0.487251,
+  "p": 0.483352,
   "summary_zh": "演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 6 months: rho = -0.12 (n=37)",
   "chart": {
@@ -13375,7 +13375,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -13391,7 +13391,7 @@
   "n": 37,
   "effect": -0.353485,
   "effect_label": "Spearman rho",
-  "p": 0.033797,
+  "p": 0.034097,
   "summary_zh": "每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 3 months: rho = -0.35 (n=37)",
   "chart": {
@@ -13626,7 +13626,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "fragile",
   "extra": {}
  },
@@ -13642,7 +13642,7 @@
   "n": 37,
   "effect": -0.270033,
   "effect_label": "Spearman rho",
-  "p": 0.107089,
+  "p": 0.111489,
   "summary_zh": "每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -13877,7 +13877,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "noise",
   "extra": {}
  },
@@ -13893,7 +13893,7 @@
   "n": 37,
   "effect": -0.039778,
   "effect_label": "平均報酬差",
-  "p": 0.121888,
+  "p": 0.116888,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 3 months averaged -0.4%, up in 36%; Silent (26 years) averaged +3.6%, up in 77%; difference -4.0%",
   "chart": {
@@ -14105,7 +14105,7 @@
    ]
   },
   "latest": null,
-  "q": 0.709485,
+  "q": 0.708206,
   "grade": "noise",
   "extra": {}
  },
@@ -14121,7 +14121,7 @@
   "n": 37,
   "effect": -0.04743,
   "effect_label": "平均報酬差",
-  "p": 0.089091,
+  "p": 0.093991,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 6 months averaged +2.2%, up in 55%; Silent (26 years) averaged +6.9%, up in 81%; difference -4.7%",
   "chart": {
@@ -14333,7 +14333,7 @@
    ]
   },
   "latest": null,
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {}
  },
@@ -14349,7 +14349,7 @@
   "n": 37,
   "effect": -0.045678,
   "effect_label": "Spearman rho",
-  "p": 0.787821,
+  "p": 0.782922,
   "summary_zh": "turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 3 months: rho = -0.05 (n=37)",
   "chart": {
@@ -14584,7 +14584,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -14600,7 +14600,7 @@
   "n": 37,
   "effect": -0.091117,
   "effect_label": "Spearman rho",
-  "p": 0.593641,
+  "p": 0.587641,
   "summary_zh": "turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 6 months: rho = -0.09 (n=37)",
   "chart": {
@@ -14835,7 +14835,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -14851,7 +14851,7 @@
   "n": 37,
   "effect": -0.088868,
   "effect_label": "Spearman rho",
-  "p": 0.59824,
+  "p": 0.59724,
   "summary_zh": "提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 3 months: rho = -0.09 (n=37)",
   "chart": {
@@ -15091,7 +15091,7 @@
    "percentile": 0.72973,
    "rho": -0.088868
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -15107,7 +15107,7 @@
   "n": 37,
   "effect": -0.141455,
   "effect_label": "Spearman rho",
-  "p": 0.40336,
+  "p": 0.407159,
   "summary_zh": "提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 6 months: rho = -0.14 (n=37)",
   "chart": {
@@ -15347,7 +15347,7 @@
    "percentile": 0.72973,
    "rho": -0.141455
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -15363,7 +15363,7 @@
   "n": 39,
   "effect": -0.011825,
   "effect_label": "平均報酬差",
-  "p": 0.611839,
+  "p": 0.60154,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 3 個月平均 +2.1%、上漲 68%; 民主黨 (20 年) 平均 +3.3%、上漲 65%, 差 -1.2%",
   "summary_en": "Republican (19 years): S&P 500 over the next 3 months averaged +2.1%, up in 68%; Democratic (20 years) averaged +3.3%, up in 65%; difference -1.2%",
   "chart": {
@@ -15591,7 +15591,7 @@
    "group_mean": 0.02126,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -15607,7 +15607,7 @@
   "n": 39,
   "effect": -0.003982,
   "effect_label": "平均報酬差",
-  "p": 0.875412,
+  "p": 0.878912,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%",
   "summary_en": "Republican (19 years): S&P 500 over the next 6 months averaged +5.6%, up in 79%; Democratic (20 years) averaged +6.0%, up in 70%; difference -0.4%",
   "chart": {
@@ -15835,7 +15835,7 @@
    "group_mean": 0.056144,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -15851,7 +15851,7 @@
   "n": 39,
   "effect": -0.032182,
   "effect_label": "平均報酬差",
-  "p": 0.216178,
+  "p": 0.217378,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 3 months averaged +0.3%, up in 60%; Other years (29 years) averaged +3.6%, up in 69%; difference -3.2%",
   "chart": {
@@ -16079,7 +16079,7 @@
    "group_mean": 0.035576,
    "overall_mean": 0.027324
   },
-  "q": 0.884127,
+  "q": 0.903258,
   "grade": "noise",
   "extra": {}
  },
@@ -16095,7 +16095,7 @@
   "n": 39,
   "effect": -0.057265,
   "effect_label": "平均報酬差",
-  "p": 0.047895,
+  "p": 0.048795,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 6 months averaged +1.6%, up in 50%; Other years (29 years) averaged +7.3%, up in 83%; difference -5.7%",
   "chart": {
@@ -16323,7 +16323,7 @@
    "group_mean": 0.07287,
    "overall_mean": 0.058186
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "fragile",
   "extra": {}
  },
@@ -16339,7 +16339,7 @@
   "n": 39,
   "effect": 0.016523,
   "effect_label": "平均報酬差",
-  "p": 0.542846,
+  "p": 0.538546,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 3 months averaged +4.0%, up in 78%; Other years (30 years) averaged +2.4%, up in 63%; difference +1.7%",
   "chart": {
@@ -16567,7 +16567,7 @@
    "group_mean": 0.040034,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -16583,7 +16583,7 @@
   "n": 39,
   "effect": 0.038257,
   "effect_label": "平均報酬差",
-  "p": 0.207579,
+  "p": 0.20328,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 6 months averaged +8.8%, up in 100%; Other years (30 years) averaged +4.9%, up in 67%; difference +3.8%",
   "chart": {
@@ -16811,7 +16811,7 @@
    "group_mean": 0.087615,
    "overall_mean": 0.058186
   },
-  "q": 0.884127,
+  "q": 0.903258,
   "grade": "noise",
   "extra": {}
  },
@@ -16827,7 +16827,7 @@
   "n": 39,
   "effect": 0.022963,
   "effect_label": "平均報酬差",
-  "p": 0.379962,
+  "p": 0.374963,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 3 months averaged +4.4%, up in 60%; Other years (29 years) averaged +2.1%, up in 69%; difference +2.3%",
   "chart": {
@@ -17055,7 +17055,7 @@
    "group_mean": 0.021436,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -17071,7 +17071,7 @@
   "n": 39,
   "effect": -0.003806,
   "effect_label": "平均報酬差",
-  "p": 0.89781,
+  "p": 0.89851,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 6 months averaged +5.5%, up in 70%; Other years (29 years) averaged +5.9%, up in 76%; difference -0.4%",
   "chart": {
@@ -17299,7 +17299,7 @@
    "group_mean": 0.059162,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -17315,7 +17315,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.816118,
+  "p": 0.818918,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Other years (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -17543,7 +17543,7 @@
    "group_mean": 0.028905,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -17559,7 +17559,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.387261,
+  "p": 0.392061,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Other years (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -17787,7 +17787,7 @@
    "group_mean": 0.05166,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -17803,7 +17803,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.816518,
+  "p": 0.814919,
   "summary_zh": "大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Election year (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Others (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -18031,7 +18031,7 @@
    "group_mean": 0.028905,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -18047,7 +18047,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.391761,
+  "p": 0.390561,
   "summary_zh": "大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Election year (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Others (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -18275,7 +18275,7 @@
    "group_mean": 0.05166,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -18291,7 +18291,7 @@
   "n": 39,
   "effect": -0.03413,
   "effect_label": "平均報酬差",
-  "p": 0.133787,
+  "p": 0.135486,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 3 months averaged +1.2%, up in 64%; Nov 22-24 (17 years) averaged +4.7%, up in 71%; difference -3.4%",
   "chart": {
@@ -18519,7 +18519,7 @@
    "group_mean": 0.012447,
    "overall_mean": 0.027324
   },
-  "q": 0.725264,
+  "q": 0.734479,
   "grade": "noise",
   "extra": {}
  },
@@ -18535,7 +18535,7 @@
   "n": 39,
   "effect": -0.048829,
   "effect_label": "平均報酬差",
-  "p": 0.055894,
+  "p": 0.053995,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 6 months averaged +3.7%, up in 73%; Nov 22-24 (17 years) averaged +8.6%, up in 76%; difference -4.9%",
   "chart": {
@@ -18763,7 +18763,7 @@
    "group_mean": 0.036902,
    "overall_mean": 0.058186
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {}
  },
@@ -18779,7 +18779,7 @@
   "n": 39,
   "effect": -0.016194,
   "effect_label": "Spearman rho",
-  "p": 0.921608,
+  "p": 0.921808,
   "summary_zh": "晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 3 months: rho = -0.02 (n=39)",
   "chart": {
@@ -19031,7 +19031,7 @@
    "percentile": 0.794872,
    "rho": -0.016194
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -19047,7 +19047,7 @@
   "n": 39,
   "effect": 0.031984,
   "effect_label": "Spearman rho",
-  "p": 0.847815,
+  "p": 0.848315,
   "summary_zh": "晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 6 months: rho = +0.03 (n=39)",
   "chart": {
@@ -19299,7 +19299,7 @@
    "percentile": 0.794872,
    "rho": 0.031984
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -19315,7 +19315,7 @@
   "n": 38,
   "effect": -0.025933,
   "effect_label": "Spearman rho",
-  "p": 0.874513,
+  "p": 0.873313,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 3 months: rho = -0.03 (n=38)",
   "chart": {
@@ -19556,7 +19556,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -19572,7 +19572,7 @@
   "n": 38,
   "effect": 0.055258,
   "effect_label": "Spearman rho",
-  "p": 0.736026,
+  "p": 0.740326,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 6 months: rho = +0.06 (n=38)",
   "chart": {
@@ -19813,7 +19813,7 @@
    ]
   },
   "latest": null,
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -19829,7 +19829,7 @@
   "n": 39,
   "effect": -0.080364,
   "effect_label": "Spearman rho",
-  "p": 0.631937,
+  "p": 0.626737,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.08 (n=39)",
   "chart": {
@@ -20081,7 +20081,7 @@
    "percentile": 0.564103,
    "rho": -0.080364
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -20349,7 +20349,7 @@
    "percentile": 0.564103,
    "rho": 0.043117
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -20365,7 +20365,7 @@
   "n": 38,
   "effect": -0.074078,
   "effect_label": "Spearman rho",
-  "p": 0.656334,
+  "p": 0.656834,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20611,7 +20611,7 @@
    "percentile": 0.815789,
    "rho": -0.074078
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -20627,7 +20627,7 @@
   "n": 38,
   "effect": -0.073859,
   "effect_label": "Spearman rho",
-  "p": 0.660034,
+  "p": 0.658734,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 6 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20873,7 +20873,7 @@
    "percentile": 0.815789,
    "rho": -0.073859
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -20889,7 +20889,7 @@
   "n": 39,
   "effect": -0.299798,
   "effect_label": "Spearman rho",
-  "p": 0.061694,
+  "p": 0.069893,
   "summary_zh": "P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 3 months: rho = -0.30 (n=39)",
   "chart": {
@@ -21141,7 +21141,7 @@
    "percentile": 0.974359,
    "rho": -0.299798
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "weak",
   "extra": {}
  },
@@ -21157,7 +21157,7 @@
   "n": 39,
   "effect": -0.265385,
   "effect_label": "Spearman rho",
-  "p": 0.10139,
+  "p": 0.10319,
   "summary_zh": "P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 6 months: rho = -0.27 (n=39)",
   "chart": {
@@ -21409,7 +21409,7 @@
    "percentile": 0.974359,
    "rho": -0.265385
   },
-  "q": 0.698399,
+  "q": 0.708206,
   "grade": "noise",
   "extra": {}
  },
@@ -21425,7 +21425,7 @@
   "n": 36,
   "effect": -0.091634,
   "effect_label": "Spearman rho",
-  "p": 0.593641,
+  "p": 0.59944,
   "summary_zh": "VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 3 months: rho = -0.09 (n=36)",
   "chart": {
@@ -21659,7 +21659,7 @@
    "percentile": 0.916667,
    "rho": -0.091634
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -21675,7 +21675,7 @@
   "n": 36,
   "effect": 0.010039,
   "effect_label": "Spearman rho",
-  "p": 0.954005,
+  "p": 0.954505,
   "summary_zh": "VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 6 months: rho = +0.01 (n=36)",
   "chart": {
@@ -21909,7 +21909,7 @@
    "percentile": 0.916667,
    "rho": 0.010039
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -21925,7 +21925,7 @@
   "n": 39,
   "effect": -0.010881,
   "effect_label": "平均報酬差",
-  "p": 0.771223,
+  "p": 0.776522,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 3 months averaged +1.8%, up in 50%; Normal (35 years) averaged +2.8%, up in 69%; difference -1.1%",
   "chart": {
@@ -22153,7 +22153,7 @@
    "group_mean": 0.02844,
    "overall_mean": 0.027324
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -22169,7 +22169,7 @@
   "n": 39,
   "effect": 0.003127,
   "effect_label": "平均報酬差",
-  "p": 0.940506,
+  "p": 0.941006,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 6 months averaged +6.1%, up in 75%; Normal (35 years) averaged +5.8%, up in 74%; difference +0.3%",
   "chart": {
@@ -22397,7 +22397,7 @@
    "group_mean": 0.057866,
    "overall_mean": 0.058186
   },
-  "q": 0.990701,
+  "q": 0.992901,
   "grade": "noise",
   "extra": {}
  },
@@ -22413,7 +22413,7 @@
   "n": 39,
   "effect": 0.192944,
   "effect_label": "Spearman rho",
-  "p": 0.239676,
+  "p": 0.236776,
   "summary_zh": "殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 3 months: rho = +0.19 (n=39)",
   "chart": {
@@ -22665,7 +22665,7 @@
    "percentile": 0.641026,
    "rho": 0.192944
   },
-  "q": 0.91432,
+  "q": 0.903258,
   "grade": "noise",
   "extra": {}
  },
@@ -22681,7 +22681,7 @@
   "n": 39,
   "effect": 0.195374,
   "effect_label": "Spearman rho",
-  "p": 0.222978,
+  "p": 0.230377,
   "summary_zh": "殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 6 months: rho = +0.20 (n=39)",
   "chart": {
@@ -22933,7 +22933,7 @@
    "percentile": 0.641026,
    "rho": 0.195374
   },
-  "q": 0.884127,
+  "q": 0.903258,
   "grade": "noise",
   "extra": {}
  },
@@ -23184,7 +23184,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 2.916667,
@@ -23203,7 +23203,7 @@
   "n": 37,
   "effect": 0.619962,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0001,
+  "p": 0.0002,
   "summary_zh": "演講字數與年份 rho = +0.62; 1989-2000 平均 762 → 2014-2025 平均 1.16e+03",
   "summary_en": "Words vs year rho = +0.62; 1989-2000 mean 762 → 2014-2025 mean 1.16e+03",
   "chart": {
@@ -23438,7 +23438,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.000533,
   "grade": "significant",
   "extra": {
    "early_mean": 761.666667,
@@ -23457,7 +23457,7 @@
   "n": 37,
   "effect": 0.512091,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0012,
+  "p": 0.0022,
   "summary_zh": "每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37",
   "summary_en": "Laughs per 100 words vs year rho = +0.51; 1989-2000 mean 0.517 → 2014-2025 mean 1.37",
   "chart": {
@@ -23692,7 +23692,7 @@
    ]
   },
   "latest": null,
-  "q": 0.0024,
+  "q": 0.0044,
   "grade": "significant",
   "extra": {
    "early_mean": 0.517024,
@@ -23711,7 +23711,7 @@
   "n": 26,
   "effect": -0.243724,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.221078,
+  "p": 0.234177,
   "summary_zh": "體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7",
   "summary_en": "Weight (lb) vs year rho = -0.24; 1994-2002 mean 48.5 → 2018-2026 mean 43.7",
   "chart": {
@@ -23880,7 +23880,7 @@
    ]
   },
   "latest": null,
-  "q": 0.25266,
+  "q": 0.26763,
   "grade": "noise",
   "extra": {
    "early_mean": 48.5,
@@ -23899,7 +23899,7 @@
   "n": 38,
   "effect": 0.080948,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.614839,
+  "p": 0.630237,
   "summary_zh": "提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42",
   "summary_en": "Days early vs year rho = +0.08; 1989-2000 mean 2.33 → 2015-2026 mean 2.42",
   "chart": {
@@ -24140,7 +24140,7 @@
    ]
   },
   "latest": null,
-  "q": 0.614839,
+  "q": 0.630237,
   "grade": "noise",
   "extra": {
    "early_mean": 2.333333,
@@ -24159,7 +24159,7 @@
   "n": 32,
   "effect": 0.444247,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.011299,
+  "p": 0.011999,
   "summary_zh": "食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7",
   "summary_en": "Food name vs year rho = +0.44; 1987-2004 mean 0.1 → 2017-2026 mean 0.7",
   "chart": {
@@ -24364,7 +24364,7 @@
    ]
   },
   "latest": null,
-  "q": 0.018078,
+  "q": 0.019198,
   "grade": "significant",
   "extra": {
    "early_mean": 0.1,
@@ -24630,7 +24630,7 @@
    ]
   },
   "latest": null,
-  "q": 0.000267,
+  "q": 0.0004,
   "grade": "significant",
   "extra": {
    "early_mean": 0.0,
@@ -24649,7 +24649,7 @@
   "n": 37,
   "effect": 0.230893,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.166183,
+  "p": 0.171383,
   "summary_zh": "turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2",
   "summary_en": "Mentions of turkey vs year rho = +0.23; 1989-2000 mean 9.75 → 2014-2025 mean 11.2",
   "chart": {
@@ -24884,7 +24884,7 @@
    ]
   },
   "latest": null,
-  "q": 0.221578,
+  "q": 0.22851,
   "grade": "noise",
   "extra": {
    "early_mean": 9.75,
