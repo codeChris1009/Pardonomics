@@ -434,7 +434,7 @@ select:active,
   }
 }
 
-/* Every icon outside a chart shows its one word to the right (Icon's `word`); the tooltip adds the
+/* An icon may show one word to its right (Icon's `word`, which says where); the tooltip adds the
    longer explanation. Touch screens have no hover: a finger on the icon opens its tooltip and it
    stays briefly after the finger lifts (IconFx sets data-touch-open). Closed bubbles are not
    rendered at all. */

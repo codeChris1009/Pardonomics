@@ -54,10 +54,10 @@ const T = {
   verdict: { zh: "TL;DR 一句話結論", en: "The short version" },
 } satisfies Record<string, L>;
 
-const CTAS: { path: string; icon: IconName; word: L; name: L; hint: L; primary?: boolean }[] = [
-  { path: "/indicators", icon: "lab", primary: true, word: WORD.indicators, name: { zh: "Indicator Lab 指標實驗室", en: "Indicator Lab" }, hint: { zh: "全部指標, 可篩選與搜尋", en: "every indicator, filterable and searchable" } },
-  { path: "/turkeys", icon: "book", word: WORD.almanac, name: { zh: "火雞年鑑", en: "Turkey Almanac" }, hint: { zh: "1987 年起每一隻火雞", en: "every turkey since 1987" } },
-  { path: "/glossary", icon: "glossary", word: WORD.glossary, name: { zh: "Glossary 指標辭典", en: "Glossary" }, hint: { zh: "每個數值與指標代表什麼", en: "what every number and indicator means" } },
+const CTAS: { path: string; icon: IconName; name: L; hint: L; primary?: boolean }[] = [
+  { path: "/indicators", icon: "lab", primary: true, name: { zh: "Indicator Lab 指標實驗室", en: "Indicator Lab" }, hint: { zh: "全部指標, 可篩選與搜尋", en: "every indicator, filterable and searchable" } },
+  { path: "/turkeys", icon: "book", name: { zh: "火雞年鑑", en: "Turkey Almanac" }, hint: { zh: "1987 年起每一隻火雞", en: "every turkey since 1987" } },
+  { path: "/glossary", icon: "glossary", name: { zh: "Glossary 指標辭典", en: "Glossary" }, hint: { zh: "每個數值與指標代表什麼", en: "what every number and indicator means" } },
 ];
 
 export function homeMetadata(lang: Lang): Metadata {
@@ -94,11 +94,12 @@ export function HomePage({ lang }: { lang: Lang }) {
               <Tip key={c.path} label={`${c.name[lang]}: ${c.hint[lang]}`}>
                 <Link
                   href={to(lang, c.path)}
-                  className={`press inline-flex min-h-11 items-center justify-center gap-2 rounded-ctl px-4 text-sm font-semibold ${
+                  aria-label={c.name[lang]}
+                  className={`press inline-flex min-h-11 min-w-11 items-center justify-center rounded-ctl px-3 ${
                     c.primary ? "bg-brand text-brand-ink shadow-sm hover:shadow-md" : "border border-line bg-card hover:border-feather"
                   }`}
                 >
-                  <Icon name={c.icon} className="text-xl" word={c.word[lang]} />
+                  <Icon name={c.icon} className="text-xl" />
                 </Link>
               </Tip>
             ))}
