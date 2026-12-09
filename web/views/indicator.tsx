@@ -8,10 +8,11 @@ import { Tip } from "@/components/icon/Tip";
 import { IndicatorChart } from "@/components/IndicatorChart";
 import { Card, PageHeader } from "@/components/ui";
 import { load } from "@/lib/data";
-import { FAMILY_LABEL, GRADE_HINT, GRADE_LABEL, HORIZON_LABEL, pct, pValue, signed, splitTarget } from "@/lib/format";
+import { FAMILY_LABEL, FAMILY_WORD, GRADE_HINT, GRADE_LABEL, HORIZON_LABEL, pct, pValue, signed, splitTarget } from "@/lib/format";
 import { effectTerm, FAMILY_ICON, factorInfo, glossary } from "@/lib/glossary";
 import { alternates, type L, type Lang, pick, to } from "@/lib/i18n";
 import type { Chart, Indicator } from "@/lib/schemas";
+import { WORD } from "@/lib/words";
 
 export type IdParams = { params: Promise<{ id: string }> };
 
@@ -36,7 +37,6 @@ export async function indicatorMetadata({ params }: IdParams, lang: Lang): Promi
 const T = {
   crumbs: { zh: "麵包屑", en: "Breadcrumb" },
   lab: { zh: "回到 Indicator Lab 指標實驗室", en: "Back to the Indicator Lab" },
-  next: { zh: "下一層: 指標家族", en: "Next level: indicator family" },
   family: { zh: "在指標辭典看這個家族", en: "This family in the glossary" },
   explain: { zh: "這個指標在說什麼", en: "What this indicator says" },
   one: { zh: "一句話", en: "In one line" },
@@ -122,10 +122,9 @@ function layers(ind: Indicator, lang: Lang): Layer[] {
           <Tip label={T.json[lang]} align="start" className="mt-3">
             <a
               href={`/api/v1/indicators/${ind.id}`}
-              className="press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-1.5 text-xs text-brand hover:border-feather"
+              className="press inline-flex min-h-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-2 text-xs text-brand hover:border-feather"
             >
-              <Icon name="code" className="text-base" />
-              <span className="icon-label">{T.json[lang]}</span>
+              <Icon name="code" className="text-base" word={WORD.json[lang]} />
             </a>
           </Tip>
         </>
@@ -164,7 +163,7 @@ function variantLabel(ind: Indicator, lang: Lang): string {
   return target ? HORIZON_LABEL[lang][target.horizon] : pick(ind, "name", lang);
 }
 
-const CRUMB = "press inline-flex min-h-7 min-w-7 items-center justify-center gap-1 rounded-ctl hover:bg-card hover:text-ink";
+const CRUMB = "press inline-flex min-h-7 items-center justify-center gap-1 whitespace-nowrap rounded-ctl px-1 hover:bg-card hover:text-ink";
 
 export async function IndicatorPage({ params, lang }: IdParams & { lang: Lang }) {
   const ind = find((await params).id);
@@ -180,15 +179,15 @@ export async function IndicatorPage({ params, lang }: IdParams & { lang: Lang })
       <nav className="mb-4 flex items-center gap-1 text-xs text-ink-3" aria-label={T.crumbs[lang]}>
         <Tip label={T.lab[lang]} align="start">
           <Link href={to(lang, "/indicators")} className={CRUMB}>
-            <Icon name="lab" className="text-base" />
-            <span className="icon-label">{T.lab[lang]}</span>
+            <Icon name="lab" className="text-base" word={WORD.indicators[lang]} />
           </Link>
         </Tip>
-        <Icon name="chevron" className="text-xs" tip={T.next[lang]} />
+        <span aria-hidden className="px-0.5">
+          /
+        </span>
         <Tip label={`${T.family[lang]}: ${familyLabel}`}>
           <Link href={to(lang, `/glossary#${ind.family}`)} className={CRUMB}>
-            <Icon name={FAMILY_ICON[ind.family]} className="text-base" />
-            <span className="icon-label">{familyLabel}</span>
+            <Icon name={FAMILY_ICON[ind.family]} className="text-base" word={FAMILY_WORD[lang][ind.family]} />
           </Link>
         </Tip>
       </nav>
@@ -216,8 +215,8 @@ export async function IndicatorPage({ params, lang }: IdParams & { lang: Lang })
           {ind.latest && (
             <Card>
               <h2 className="flex items-center gap-2 text-sm font-semibold">
+                <Icon name="calendar" className="shrink-0 text-base text-ink-3" tip={T.latestTip[lang]} tipAlign="start" />
                 {lang === "zh" ? `今年 (${String(ind.latest.year)}) 落在哪?` : `Where does ${String(ind.latest.year)} sit?`}
-                <Icon name="calendar" className="text-base text-ink-3" tip={T.latestTip[lang]} tipAlign="end" />
               </h2>
               <p className="mt-2 text-sm text-ink-2">{latestText(ind.latest, lang)}</p>
             </Card>

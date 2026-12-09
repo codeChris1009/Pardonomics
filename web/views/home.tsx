@@ -9,6 +9,7 @@ import { TerrainLoader } from "@/components/TerrainLoader";
 import { Card, Section, Signed, Stat } from "@/components/ui";
 import { dataset } from "@/lib/data";
 import { GRADE_LABEL, HORIZONS, pct, plainPct } from "@/lib/format";
+import { WORD } from "@/lib/words";
 import { alternates, type L, type Lang, pick, to } from "@/lib/i18n";
 
 const T = {
@@ -53,10 +54,10 @@ const T = {
   verdict: { zh: "TL;DR 一句話結論", en: "The short version" },
 } satisfies Record<string, L>;
 
-const CTAS: { path: string; icon: IconName; name: L; hint: L; primary?: boolean }[] = [
-  { path: "/indicators", icon: "lab", primary: true, name: { zh: "Indicator Lab 指標實驗室", en: "Indicator Lab" }, hint: { zh: "全部指標, 可篩選與搜尋", en: "every indicator, filterable and searchable" } },
-  { path: "/turkeys", icon: "book", name: { zh: "火雞年鑑", en: "Turkey Almanac" }, hint: { zh: "1987 年起每一隻火雞", en: "every turkey since 1987" } },
-  { path: "/glossary", icon: "glossary", name: { zh: "Glossary 指標辭典", en: "Glossary" }, hint: { zh: "每個數值與指標代表什麼", en: "what every number and indicator means" } },
+const CTAS: { path: string; icon: IconName; word: L; name: L; hint: L; primary?: boolean }[] = [
+  { path: "/indicators", icon: "lab", primary: true, word: WORD.indicators, name: { zh: "Indicator Lab 指標實驗室", en: "Indicator Lab" }, hint: { zh: "全部指標, 可篩選與搜尋", en: "every indicator, filterable and searchable" } },
+  { path: "/turkeys", icon: "book", word: WORD.almanac, name: { zh: "火雞年鑑", en: "Turkey Almanac" }, hint: { zh: "1987 年起每一隻火雞", en: "every turkey since 1987" } },
+  { path: "/glossary", icon: "glossary", word: WORD.glossary, name: { zh: "Glossary 指標辭典", en: "Glossary" }, hint: { zh: "每個數值與指標代表什麼", en: "what every number and indicator means" } },
 ];
 
 export function homeMetadata(lang: Lang): Metadata {
@@ -93,12 +94,11 @@ export function HomePage({ lang }: { lang: Lang }) {
               <Tip key={c.path} label={`${c.name[lang]}: ${c.hint[lang]}`}>
                 <Link
                   href={to(lang, c.path)}
-                  className={`press inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-ctl px-3 text-sm font-semibold ${
+                  className={`press inline-flex min-h-11 items-center justify-center gap-2 rounded-ctl px-4 text-sm font-semibold ${
                     c.primary ? "bg-brand text-brand-ink shadow-sm hover:shadow-md" : "border border-line bg-card hover:border-feather"
                   }`}
                 >
-                  <Icon name={c.icon} className="text-xl" />
-                  <span className="icon-label">{c.name[lang]}</span>
+                  <Icon name={c.icon} className="text-xl" word={c.word[lang]} />
                 </Link>
               </Tip>
             ))}
@@ -163,16 +163,15 @@ export function HomePage({ lang }: { lang: Lang }) {
           <div className="mt-3 flex items-start justify-between gap-3">
             <p className="text-xs text-ink-3">
               {zh
-                ? `全部年份平均 ${pct(reading.overall_mean)}; 平均傾斜 ${pct(reading.mean_tilt)}, 大多數訊號的證據等級是「純屬巧合」, 請當成星座運勢看待`
-                : `All-years mean ${pct(reading.overall_mean)}; mean tilt ${pct(reading.mean_tilt)}. Most signals grade as pure chance, so read this like a horoscope`}
+                ? `全部年份平均 ${pct(reading.overall_mean)}; 平均傾斜 ${pct(reading.mean_tilt)}, 大多數訊號的證據等級是「巧合」, 請當成星座運勢看待`
+                : `All-years mean ${pct(reading.overall_mean)}; mean tilt ${pct(reading.mean_tilt)}. Most signals are graded Chance, so read this like a horoscope`}
             </p>
             <Tip label={`${T.tiltInfo[lang]}: ${T.tiltHint[lang]}`} align="end" className="shrink-0">
               <Link
                 href={to(lang, "/glossary#term-tilt")}
-                className="press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-1.5 text-xs text-brand hover:border-feather"
+                className="press inline-flex min-h-8 items-center justify-center gap-1.5 whitespace-nowrap rounded-ctl border border-line px-2 text-xs text-brand hover:border-feather"
               >
-                <Icon name="info" className="text-base" />
-                <span className="icon-label">{T.tiltInfo[lang]}</span>
+                <Icon name="info" className="text-base" word={WORD.info[lang]} />
               </Link>
             </Tip>
           </div>

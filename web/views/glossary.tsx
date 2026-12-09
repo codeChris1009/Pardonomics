@@ -6,10 +6,11 @@ import { Icon } from "@/components/icon/Icon";
 import { Tip } from "@/components/icon/Tip";
 import { PageHeader } from "@/components/ui";
 import { load } from "@/lib/data";
-import { assetLabel, FAMILY_LABEL, HORIZON_LABEL, splitTarget } from "@/lib/format";
+import { assetLabel, FAMILY_LABEL, FAMILY_WORD, HORIZON_LABEL, splitTarget } from "@/lib/format";
 import { FAMILY_ICON, factorInfo, factorKey, glossary, TERM_KEYS } from "@/lib/glossary";
 import { alternates, type L, type Lang, pick, to } from "@/lib/i18n";
 import { type Family, HorizonSchema, type Indicator } from "@/lib/schemas";
+import { WORD } from "@/lib/words";
 
 const ORDER: Family[] = ["gobblealpha", "turquant", "turketrics", "politics", "calendar", "kitchen", "macro", "trend", "spurious"];
 
@@ -32,7 +33,7 @@ function variantLabel(ind: Indicator, lang: Lang): string {
   return h.success ? HORIZON_LABEL[lang][h.data] : T.indicator[lang];
 }
 
-const CHIP = "press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl border border-line bg-card px-1.5 text-xs hover:border-feather";
+const CHIP = "press inline-flex min-h-8 items-center justify-center gap-1.5 whitespace-nowrap rounded-ctl border border-line bg-card px-2 text-xs hover:border-feather";
 
 export function glossaryMetadata(lang: Lang): Metadata {
   return { title: T.title[lang], description: T.description[lang], alternates: alternates(lang, "/glossary") };
@@ -58,15 +59,13 @@ export function GlossaryPage({ lang }: { lang: Lang }) {
       <nav aria-label={T.toc[lang]} className="mb-10 flex flex-wrap gap-2">
         <Tip label={`${T.terms[lang]}: ${T.termsTip[lang]}`} align="start">
           <a href="#terms" className={CHIP}>
-            <Icon name="info" className="text-base" />
-            <span className="icon-label">{T.terms[lang]}</span>
+            <Icon name="info" className="text-base" word={WORD.terms[lang]} />
           </a>
         </Tip>
         {ORDER.map((f) => (
           <Tip key={f} label={`${FAMILY_LABEL[lang][f]}: ${g.families[f].one}`}>
             <a href={`#${f}`} className={CHIP}>
-              <Icon name={FAMILY_ICON[f]} className="text-base" />
-              <span className="icon-label">{FAMILY_LABEL[lang][f]}</span>
+              <Icon name={FAMILY_ICON[f]} className="text-base" word={FAMILY_WORD[lang][f]} />
             </a>
           </Tip>
         ))}
@@ -74,8 +73,8 @@ export function GlossaryPage({ lang }: { lang: Lang }) {
 
       <section id="terms" className="scroll-mt-24">
         <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
+          <Icon name="info" className="shrink-0 text-xl text-brand" tip={T.termsTip[lang]} tipAlign="start" />
           {T.terms[lang]}
-          <Icon name="info" className="text-xl text-brand" tip={T.termsTip[lang]} tipAlign="end" />
         </h2>
         <ul className="mt-4 max-w-3xl">
           {TERM_KEYS.map((k) => {
@@ -91,8 +90,8 @@ export function GlossaryPage({ lang }: { lang: Lang }) {
         return (
           <section key={family} id={family} className="mt-14 scroll-mt-24">
             <h2 className="flex items-center gap-2 font-display text-2xl font-semibold tracking-tight">
+              <Icon name={FAMILY_ICON[family]} className="shrink-0 text-xl text-brand" tip={info.one} tipAlign="start" />
               {FAMILY_LABEL[lang][family]}
-              <Icon name={FAMILY_ICON[family]} className="text-xl text-brand" tip={info.one} tipAlign="end" />
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">
               {info.one}; {info.read}

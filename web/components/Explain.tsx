@@ -2,6 +2,7 @@
 
 import { type ReactNode, useId, useState } from "react";
 import type { L } from "@/lib/i18n";
+import { WORD } from "@/lib/words";
 import { Icon } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
 import { useLang } from "./LangProvider";
@@ -20,9 +21,9 @@ const T = {
   showHow: { zh: "展開最深一層: 怎麼算", en: "Deepest layer: how it is computed" },
 } satisfies Record<string, L>;
 
-/** Square icon button; its label is in the tooltip (and visible on touch screens). */
+/** An icon button with its one word; the tooltip says where it leads. */
 const ICON_BUTTON =
-  "press inline-flex min-h-8 min-w-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-1.5 text-xs text-ink hover:border-feather";
+  "press inline-flex min-h-8 items-center justify-center gap-1.5 rounded-ctl border border-line px-2 text-xs text-ink hover:border-feather";
 
 export type Layer = {
   /** Short heading of this depth, e.g. "一句話", "怎麼讀", "怎麼算". */
@@ -44,10 +45,10 @@ export function Explain({ title, layers, className = "" }: { title: string; laye
     <section className={`rounded-box border border-line bg-card p-4 sm:p-5 ${className}`} aria-labelledby={`${id}-t`}>
       <header className="flex items-center justify-between gap-3">
         <h2 id={`${id}-t`} className="flex items-center gap-2 text-sm font-semibold">
-          {title}
-          <Tip label={T.layered[lang]}>
+          <Tip label={T.layered[lang]} align="start">
             <Icon name="depth" className="text-base text-brand" />
           </Tip>
+          {title}
         </h2>
         <ol className="flex items-center gap-1" aria-label={`${T.depth[lang]} ${depth} / ${layers.length}`}>
           {layers.map((l, i) => (
@@ -79,16 +80,14 @@ export function Explain({ title, layers, className = "" }: { title: string; laye
               aria-controls={`${id}-${depth}`}
               className={ICON_BUTTON}
             >
-              <Icon name="chevron-down" className="text-base" />
-              <span className="icon-label">{`${T.deeper[lang]}: ${next.title}`}</span>
+              <Icon name="chevron-down" className="text-base" word={WORD.deeper[lang]} />
             </button>
           </Tip>
         )}
         {depth > 1 && (
           <Tip label={T.collapse[lang]}>
             <button type="button" onClick={() => setDepth(1)} className={`${ICON_BUTTON} border-transparent text-ink-3`}>
-              <Icon name="collapse" className="text-base" />
-              <span className="icon-label">{T.collapse[lang]}</span>
+              <Icon name="collapse" className="text-base" word={WORD.collapse[lang]} />
             </button>
           </Tip>
         )}
@@ -111,18 +110,19 @@ export function TermList({ items, className = "" }: { items: TermItem[]; classNa
         const panel = `${id}-${it.key}`;
         return (
           <div key={it.key} className="col-span-2 grid grid-cols-subgrid items-center">
-            <dt className="flex min-w-0 items-center gap-1 text-ink-3">
-              <span className="truncate">{it.term}</span>
-              <Tip label={isOpen ? T.hide[lang] : `${T.what[lang]}${it.term}`}>
+            <dt className="flex min-w-0 items-center text-ink-3">
+              {/* The term is the button's own text, so the info icon needs no separate word */}
+              <Tip label={isOpen ? T.hide[lang] : `${T.what[lang]}${it.term}`} align="start" className="min-w-0 max-w-full">
                 <button
                   type="button"
                   aria-expanded={isOpen}
                   aria-controls={panel}
                   aria-label={`${T.what[lang]}${it.term}`}
                   onClick={() => setOpen(isOpen ? null : it.key)}
-                  className={`press -m-1 grid size-7 place-items-center rounded-ctl ${isOpen ? "text-brand" : "text-ink-3 hover:text-ink"}`}
+                  className={`press inline-flex min-h-7 max-w-full items-center gap-1 rounded-ctl text-left ${isOpen ? "text-brand" : "hover:text-ink"}`}
                 >
-                  <Icon name="info" className="text-[15px]" />
+                  <Icon name="info" className="shrink-0 text-[15px]" />
+                  <span className="truncate">{it.term}</span>
                 </button>
               </Tip>
             </dt>
@@ -195,8 +195,12 @@ export function Entry({
             </div>
             <Tip label={depth > 1 ? T.hideHow[lang] : T.showHow[lang]} align="start" className="mt-3">
               <button type="button" onClick={() => setDepth(depth > 1 ? 1 : 2)} aria-expanded={depth > 1} className={ICON_BUTTON}>
-                <Icon key={depth > 1 ? "collapse" : "depth"} name={depth > 1 ? "collapse" : "depth"} className="icon-swap text-base" />
-                <span className="icon-label">{depth > 1 ? T.hideHow[lang] : T.showHow[lang]}</span>
+                <Icon
+                  key={depth > 1 ? "collapse" : "depth"}
+                  name={depth > 1 ? "collapse" : "depth"}
+                  className="icon-swap text-base"
+                  word={depth > 1 ? WORD.collapse[lang] : WORD.math[lang]}
+                />
               </button>
             </Tip>
           </div>

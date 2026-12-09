@@ -28,9 +28,10 @@ export function pValue(p: number | null | undefined): string {
   return p < 0.001 ? "< 0.001" : p.toFixed(3);
 }
 
+/** Grade names, one word each since they sit beside the grade icons (words.test.ts). */
 export const GRADE_LABEL: L<Record<Grade, string>> = {
-  zh: { significant: "統計顯著", fragile: "可能是巧合", weak: "微弱", noise: "純屬巧合" },
-  en: { significant: "Significant", fragile: "Likely chance", weak: "Weak", noise: "Pure chance" },
+  zh: { significant: "顯著", fragile: "存疑", weak: "微弱", noise: "巧合" },
+  en: { significant: "Significant", fragile: "Fragile", weak: "Weak", noise: "Chance" },
 };
 
 export const GRADE_HINT: L<Record<Grade, string>> = {
@@ -70,6 +71,32 @@ export const FAMILY_LABEL: L<Record<Family, string>> = {
     macro: "Macro backdrop",
     trend: "Long-run trends",
     spurious: "Spurious correlations",
+  },
+};
+
+/** The word beside a family icon; FAMILY_LABEL stays the full name for headings and tooltips. */
+export const FAMILY_WORD: L<Record<Family, string>> = {
+  zh: {
+    gobblealpha: "Alpha",
+    turquant: "火雞",
+    turketrics: "演講",
+    politics: "政治",
+    calendar: "日曆",
+    kitchen: "廚房",
+    macro: "總經",
+    trend: "趨勢",
+    spurious: "偽相關",
+  },
+  en: {
+    gobblealpha: "Alpha",
+    turquant: "Turkey",
+    turketrics: "Speech",
+    politics: "Politics",
+    calendar: "Calendar",
+    kitchen: "Kitchen",
+    macro: "Macro",
+    trend: "Trend",
+    spurious: "Spurious",
   },
 };
 
