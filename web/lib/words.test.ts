@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { FAMILY_WORD, GRADE_LABEL } from "./format";
 import { LANGS } from "./i18n";
-import { LANG_NAME, THEME_WORD, WORD } from "./words";
+import { WORD } from "./words";
 
 /** Letters and digits only: no spaces or punctuation, so a label cannot join several words. */
 const ONE_WORD = /^[\p{L}\p{N}]+$/u;
@@ -15,8 +15,6 @@ function iconWords(): [string, string][] {
     for (const [key, word] of Object.entries(WORD)) out.push([`WORD.${key}.${lang}`, word[lang]]);
     for (const [key, word] of Object.entries(FAMILY_WORD[lang])) out.push([`FAMILY_WORD.${lang}.${key}`, word]);
     for (const [key, word] of Object.entries(GRADE_LABEL[lang])) out.push([`GRADE_LABEL.${lang}.${key}`, word]);
-    for (const [key, word] of Object.entries(THEME_WORD[lang])) out.push([`THEME_WORD.${lang}.${key}`, word]);
-    out.push([`LANG_NAME.${lang}`, LANG_NAME[lang]]);
   }
   return out;
 }

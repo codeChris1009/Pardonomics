@@ -375,8 +375,9 @@ export const ICON_FX: Record<IconName, Fx> = Object.fromEntries(
  */
 /**
  * `word` is the one word shown to the right of the icon (lib/words.ts), so a glance tells what it
- * is or does; the control around it lays the two out (inline-flex with a gap). Icons inside a
- * chart, or beside a heading or link text that already names them, go without one.
+ * is or does; the control around it lays the two out (inline-flex with a gap). Icons on a chart or
+ * a chart card, the home hero links, the language switch and the color mode go without one, as do
+ * icons beside a heading or link text that already names them.
  */
 export function Icon({
   name,

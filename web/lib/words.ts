@@ -21,7 +21,6 @@ export const WORD = {
   menu: { zh: "選單", en: "Menu" },
   close: { zh: "關閉", en: "Close" },
   all: { zh: "全部", en: "All" },
-  details: { zh: "細節", en: "Details" },
   info: { zh: "說明", en: "Info" },
   deeper: { zh: "深入", en: "Deeper" },
   collapse: { zh: "收合", en: "Collapse" },
@@ -30,12 +29,3 @@ export const WORD = {
   terms: { zh: "名詞", en: "Terms" },
   untested: { zh: "未檢定", en: "Untested" },
 } satisfies Record<string, L>;
-
-/** The language a switch leads to, written in that language. */
-export const LANG_NAME: L = { zh: "中文", en: "English" };
-
-/** The color mode the theme toggle is in. */
-export const THEME_WORD: L<Record<"system" | "light" | "dark", string>> = {
-  zh: { system: "系統", light: "淺色", dark: "深色" },
-  en: { system: "System", light: "Light", dark: "Dark" },
-};

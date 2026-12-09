@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { type L, type Lang, switchTo, to } from "@/lib/i18n";
-import { LANG_NAME, WORD } from "@/lib/words";
+import { WORD } from "@/lib/words";
 import { Icon, type IconName } from "./icon/Icon";
 import { Tip } from "./icon/Tip";
 import { ThemeToggle } from "./ThemeToggle";
@@ -30,9 +30,10 @@ const T = {
   lang: { zh: "Switch to English", en: "切換為繁體中文" },
 } satisfies Record<string, L>;
 
-/** Every control is an icon and its one word. The links sit in the bar from xl up; below that
- * they, the language switch and the color mode fold into the menu, which keeps a phone's bar to
- * the brand and the menu button. */
+/** The brand, the links and the menu button are an icon and its one word; the language switch and
+ * the color mode are bare icons named by their aria-label and tooltip. The links sit in the bar
+ * from xl up; below that they, the language switch and the color mode fold into the menu, which
+ * keeps a phone's bar to the brand and the menu button. */
 export function Nav({ lang }: { lang: Lang }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -105,10 +106,10 @@ export function Nav({ lang }: { lang: Lang }) {
                 href={switchTo(path, other)}
                 hrefLang={other === "zh" ? "zh-Hant" : "en"}
                 aria-label={T.lang[lang]}
-                className={control}
+                className="grid size-9 place-items-center rounded-ctl border border-line text-ink-2 hover:border-feather hover:text-ink"
                 onClick={close}
               >
-                <Icon name="globe" className="text-lg" word={LANG_NAME[other]} />
+                <Icon name="globe" className="text-lg" />
               </Link>
             </Tip>
             <ThemeToggle lang={lang} />
