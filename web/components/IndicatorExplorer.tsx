@@ -146,7 +146,7 @@ export function IndicatorExplorer({ indicators }: { indicators: Indicator[] }) {
       <p className="mt-4 text-xs text-ink-3" aria-live="polite">
         {shown.length} {T.count[lang]}
       </p>
-      <div key={`${family}-${[...grades].join()}-${horizon}-${query}`} className="fade-in mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div key={`${family}-${[...grades].join()}-${horizon}-${query}`} className="fade-in mt-3 grid gap-4 sm:grid-cols-2">
         {shown.map((i) => (
           <IndicatorCard key={i.id} indicator={i} lang={lang} />
         ))}

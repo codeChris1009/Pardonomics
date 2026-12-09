@@ -53,7 +53,7 @@ export function TrendsPage({ lang }: { lang: Lang }) {
       </PageHeader>
 
       <Section icon="trend" title={T.trends[lang]} lead={T.trendsLead[lang]}>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2">
           {trends.map((i) => (
             <IndicatorCard key={i.id} indicator={i} lang={lang} />
           ))}
