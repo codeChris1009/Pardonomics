@@ -11,7 +11,7 @@ import pytest
 from pardonomics import http
 from pardonomics.http import FetchError
 from pardonomics.sources import transcripts, wikidata
-from pardonomics.sources.markets import parse_fred
+from pardonomics.sources.markets import CrossValidationError, parse_fred, parse_yahoo
 
 TRANSCRIPT_HTML = """<html><head><title>Remarks at the Thanksgiving Turkey Presentation Ceremony |
 The American Presidency Project</title></head><body>
@@ -62,6 +62,44 @@ def test_term_on_requires_exactly_one_president() -> None:
 def test_parse_fred_skips_missing_values() -> None:
     s = parse_fred(b"observation_date,SP500\n2024-11-27,6000.5\n2024-11-28,\n2024-11-29,6032.4\n")
     assert len(s) == 2
+
+
+def _yahoo_chart(
+    closes: list[float], adjclose: list[float], dividends: dict[int, float] | None = None
+) -> bytes:
+    """Yahoo chart JSON for trading days from Monday 2024-12-02; `dividends` maps the index of
+    the ex-dividend day to the amount."""
+    opens = [
+        int(dt.datetime(2024, 12, 2 + i, 14, 30, tzinfo=dt.UTC).timestamp())
+        for i in range(len(closes))
+    ]
+    paid = {str(opens[i]): {"amount": a, "date": opens[i]} for i, a in (dividends or {}).items()}
+    result = {
+        "meta": {"symbol": "HRL", "gmtoffset": -18000},
+        "timestamp": opens,
+        "events": {"dividends": paid},
+        "indicators": {"quote": [{"close": closes}], "adjclose": [{"adjclose": adjclose}]},
+    }
+    return json.dumps({"chart": {"result": [result]}}).encode()
+
+
+def test_adjclose_scales_closes_before_each_ex_dividend_day() -> None:
+    # The 1.1 dividend goes ex on day 2, so earlier closes scale by 1 - 1.1 / 11 = 0.9.
+    s = parse_yahoo(_yahoo_chart([10, 11, 12, 10.5], [9, 9.9, 12, 10.5], {2: 1.1}), "adjclose")
+    assert s.values == pytest.approx((9, 9.9, 12, 10.5))
+
+
+def test_adjclose_history_ignores_yahoos_float32_noise() -> None:
+    # Yahoo recomputes its adjclose on every request and the same days come back ~1e-6 apart.
+    today = _yahoo_chart([10, 11, 12], [9.0000012, 9.8999991, 12], {2: 1.1})
+    tomorrow = _yahoo_chart([10, 11, 12, 10.5], [8.9999989, 9.9000013, 12.0000008, 10.5], {2: 1.1})
+    assert parse_yahoo(tomorrow, "adjclose").values[:3] == parse_yahoo(today, "adjclose").values
+
+
+def test_adjclose_must_agree_with_yahoos_own() -> None:
+    # Yahoo's adjclose reflects a dividend that is missing from the events.
+    with pytest.raises(CrossValidationError):
+        parse_yahoo(_yahoo_chart([10, 11, 12, 10.5], [9, 9.9, 12, 10.5]), "adjclose")
 
 
 def test_fetch_falls_back_to_cache(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
