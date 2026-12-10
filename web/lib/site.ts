@@ -6,4 +6,6 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://pardonomics.susx.workers.dev",
   repo: process.env.NEXT_PUBLIC_REPO_URL ?? "https://github.com/codeChris1009/Pardonomics",
   apiDocs: "/api/docs",
+  /** The link preview picture; the portfolio takes it and serves it at an address that stays */
+  ogImage: "https://susx-meiou.susx.workers.dev/og/Pardonomics.jpg",
 };

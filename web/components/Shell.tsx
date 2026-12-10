@@ -40,7 +40,12 @@ export function shellMetadata(lang: Lang): Metadata {
     metadataBase: new URL(SITE.url),
     title: { default: SITE.name[lang], template: `%s | ${SITE.name[lang]}` },
     description: T.description[lang],
-    openGraph: { type: "website", siteName: SITE.name[lang], locale: lang === "zh" ? "zh_TW" : "en_US" },
+    openGraph: {
+      type: "website",
+      siteName: SITE.name[lang],
+      locale: lang === "zh" ? "zh_TW" : "en_US",
+      images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: SITE.name[lang] }],
+    },
   };
 }
 
