@@ -1,4 +1,4 @@
-# Pardonomics automatic update: season 2026 (2026-12-09)
+# Pardonomics automatic update: season 2026 (2026-12-10)
 
 ## Sources
 - govinfo: 0 values
@@ -15,3 +15,6 @@ No changes.
 
 ## Kept values that other sources disagree with
 None.
+
+## Missing after the season should be complete
+- ceremonies.transcript_url 2026: empty
