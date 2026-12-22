@@ -36,6 +36,8 @@ HTTP_TIMEOUT_S = 30
 """Per-request timeout."""
 MAX_RETRY_AFTER_S = 120
 """Upper bound on honoring a server's Retry-After header."""
+REFUSED_CACHE_MAX_AGE_S = 7 * 24 * 3600
+"""Oldest download that may stand in when a server answers 403; past it the build fails."""
 DEFAULT_USER_AGENT = "Mozilla/5.0 (Pardonomics data build)"
 """User agent for market data endpoints."""
 WIKIMEDIA_USER_AGENT = "PardonomicsDataBuild/0.1 (open-data research pipeline)"
