@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
+import time
 import urllib.error
 from email.message import Message
 from pathlib import Path
@@ -9,6 +11,7 @@ from pathlib import Path
 import pytest
 
 from pardonomics import http
+from pardonomics.config import REFUSED_CACHE_MAX_AGE_S
 from pardonomics.http import FetchError
 from pardonomics.sources import transcripts, wikidata
 from pardonomics.sources.markets import CrossValidationError, parse_fred, parse_yahoo
@@ -120,6 +123,33 @@ def test_fetch_raises_on_client_error(tmp_path: Path, monkeypatch: pytest.Monkey
         raise urllib.error.HTTPError(url, 404, "nf", Message(), None)
 
     monkeypatch.setattr(http, "_get", not_found)
+    with pytest.raises(urllib.error.HTTPError):
+        http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path)
+
+
+def _refuse(url: str, accept: str, user_agent: str) -> bytes:
+    raise urllib.error.HTTPError(url, 403, "Forbidden", Message(), None)
+
+
+def test_fetch_uses_a_recent_cache_when_refused(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # FRED answered 403 to GitHub runners on 2026-12-19 and 12-20 for a URL that was correct.
+    (tmp_path / "x.csv").write_bytes(b"cached")
+    monkeypatch.setattr(http, "_get", _refuse)
+    assert http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path) == b"cached"
+
+
+def test_fetch_raises_when_refused_without_a_recent_cache(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(http, "_get", _refuse)
+    with pytest.raises(urllib.error.HTTPError):
+        http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path)
+    old = tmp_path / "x.csv"
+    old.write_bytes(b"stale")
+    downloaded = time.time() - (REFUSED_CACHE_MAX_AGE_S + 60)
+    os.utime(old, (downloaded, downloaded))
     with pytest.raises(urllib.error.HTTPError):
         http.fetch("https://example.invalid", "x.csv", cache_dir=tmp_path)
 
