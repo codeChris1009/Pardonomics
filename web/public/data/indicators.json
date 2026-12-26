@@ -1356,7 +1356,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "fragile",
   "extra": {
    "mean": 0.007087,
@@ -3501,7 +3501,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {
    "mean": 0.005772,
@@ -4862,7 +4862,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {
    "mean": 0.028999,
@@ -5088,7 +5088,7 @@
    ]
   },
   "latest": null,
-  "q": 0.907102,
+  "q": 0.891815,
   "grade": "noise",
   "extra": {
    "mean": 0.048891,
@@ -6449,7 +6449,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {
    "mean": 0.114741,
@@ -7163,7 +7163,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "fragile",
   "extra": {
    "mean": 0.063013,
@@ -7932,7 +7932,7 @@
    ]
   },
   "latest": null,
-  "q": 0.722072,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {
    "mean": -0.017056,
@@ -8629,14 +8629,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for Thanksgiving week (Tue to Black Friday): does it beat buying on a random day of the same year?",
   "target": "btc:tw",
   "n": 13,
-  "effect": 0.009803,
+  "effect": 0.009816,
   "effect_label": "超額報酬",
-  "p": 0.531747,
+  "p": 0.525747,
   "summary_zh": "感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%",
   "summary_en": "After Thanksgiving, Thanksgiving week (Tue to Black Friday) averaged +1.4% (up in 69% of years); a random start in the same year averaged +0.4% (up in 54%); GobbleAlpha +1.0%",
   "chart": {
    "type": "bars",
-   "baseline": 0.004439,
+   "baseline": 0.004426,
    "points": [
     {
      "year": 2014,
@@ -8711,8 +8711,8 @@
   "extra": {
    "mean": 0.014242,
    "hit": 0.692308,
-   "baseline_mean": 0.004439,
-   "baseline_hit": 0.539062
+   "baseline_mean": 0.004426,
+   "baseline_hit": 0.539165
   }
  },
  {
@@ -8725,14 +8725,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 1 month: does it beat buying on a random day of the same year?",
   "target": "btc:1m",
   "n": 13,
-  "effect": 0.043532,
+  "effect": 0.04373,
   "effect_label": "超額報酬",
-  "p": 0.422158,
+  "p": 0.420758,
   "summary_zh": "感恩節後 1 個月 平均 +9.1% (上漲 46% 的年份), 同年隨機一天買進平均 +4.7% (上漲 56%), GobbleAlpha +4.4%",
   "summary_en": "After Thanksgiving, 1 month averaged +9.1% (up in 46% of years); a random start in the same year averaged +4.7% (up in 56%); GobbleAlpha +4.4%",
   "chart": {
    "type": "bars",
-   "baseline": 0.047088,
+   "baseline": 0.047424,
    "points": [
     {
      "year": 2014,
@@ -8797,7 +8797,7 @@
     {
      "year": 2026,
      "label": "Freedom",
-     "value": -0.181211
+     "value": -0.174269
     }
    ]
   },
@@ -8805,10 +8805,10 @@
   "q": 0.994901,
   "grade": "noise",
   "extra": {
-   "mean": 0.090621,
+   "mean": 0.091155,
    "hit": 0.461538,
-   "baseline_mean": 0.047088,
-   "baseline_hit": 0.560746
+   "baseline_mean": 0.047424,
+   "baseline_hit": 0.56062
   }
  },
  {
@@ -8821,14 +8821,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 3 months: does it beat buying on a random day of the same year?",
   "target": "btc:3m",
   "n": 12,
-  "effect": 0.025837,
+  "effect": 0.025799,
   "effect_label": "超額報酬",
-  "p": 0.780522,
+  "p": 0.781122,
   "summary_zh": "感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%",
   "summary_en": "After Thanksgiving, 3 months averaged +21.4% (up in 58% of years); a random start in the same year averaged +18.8% (up in 59%); GobbleAlpha +2.6%",
   "chart": {
    "type": "bars",
-   "baseline": 0.187719,
+   "baseline": 0.187758,
    "points": [
     {
      "year": 2014,
@@ -8898,7 +8898,7 @@
   "extra": {
    "mean": 0.213556,
    "hit": 0.583333,
-   "baseline_mean": 0.187719,
+   "baseline_mean": 0.187758,
    "baseline_hit": 0.590689
   }
  },
@@ -8912,14 +8912,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 6 months: does it beat buying on a random day of the same year?",
   "target": "btc:6m",
   "n": 12,
-  "effect": -0.047143,
+  "effect": -0.047189,
   "effect_label": "超額報酬",
   "p": 0.879112,
   "summary_zh": "感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%",
   "summary_en": "After Thanksgiving, 6 months averaged +42.5% (up in 67% of years); a random start in the same year averaged +47.2% (up in 65%); GobbleAlpha -4.7%",
   "chart": {
    "type": "bars",
-   "baseline": 0.47206,
+   "baseline": 0.472106,
    "points": [
     {
      "year": 2014,
@@ -8989,7 +8989,7 @@
   "extra": {
    "mean": 0.424917,
    "hit": 0.666667,
-   "baseline_mean": 0.47206,
+   "baseline_mean": 0.472106,
    "baseline_hit": 0.650097
   }
  },
@@ -9003,14 +9003,14 @@
   "question_en": "Buy Bitcoin after Thanksgiving and hold for 12 months: does it beat buying on a random day of the same year?",
   "target": "btc:12m",
   "n": 12,
-  "effect": 0.052127,
+  "effect": 0.052618,
   "effect_label": "超額報酬",
-  "p": 0.774723,
-  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +130.8% (上漲 71%), GobbleAlpha +5.2%",
-  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +130.8% (up in 71%); GobbleAlpha +5.2%",
+  "p": 0.775322,
+  "summary_zh": "感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +130.8% (上漲 71%), GobbleAlpha +5.3%",
+  "summary_en": "After Thanksgiving, 12 months averaged +136.0% (up in 58% of years); a random start in the same year averaged +130.8% (up in 71%); GobbleAlpha +5.3%",
   "chart": {
    "type": "bars",
-   "baseline": 1.308255,
+   "baseline": 1.307764,
    "points": [
     {
      "year": 2014,
@@ -9080,8 +9080,8 @@
   "extra": {
    "mean": 1.360382,
    "hit": 0.583333,
-   "baseline_mean": 1.308255,
-   "baseline_hit": 0.70544
+   "baseline_mean": 1.307764,
+   "baseline_hit": 0.705268
   }
  },
  {
@@ -9096,7 +9096,7 @@
   "n": 25,
   "effect": 0.148842,
   "effect_label": "Spearman rho",
-  "p": 0.466953,
+  "p": 0.466853,
   "summary_zh": "體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 3 months: rho = +0.15 (n=25)",
   "chart": {
@@ -9280,7 +9280,7 @@
   "n": 25,
   "effect": 0.098065,
   "effect_label": "Spearman rho",
-  "p": 0.646135,
+  "p": 0.629537,
   "summary_zh": "體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)",
   "summary_en": "Rank correlation of Weight (lb) with the S&P 500 return over the next 6 months: rho = +0.10 (n=25)",
   "chart": {
@@ -9464,7 +9464,7 @@
   "n": 31,
   "effect": -0.006544,
   "effect_label": "平均報酬差",
-  "p": 0.80302,
+  "p": 0.80042,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%",
   "summary_en": "Food name (15 years): S&P 500 over the next 3 months averaged +1.5%, up in 67%; Other name (16 years) averaged +2.2%, up in 56%; difference -0.7%",
   "chart": {
@@ -9668,7 +9668,7 @@
   "n": 31,
   "effect": -0.020703,
   "effect_label": "平均報酬差",
-  "p": 0.480952,
+  "p": 0.480452,
   "summary_zh": "食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%",
   "summary_en": "Food name (15 years): S&P 500 over the next 6 months averaged +3.8%, up in 73%; Other name (16 years) averaged +5.9%, up in 69%; difference -2.1%",
   "chart": {
@@ -9872,7 +9872,7 @@
   "n": 31,
   "effect": 0.010818,
   "effect_label": "平均報酬差",
-  "p": 0.729227,
+  "p": 0.730727,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 3 months averaged +2.7%, up in 43%; Other name (24 years) averaged +1.6%, up in 67%; difference +1.1%",
   "chart": {
@@ -10076,7 +10076,7 @@
   "n": 31,
   "effect": -0.016317,
   "effect_label": "平均報酬差",
-  "p": 0.642336,
+  "p": 0.650035,
   "summary_zh": "愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%",
   "summary_en": "Patriotic name (7 years): S&P 500 over the next 6 months averaged +3.6%, up in 57%; Other name (24 years) averaged +5.2%, up in 75%; difference -1.6%",
   "chart": {
@@ -10280,7 +10280,7 @@
   "n": 37,
   "effect": 0.048203,
   "effect_label": "平均報酬差",
-  "p": 0.087291,
+  "p": 0.091191,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 3 months averaged +6.2%, up in 88%; Named (29 years) averaged +1.4%, up in 59%; difference +4.8%",
   "chart": {
@@ -10498,7 +10498,7 @@
    "group_mean": 0.013927,
    "overall_mean": 0.027324
   },
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {}
  },
@@ -10514,7 +10514,7 @@
   "n": 37,
   "effect": 0.050757,
   "effect_label": "平均報酬差",
-  "p": 0.108089,
+  "p": 0.106289,
   "summary_zh": "無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%",
   "summary_en": "Unnamed (8 years): S&P 500 over the next 6 months averaged +9.5%, up in 88%; Named (29 years) averaged +4.4%, up in 69%; difference +5.1%",
   "chart": {
@@ -10732,7 +10732,7 @@
    "group_mean": 0.04425,
    "overall_mean": 0.058186
   },
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {}
  },
@@ -10748,7 +10748,7 @@
   "n": 31,
   "effect": 0.033667,
   "effect_label": "Spearman rho",
-  "p": 0.858514,
+  "p": 0.858014,
   "summary_zh": "字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 3 months: rho = +0.03 (n=31)",
   "chart": {
@@ -10968,7 +10968,7 @@
   "n": 31,
   "effect": -0.211294,
   "effect_label": "Spearman rho",
-  "p": 0.263474,
+  "p": 0.255474,
   "summary_zh": "字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)",
   "summary_en": "Rank correlation of Letters with the S&P 500 return over the next 6 months: rho = -0.21 (n=31)",
   "chart": {
@@ -11172,7 +11172,7 @@
    "percentile": 0.83871,
    "rho": -0.211294
   },
-  "q": 0.935786,
+  "q": 0.921225,
   "grade": "noise",
   "extra": {}
  },
@@ -11188,7 +11188,7 @@
   "n": 25,
   "effect": 0.010409,
   "effect_label": "平均報酬差",
-  "p": 0.731027,
+  "p": 0.731627,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 3 months averaged +1.8%, up in 60%; Other pair (10 years) averaged +0.8%, up in 60%; difference +1.0%",
   "chart": {
@@ -11362,7 +11362,7 @@
   "n": 25,
   "effect": -0.014502,
   "effect_label": "平均報酬差",
-  "p": 0.655634,
+  "p": 0.662734,
   "summary_zh": "湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%",
   "summary_en": "Set phrase (15 years): S&P 500 over the next 6 months averaged +3.5%, up in 73%; Other pair (10 years) averaged +5.0%, up in 70%; difference -1.5%",
   "chart": {
@@ -11536,7 +11536,7 @@
   "n": 28,
   "effect": 0.033043,
   "effect_label": "平均報酬差",
-  "p": 0.263074,
+  "p": 0.259374,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 3 months averaged +5.1%, up in 86%; Other states (21 years) averaged +1.8%, up in 62%; difference +3.3%",
   "chart": {
@@ -11709,7 +11709,7 @@
    "group_mean": 0.017717,
    "overall_mean": 0.027324
   },
-  "q": 0.935786,
+  "q": 0.921225,
   "grade": "noise",
   "extra": {}
  },
@@ -11725,7 +11725,7 @@
   "n": 28,
   "effect": -0.005543,
   "effect_label": "平均報酬差",
-  "p": 0.884512,
+  "p": 0.887311,
   "summary_zh": "明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%",
   "summary_en": "Minnesota (7 years): S&P 500 over the next 6 months averaged +5.3%, up in 57%; Other states (21 years) averaged +5.9%, up in 76%; difference -0.6%",
   "chart": {
@@ -11914,7 +11914,7 @@
   "n": 38,
   "effect": 0.000287,
   "effect_label": "平均報酬差",
-  "p": 0.991001,
+  "p": 0.991301,
   "summary_zh": "大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%",
   "summary_en": "University (9 years): S&P 500 over the next 3 months averaged +2.6%, up in 67%; Not university (29 years) averaged +2.6%, up in 66%; difference +0.0%",
   "chart": {
@@ -12153,7 +12153,7 @@
   "n": 38,
   "effect": -0.002471,
   "effect_label": "平均報酬差",
-  "p": 0.935906,
+  "p": 0.934107,
   "summary_zh": "大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%",
   "summary_en": "University (9 years): S&P 500 over the next 6 months averaged +5.3%, up in 78%; Not university (29 years) averaged +5.5%, up in 72%; difference -0.2%",
   "chart": {
@@ -12392,7 +12392,7 @@
   "n": 37,
   "effect": -0.305891,
   "effect_label": "Spearman rho",
-  "p": 0.071493,
+  "p": 0.065593,
   "summary_zh": "笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 3 months: rho = -0.31 (n=37)",
   "chart": {
@@ -12627,7 +12627,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {}
  },
@@ -12643,7 +12643,7 @@
   "n": 37,
   "effect": -0.266986,
   "effect_label": "Spearman rho",
-  "p": 0.114089,
+  "p": 0.110889,
   "summary_zh": "笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -12878,7 +12878,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {}
  },
@@ -12894,7 +12894,7 @@
   "n": 37,
   "effect": -0.066856,
   "effect_label": "Spearman rho",
-  "p": 0.693431,
+  "p": 0.69703,
   "summary_zh": "演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 3 months: rho = -0.07 (n=37)",
   "chart": {
@@ -13145,7 +13145,7 @@
   "n": 37,
   "effect": -0.118065,
   "effect_label": "Spearman rho",
-  "p": 0.486251,
+  "p": 0.491051,
   "summary_zh": "演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)",
   "summary_en": "Rank correlation of Words with the S&P 500 return over the next 6 months: rho = -0.12 (n=37)",
   "chart": {
@@ -13396,7 +13396,7 @@
   "n": 37,
   "effect": -0.353485,
   "effect_label": "Spearman rho",
-  "p": 0.033897,
+  "p": 0.029697,
   "summary_zh": "每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 3 months: rho = -0.35 (n=37)",
   "chart": {
@@ -13631,7 +13631,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "fragile",
   "extra": {}
  },
@@ -13647,7 +13647,7 @@
   "n": 37,
   "effect": -0.270033,
   "effect_label": "Spearman rho",
-  "p": 0.106389,
+  "p": 0.111489,
   "summary_zh": "每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)",
   "summary_en": "Rank correlation of Laughs per 100 words with the S&P 500 return over the next 6 months: rho = -0.27 (n=37)",
   "chart": {
@@ -13882,7 +13882,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {}
  },
@@ -13898,7 +13898,7 @@
   "n": 37,
   "effect": -0.039778,
   "effect_label": "平均報酬差",
-  "p": 0.116388,
+  "p": 0.117688,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 3 months averaged -0.4%, up in 36%; Silent (26 years) averaged +3.6%, up in 77%; difference -4.0%",
   "chart": {
@@ -14110,7 +14110,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {}
  },
@@ -14126,7 +14126,7 @@
   "n": 37,
   "effect": -0.04743,
   "effect_label": "平均報酬差",
-  "p": 0.09789,
+  "p": 0.090591,
   "summary_zh": "有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%",
   "summary_en": "Gobbled (11 years): S&P 500 over the next 6 months averaged +2.2%, up in 55%; Silent (26 years) averaged +6.9%, up in 81%; difference -4.7%",
   "chart": {
@@ -14338,7 +14338,7 @@
    ]
   },
   "latest": null,
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {}
  },
@@ -14354,7 +14354,7 @@
   "n": 37,
   "effect": -0.045678,
   "effect_label": "Spearman rho",
-  "p": 0.789021,
+  "p": 0.785121,
   "summary_zh": "turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 3 months: rho = -0.05 (n=37)",
   "chart": {
@@ -14605,7 +14605,7 @@
   "n": 37,
   "effect": -0.091117,
   "effect_label": "Spearman rho",
-  "p": 0.592441,
+  "p": 0.584542,
   "summary_zh": "turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Mentions of turkey with the S&P 500 return over the next 6 months: rho = -0.09 (n=37)",
   "chart": {
@@ -14856,7 +14856,7 @@
   "n": 37,
   "effect": -0.088868,
   "effect_label": "Spearman rho",
-  "p": 0.60194,
+  "p": 0.59934,
   "summary_zh": "提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 3 months: rho = -0.09 (n=37)",
   "chart": {
@@ -15112,7 +15112,7 @@
   "n": 37,
   "effect": -0.141455,
   "effect_label": "Spearman rho",
-  "p": 0.40316,
+  "p": 0.40106,
   "summary_zh": "提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)",
   "summary_en": "Rank correlation of Days early with the S&P 500 return over the next 6 months: rho = -0.14 (n=37)",
   "chart": {
@@ -15368,7 +15368,7 @@
   "n": 39,
   "effect": -0.011825,
   "effect_label": "平均報酬差",
-  "p": 0.60194,
+  "p": 0.60254,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 3 個月平均 +2.1%、上漲 68%; 民主黨 (20 年) 平均 +3.3%、上漲 65%, 差 -1.2%",
   "summary_en": "Republican (19 years): S&P 500 over the next 3 months averaged +2.1%, up in 68%; Democratic (20 years) averaged +3.3%, up in 65%; difference -1.2%",
   "chart": {
@@ -15612,7 +15612,7 @@
   "n": 39,
   "effect": -0.003982,
   "effect_label": "平均報酬差",
-  "p": 0.881612,
+  "p": 0.876512,
   "summary_zh": "共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%",
   "summary_en": "Republican (19 years): S&P 500 over the next 6 months averaged +5.6%, up in 79%; Democratic (20 years) averaged +6.0%, up in 70%; difference -0.4%",
   "chart": {
@@ -15856,7 +15856,7 @@
   "n": 39,
   "effect": -0.032182,
   "effect_label": "平均報酬差",
-  "p": 0.213379,
+  "p": 0.211779,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 3 months averaged +0.3%, up in 60%; Other years (29 years) averaged +3.6%, up in 69%; difference -3.2%",
   "chart": {
@@ -16084,7 +16084,7 @@
    "group_mean": 0.035576,
    "overall_mean": 0.027324
   },
-  "q": 0.907102,
+  "q": 0.891815,
   "grade": "noise",
   "extra": {}
  },
@@ -16100,7 +16100,7 @@
   "n": 39,
   "effect": -0.057265,
   "effect_label": "平均報酬差",
-  "p": 0.055494,
+  "p": 0.048795,
   "summary_zh": "第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%",
   "summary_en": "Year 1 (10 years): S&P 500 over the next 6 months averaged +1.6%, up in 50%; Other years (29 years) averaged +7.3%, up in 83%; difference -5.7%",
   "chart": {
@@ -16328,8 +16328,8 @@
    "group_mean": 0.07287,
    "overall_mean": 0.058186
   },
-  "q": 0.705177,
-  "grade": "weak",
+  "q": 0.703582,
+  "grade": "fragile",
   "extra": {}
  },
  {
@@ -16344,7 +16344,7 @@
   "n": 39,
   "effect": 0.016523,
   "effect_label": "平均報酬差",
-  "p": 0.536746,
+  "p": 0.549145,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 3 months averaged +4.0%, up in 78%; Other years (30 years) averaged +2.4%, up in 63%; difference +1.7%",
   "chart": {
@@ -16588,7 +16588,7 @@
   "n": 39,
   "effect": 0.038257,
   "effect_label": "平均報酬差",
-  "p": 0.211879,
+  "p": 0.20328,
   "summary_zh": "第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%",
   "summary_en": "Year 2 (9 years): S&P 500 over the next 6 months averaged +8.8%, up in 100%; Other years (30 years) averaged +4.9%, up in 67%; difference +3.8%",
   "chart": {
@@ -16816,7 +16816,7 @@
    "group_mean": 0.087615,
    "overall_mean": 0.058186
   },
-  "q": 0.907102,
+  "q": 0.891815,
   "grade": "noise",
   "extra": {}
  },
@@ -16832,7 +16832,7 @@
   "n": 39,
   "effect": 0.022963,
   "effect_label": "平均報酬差",
-  "p": 0.379062,
+  "p": 0.382462,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 3 months averaged +4.4%, up in 60%; Other years (29 years) averaged +2.1%, up in 69%; difference +2.3%",
   "chart": {
@@ -17076,7 +17076,7 @@
   "n": 39,
   "effect": -0.003806,
   "effect_label": "平均報酬差",
-  "p": 0.89991,
+  "p": 0.89731,
   "summary_zh": "第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%",
   "summary_en": "Year 3 (10 years): S&P 500 over the next 6 months averaged +5.5%, up in 70%; Other years (29 years) averaged +5.9%, up in 76%; difference -0.4%",
   "chart": {
@@ -17320,7 +17320,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.816818,
+  "p": 0.822518,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Other years (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -17564,7 +17564,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.390961,
+  "p": 0.382362,
   "summary_zh": "第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Year 4 (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Other years (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -17808,7 +17808,7 @@
   "n": 39,
   "effect": -0.006165,
   "effect_label": "平均報酬差",
-  "p": 0.817218,
+  "p": 0.814519,
   "summary_zh": "大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%",
   "summary_en": "Election year (10 years): S&P 500 over the next 3 months averaged +2.3%, up in 70%; Others (29 years) averaged +2.9%, up in 66%; difference -0.6%",
   "chart": {
@@ -18052,7 +18052,7 @@
   "n": 39,
   "effect": 0.025452,
   "effect_label": "平均報酬差",
-  "p": 0.374263,
+  "p": 0.388561,
   "summary_zh": "大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%",
   "summary_en": "Election year (10 years): S&P 500 over the next 6 months averaged +7.7%, up in 80%; Others (29 years) averaged +5.2%, up in 72%; difference +2.5%",
   "chart": {
@@ -18296,7 +18296,7 @@
   "n": 39,
   "effect": -0.03413,
   "effect_label": "平均報酬差",
-  "p": 0.133287,
+  "p": 0.129787,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 3 months averaged +1.2%, up in 64%; Nov 22-24 (17 years) averaged +4.7%, up in 71%; difference -3.4%",
   "chart": {
@@ -18524,7 +18524,7 @@
    "group_mean": 0.012447,
    "overall_mean": 0.027324
   },
-  "q": 0.722554,
+  "q": 0.703582,
   "grade": "noise",
   "extra": {}
  },
@@ -18540,7 +18540,7 @@
   "n": 39,
   "effect": -0.048829,
   "effect_label": "平均報酬差",
-  "p": 0.054395,
+  "p": 0.055894,
   "summary_zh": "11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%",
   "summary_en": "Nov 25-28 (22 years): S&P 500 over the next 6 months averaged +3.7%, up in 73%; Nov 22-24 (17 years) averaged +8.6%, up in 76%; difference -4.9%",
   "chart": {
@@ -18768,7 +18768,7 @@
    "group_mean": 0.036902,
    "overall_mean": 0.058186
   },
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {}
  },
@@ -18784,7 +18784,7 @@
   "n": 39,
   "effect": -0.016194,
   "effect_label": "Spearman rho",
-  "p": 0.927107,
+  "p": 0.922408,
   "summary_zh": "晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 3 months: rho = -0.02 (n=39)",
   "chart": {
@@ -19052,7 +19052,7 @@
   "n": 39,
   "effect": 0.031984,
   "effect_label": "Spearman rho",
-  "p": 0.849315,
+  "p": 0.854915,
   "summary_zh": "晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)",
   "summary_en": "Rank correlation of Dinner cost YoY with the S&P 500 return over the next 6 months: rho = +0.03 (n=39)",
   "chart": {
@@ -19320,7 +19320,7 @@
   "n": 38,
   "effect": -0.025933,
   "effect_label": "Spearman rho",
-  "p": 0.877812,
+  "p": 0.876912,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 3 months: rho = -0.03 (n=38)",
   "chart": {
@@ -19577,7 +19577,7 @@
   "n": 38,
   "effect": 0.055258,
   "effect_label": "Spearman rho",
-  "p": 0.743126,
+  "p": 0.736726,
   "summary_zh": "晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)",
   "summary_en": "Rank correlation of Dinner inflation - CPI inflation with the S&P 500 return over the next 6 months: rho = +0.06 (n=38)",
   "chart": {
@@ -19834,7 +19834,7 @@
   "n": 39,
   "effect": -0.080364,
   "effect_label": "Spearman rho",
-  "p": 0.620738,
+  "p": 0.614239,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.08 (n=39)",
   "chart": {
@@ -20102,7 +20102,7 @@
   "n": 39,
   "effect": 0.043117,
   "effect_label": "Spearman rho",
-  "p": 0.787121,
+  "p": 0.794521,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.04 (n=39)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 6 months: rho = +0.04 (n=39)",
   "chart": {
@@ -20370,7 +20370,7 @@
   "n": 38,
   "effect": -0.074078,
   "effect_label": "Spearman rho",
-  "p": 0.658634,
+  "p": 0.661234,
   "summary_zh": "PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 3 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20632,7 +20632,7 @@
   "n": 38,
   "effect": -0.073859,
   "effect_label": "Spearman rho",
-  "p": 0.652235,
+  "p": 0.652035,
   "summary_zh": "PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)",
   "summary_en": "Rank correlation of PPI YoY with the S&P 500 return over the next 6 months: rho = -0.07 (n=38)",
   "chart": {
@@ -20894,7 +20894,7 @@
   "n": 39,
   "effect": -0.299798,
   "effect_label": "Spearman rho",
-  "p": 0.065793,
+  "p": 0.061794,
   "summary_zh": "P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 3 months: rho = -0.30 (n=39)",
   "chart": {
@@ -21146,7 +21146,7 @@
    "percentile": 0.974359,
    "rho": -0.299798
   },
-  "q": 0.705177,
+  "q": 0.703582,
   "grade": "weak",
   "extra": {}
  },
@@ -21162,7 +21162,7 @@
   "n": 39,
   "effect": -0.265385,
   "effect_label": "Spearman rho",
-  "p": 0.106989,
+  "p": 0.09789,
   "summary_zh": "P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)",
   "summary_en": "Rank correlation of P/D with the S&P 500 return over the next 6 months: rho = -0.27 (n=39)",
   "chart": {
@@ -21414,8 +21414,8 @@
    "percentile": 0.974359,
    "rho": -0.265385
   },
-  "q": 0.705177,
-  "grade": "noise",
+  "q": 0.703582,
+  "grade": "weak",
   "extra": {}
  },
  {
@@ -21430,7 +21430,7 @@
   "n": 36,
   "effect": -0.091634,
   "effect_label": "Spearman rho",
-  "p": 0.59884,
+  "p": 0.60294,
   "summary_zh": "VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 3 months: rho = -0.09 (n=36)",
   "chart": {
@@ -21680,7 +21680,7 @@
   "n": 36,
   "effect": 0.010039,
   "effect_label": "Spearman rho",
-  "p": 0.953405,
+  "p": 0.954605,
   "summary_zh": "VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)",
   "summary_en": "Rank correlation of VIX with the S&P 500 return over the next 6 months: rho = +0.01 (n=36)",
   "chart": {
@@ -21930,7 +21930,7 @@
   "n": 39,
   "effect": -0.010881,
   "effect_label": "平均報酬差",
-  "p": 0.774523,
+  "p": 0.773623,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 3 months averaged +1.8%, up in 50%; Normal (35 years) averaged +2.8%, up in 69%; difference -1.1%",
   "chart": {
@@ -22174,7 +22174,7 @@
   "n": 39,
   "effect": 0.003127,
   "effect_label": "平均報酬差",
-  "p": 0.941606,
+  "p": 0.943706,
   "summary_zh": "倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%",
   "summary_en": "Inverted (4 years): S&P 500 over the next 6 months averaged +6.1%, up in 75%; Normal (35 years) averaged +5.8%, up in 74%; difference +0.3%",
   "chart": {
@@ -22418,7 +22418,7 @@
   "n": 39,
   "effect": 0.192944,
   "effect_label": "Spearman rho",
-  "p": 0.240476,
+  "p": 0.233777,
   "summary_zh": "殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 3 months: rho = +0.19 (n=39)",
   "chart": {
@@ -22670,7 +22670,7 @@
    "percentile": 0.641026,
    "rho": 0.192944
   },
-  "q": 0.917371,
+  "q": 0.891815,
   "grade": "noise",
   "extra": {}
  },
@@ -22686,7 +22686,7 @@
   "n": 39,
   "effect": 0.195374,
   "effect_label": "Spearman rho",
-  "p": 0.228977,
+  "p": 0.230377,
   "summary_zh": "殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)",
   "summary_en": "Rank correlation of Yield (%) with the S&P 500 return over the next 6 months: rho = +0.20 (n=39)",
   "chart": {
@@ -22938,7 +22938,7 @@
    "percentile": 0.641026,
    "rho": 0.195374
   },
-  "q": 0.907102,
+  "q": 0.891815,
   "grade": "noise",
   "extra": {}
  },
@@ -23462,7 +23462,7 @@
   "n": 37,
   "effect": 0.512091,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.0018,
+  "p": 0.0013,
   "summary_zh": "每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37",
   "summary_en": "Laughs per 100 words vs year rho = +0.51; 1989-2000 mean 0.517 → 2014-2025 mean 1.37",
   "chart": {
@@ -23697,7 +23697,7 @@
    ]
   },
   "latest": null,
-  "q": 0.0036,
+  "q": 0.0026,
   "grade": "significant",
   "extra": {
    "early_mean": 0.517024,
@@ -23716,7 +23716,7 @@
   "n": 26,
   "effect": -0.243724,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.227077,
+  "p": 0.226577,
   "summary_zh": "體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7",
   "summary_en": "Weight (lb) vs year rho = -0.24; 1994-2002 mean 48.5 → 2018-2026 mean 43.7",
   "chart": {
@@ -23885,7 +23885,7 @@
    ]
   },
   "latest": null,
-  "q": 0.259517,
+  "q": 0.258946,
   "grade": "noise",
   "extra": {
    "early_mean": 48.5,
@@ -23904,7 +23904,7 @@
   "n": 38,
   "effect": 0.080948,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.624438,
+  "p": 0.633937,
   "summary_zh": "提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42",
   "summary_en": "Days early vs year rho = +0.08; 1989-2000 mean 2.33 → 2015-2026 mean 2.42",
   "chart": {
@@ -24145,7 +24145,7 @@
    ]
   },
   "latest": null,
-  "q": 0.624438,
+  "q": 0.633937,
   "grade": "noise",
   "extra": {
    "early_mean": 2.333333,
@@ -24164,7 +24164,7 @@
   "n": 32,
   "effect": 0.444247,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.012299,
+  "p": 0.011099,
   "summary_zh": "食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7",
   "summary_en": "Food name vs year rho = +0.44; 1987-2004 mean 0.1 → 2017-2026 mean 0.7",
   "chart": {
@@ -24369,7 +24369,7 @@
    ]
   },
   "latest": null,
-  "q": 0.019678,
+  "q": 0.017758,
   "grade": "significant",
   "extra": {
    "early_mean": 0.1,
@@ -24654,7 +24654,7 @@
   "n": 37,
   "effect": 0.230893,
   "effect_label": "與年份的 Spearman rho",
-  "p": 0.165483,
+  "p": 0.166283,
   "summary_zh": "turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2",
   "summary_en": "Mentions of turkey vs year rho = +0.23; 1989-2000 mean 9.75 → 2014-2025 mean 11.2",
   "chart": {
@@ -24889,7 +24889,7 @@
    ]
   },
   "latest": null,
-  "q": 0.220645,
+  "q": 0.221711,
   "grade": "noise",
   "extra": {
    "early_mean": 9.75,
