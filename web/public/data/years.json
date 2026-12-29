@@ -4938,7 +4938,7 @@
   "returns": {
    "spx": {
     "tw": 0.013387,
-    "1m": null,
+    "1m": 0.034548,
     "3m": null,
     "6m": null,
     "12m": null
@@ -4952,35 +4952,35 @@
    },
    "dji": {
     "tw": 0.015119,
-    "1m": null,
+    "1m": 0.007098,
     "3m": null,
     "6m": null,
     "12m": null
    },
    "rut": {
     "tw": 0.024343,
-    "1m": null,
+    "1m": -0.000984,
     "3m": null,
     "6m": null,
     "12m": null
    },
    "hrl": {
     "tw": -0.023636,
-    "1m": null,
+    "1m": -0.188826,
     "3m": null,
     "6m": null,
     "12m": null
    },
    "tsn": {
     "tw": -0.003469,
-    "1m": null,
+    "1m": 0.010889,
     "3m": null,
     "6m": null,
     "12m": null
    },
    "gold": {
     "tw": 0.021814,
-    "1m": null,
+    "1m": 0.031365,
     "3m": null,
     "6m": null,
     "12m": null
