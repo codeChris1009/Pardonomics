@@ -1,4 +1,4 @@
-# Pardonomics automatic update: season 2026 (2026-12-29)
+# Pardonomics automatic update: season 2026 (2026-12-30)
 
 ## Sources
 - govinfo: 0 values
