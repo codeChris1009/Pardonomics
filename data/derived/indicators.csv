@@ -1,115 +1,115 @@
 id,family,method,target,n,effect,p,q,grade,summary_zh
-gobblealpha.spx.tw,gobblealpha,baseline,spx:tw,40,0.002201,0.362364,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 75% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.2%"
+gobblealpha.spx.tw,gobblealpha,baseline,spx:tw,40,0.002201,0.362364,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 75% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.2%"
 gobblealpha.spx.1m,gobblealpha,baseline,spx:1m,40,0.007763,0.257774,0.915543,noise,"感恩節後 1 個月 平均 +1.6% (上漲 80% 的年份), 同年隨機一天買進平均 +0.8% (上漲 64%), GobbleAlpha +0.8%"
-gobblealpha.spx.3m,gobblealpha,baseline,spx:3m,39,0.00373,0.726927,0.9971,noise,"感恩節後 3 個月 平均 +2.7% (上漲 67% 的年份), 同年隨機一天買進平均 +2.4% (上漲 70%), GobbleAlpha +0.4%"
-gobblealpha.spx.6m,gobblealpha,baseline,spx:6m,39,0.010489,0.411359,0.9971,noise,"感恩節後 6 個月 平均 +5.8% (上漲 74% 的年份), 同年隨機一天買進平均 +4.8% (上漲 74%), GobbleAlpha +1.0%"
-gobblealpha.spx.12m,gobblealpha,baseline,spx:12m,39,-0.000663,0.976302,0.9971,noise,"感恩節後 12 個月 平均 +9.8% (上漲 79% 的年份), 同年隨機一天買進平均 +9.9% (上漲 79%), GobbleAlpha -0.1%"
-gobblealpha.nasdaq.tw,gobblealpha,baseline,nasdaq:tw,40,0.006003,0.051195,0.752397,weak,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.7% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 57%), GobbleAlpha +0.6%"
-gobblealpha.nasdaq.1m,gobblealpha,baseline,nasdaq:1m,40,0.007274,0.441356,0.9971,noise,"感恩節後 1 個月 平均 +1.8% (上漲 72% 的年份), 同年隨機一天買進平均 +1.1% (上漲 63%), GobbleAlpha +0.7%"
-gobblealpha.nasdaq.3m,gobblealpha,baseline,nasdaq:3m,39,0.011485,0.447755,0.9971,noise,"感恩節後 3 個月 平均 +4.4% (上漲 74% 的年份), 同年隨機一天買進平均 +3.2% (上漲 68%), GobbleAlpha +1.1%"
-gobblealpha.nasdaq.6m,gobblealpha,baseline,nasdaq:6m,39,0.005675,0.765523,0.9971,noise,"感恩節後 6 個月 平均 +7.1% (上漲 77% 的年份), 同年隨機一天買進平均 +6.6% (上漲 72%), GobbleAlpha +0.6%"
-gobblealpha.nasdaq.12m,gobblealpha,baseline,nasdaq:12m,39,-9.7e-05,0.9971,0.9971,noise,"感恩節後 12 個月 平均 +13.9% (上漲 79% 的年份), 同年隨機一天買進平均 +13.9% (上漲 78%), GobbleAlpha -0.0%"
-gobblealpha.dji.tw,gobblealpha,baseline,dji:tw,35,0.002449,0.314769,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 66% 的年份), 同年隨機一天買進平均 +0.1% (上漲 55%), GobbleAlpha +0.2%"
-gobblealpha.dji.1m,gobblealpha,baseline,dji:1m,35,0.005517,0.440756,0.9971,noise,"感恩節後 1 個月 平均 +1.3% (上漲 74% 的年份), 同年隨機一天買進平均 +0.7% (上漲 63%), GobbleAlpha +0.6%"
-gobblealpha.dji.3m,gobblealpha,baseline,dji:3m,34,-0.001997,0.835316,0.9971,noise,"感恩節後 3 個月 平均 +2.1% (上漲 71% 的年份), 同年隨機一天買進平均 +2.3% (上漲 68%), GobbleAlpha -0.2%"
-gobblealpha.dji.6m,gobblealpha,baseline,dji:6m,34,0.004205,0.739726,0.9971,noise,"感恩節後 6 個月 平均 +4.9% (上漲 71% 的年份), 同年隨機一天買進平均 +4.5% (上漲 73%), GobbleAlpha +0.4%"
-gobblealpha.dji.12m,gobblealpha,baseline,dji:12m,34,-0.006508,0.687531,0.9971,noise,"感恩節後 12 個月 平均 +8.7% (上漲 79% 的年份), 同年隨機一天買進平均 +9.4% (上漲 80%), GobbleAlpha -0.7%"
-gobblealpha.rut.tw,gobblealpha,baseline,rut:tw,40,0.004911,0.09819,0.752397,weak,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.6% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.5%"
-gobblealpha.rut.1m,gobblealpha,baseline,rut:1m,40,0.012934,0.171383,0.802383,noise,"感恩節後 1 個月 平均 +1.9% (上漲 75% 的年份), 同年隨機一天買進平均 +0.6% (上漲 61%), GobbleAlpha +1.3%"
-gobblealpha.rut.3m,gobblealpha,baseline,rut:3m,39,0.020886,0.165583,0.802383,noise,"感恩節後 3 個月 平均 +4.5% (上漲 74% 的年份), 同年隨機一天買進平均 +2.5% (上漲 63%), GobbleAlpha +2.1%"
-gobblealpha.rut.6m,gobblealpha,baseline,rut:6m,39,0.017493,0.322768,0.9971,noise,"感恩節後 6 個月 平均 +6.8% (上漲 77% 的年份), 同年隨機一天買進平均 +5.1% (上漲 67%), GobbleAlpha +1.7%"
-gobblealpha.rut.12m,gobblealpha,baseline,rut:12m,39,-0.00628,0.780722,0.9971,noise,"感恩節後 12 個月 平均 +9.3% (上漲 72% 的年份), 同年隨機一天買進平均 +9.9% (上漲 71%), GobbleAlpha -0.6%"
-gobblealpha.hrl.tw,gobblealpha,baseline,hrl:tw,40,0.001913,0.569943,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 52% 的年份), 同年隨機一天買進平均 +0.1% (上漲 51%), GobbleAlpha +0.2%"
-gobblealpha.hrl.1m,gobblealpha,baseline,hrl:1m,40,0.014031,0.154585,0.79611,noise,"感恩節後 1 個月 平均 +2.4% (上漲 70% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +1.4%"
-gobblealpha.hrl.3m,gobblealpha,baseline,hrl:3m,39,0.018824,0.217578,0.896422,noise,"感恩節後 3 個月 平均 +4.9% (上漲 69% 的年份), 同年隨機一天買進平均 +3.0% (上漲 63%), GobbleAlpha +1.9%"
-gobblealpha.hrl.6m,gobblealpha,baseline,hrl:6m,39,-0.001762,0.923908,0.9971,noise,"感恩節後 6 個月 平均 +5.7% (上漲 72% 的年份), 同年隨機一天買進平均 +5.9% (上漲 65%), GobbleAlpha -0.2%"
-gobblealpha.hrl.12m,gobblealpha,baseline,hrl:12m,39,-0.001083,0.966903,0.9971,noise,"感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.7% (上漲 71%), GobbleAlpha -0.1%"
-gobblealpha.tsn.tw,gobblealpha,baseline,tsn:tw,40,0.003243,0.464354,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.5% (上漲 55% 的年份), 同年隨機一天買進平均 +0.2% (上漲 50%), GobbleAlpha +0.3%"
-gobblealpha.tsn.1m,gobblealpha,baseline,tsn:1m,40,-0.000674,0.963904,0.9971,noise,"感恩節後 1 個月 平均 +1.0% (上漲 62% 的年份), 同年隨機一天買進平均 +1.1% (上漲 55%), GobbleAlpha -0.1%"
-gobblealpha.tsn.3m,gobblealpha,baseline,tsn:3m,39,-0.002044,0.944106,0.9971,noise,"感恩節後 3 個月 平均 +2.8% (上漲 59% 的年份), 同年隨機一天買進平均 +3.0% (上漲 55%), GobbleAlpha -0.2%"
-gobblealpha.tsn.6m,gobblealpha,baseline,tsn:6m,39,0.054459,0.077592,0.752397,weak,"感恩節後 6 個月 平均 +11.5% (上漲 67% 的年份), 同年隨機一天買進平均 +6.0% (上漲 58%), GobbleAlpha +5.4%"
-gobblealpha.tsn.12m,gobblealpha,baseline,tsn:12m,39,-0.004779,0.90191,0.9971,noise,"感恩節後 12 個月 平均 +11.1% (上漲 64% 的年份), 同年隨機一天買進平均 +11.5% (上漲 63%), GobbleAlpha -0.5%"
-gobblealpha.gold.tw,gobblealpha,baseline,gold:tw,27,0.001876,0.538746,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.1% (上漲 54%), GobbleAlpha +0.2%"
-gobblealpha.gold.1m,gobblealpha,baseline,gold:1m,27,0.004345,0.614539,0.9971,noise,"感恩節後 1 個月 平均 +1.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.9% (上漲 56%), GobbleAlpha +0.4%"
-gobblealpha.gold.3m,gobblealpha,baseline,gold:3m,26,0.033069,0.012799,0.752397,fragile,"感恩節後 3 個月 平均 +6.3% (上漲 77% 的年份), 同年隨機一天買進平均 +3.0% (上漲 64%), GobbleAlpha +3.3%"
-gobblealpha.gold.6m,gobblealpha,baseline,gold:6m,26,0.015644,0.355364,0.9971,noise,"感恩節後 6 個月 平均 +7.8% (上漲 81% 的年份), 同年隨機一天買進平均 +6.2% (上漲 71%), GobbleAlpha +1.6%"
-gobblealpha.gold.12m,gobblealpha,baseline,gold:12m,26,-0.009582,0.661934,0.9971,noise,"感恩節後 12 個月 平均 +11.8% (上漲 69% 的年份), 同年隨機一天買進平均 +12.8% (上漲 75%), GobbleAlpha -1.0%"
-gobblealpha.oil.tw,gobblealpha,baseline,oil:tw,38,0.000999,0.90211,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.2% (上漲 55% 的年份), 同年隨機一天買進平均 +0.1% (上漲 53%), GobbleAlpha +0.1%"
-gobblealpha.oil.1m,gobblealpha,baseline,oil:1m,40,-0.026006,0.125787,0.752397,noise,"感恩節後 1 個月 平均 -1.7% (上漲 48% 的年份), 同年隨機一天買進平均 +0.9% (上漲 53%), GobbleAlpha -2.6%"
-gobblealpha.oil.3m,gobblealpha,baseline,oil:3m,39,-0.000944,0.9957,0.9971,noise,"感恩節後 3 個月 平均 +2.6% (上漲 64% 的年份), 同年隨機一天買進平均 +2.7% (上漲 55%), GobbleAlpha -0.1%"
-gobblealpha.oil.6m,gobblealpha,baseline,oil:6m,39,0.049552,0.154585,0.79611,noise,"感恩節後 6 個月 平均 +9.9% (上漲 67% 的年份), 同年隨機一天買進平均 +5.0% (上漲 54%), GobbleAlpha +5.0%"
-gobblealpha.oil.12m,gobblealpha,baseline,oil:12m,39,0.005257,0.863314,0.9971,noise,"感恩節後 12 個月 平均 +10.3% (上漲 54% 的年份), 同年隨機一天買進平均 +9.7% (上漲 55%), GobbleAlpha +0.5%"
-gobblealpha.btc.tw,gobblealpha,baseline,btc:tw,13,0.009786,0.529747,0.9971,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%"
-gobblealpha.btc.1m,gobblealpha,baseline,btc:1m,13,0.044674,0.416358,0.9971,noise,"感恩節後 1 個月 平均 +9.1% (上漲 46% 的年份), 同年隨機一天買進平均 +4.6% (上漲 56%), GobbleAlpha +4.5%"
-gobblealpha.btc.3m,gobblealpha,baseline,btc:3m,12,0.025595,0.780522,0.9971,noise,"感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%"
-gobblealpha.btc.6m,gobblealpha,baseline,btc:6m,12,-0.047164,0.874913,0.9971,noise,"感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%"
-gobblealpha.btc.12m,gobblealpha,baseline,btc:12m,12,0.062151,0.756324,0.9971,noise,"感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.8% (上漲 70%), GobbleAlpha +6.2%"
-turquant.weight.spx.3m,turquant,rank,spx:3m,25,0.148842,0.475352,0.9971,noise,體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)
-turquant.weight.spx.6m,turquant,rank,spx:6m,25,0.098065,0.634637,0.9971,noise,體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)
-turquant.food_name.spx.3m,turquant,group,spx:3m,31,-0.006544,0.79812,0.9971,noise,"食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%"
-turquant.food_name.spx.6m,turquant,group,spx:6m,31,-0.020703,0.488951,0.9971,noise,"食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%"
-turquant.patriotic_name.spx.3m,turquant,group,spx:3m,31,0.010818,0.732027,0.9971,noise,"愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%"
-turquant.patriotic_name.spx.6m,turquant,group,spx:6m,31,-0.016317,0.642236,0.9971,noise,"愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%"
-turquant.unnamed.spx.3m,turquant,group,spx:3m,37,0.048203,0.085591,0.752397,weak,"無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%"
-turquant.unnamed.spx.6m,turquant,group,spx:6m,37,0.050757,0.110189,0.752397,noise,"無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%"
-turquant.name_length.spx.3m,turquant,rank,spx:3m,31,0.033667,0.861614,0.9971,noise,字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)
-turquant.name_length.spx.6m,turquant,rank,spx:6m,31,-0.211294,0.253675,0.915543,noise,字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)
-turquant.phrase_pair.spx.3m,turquant,group,spx:3m,25,0.010409,0.730027,0.9971,noise,"湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%"
-turquant.phrase_pair.spx.6m,turquant,group,spx:6m,25,-0.014502,0.659734,0.9971,noise,"湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%"
-turquant.minnesota.spx.3m,turquant,group,spx:3m,28,0.033043,0.267773,0.919355,noise,"明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%"
-turquant.minnesota.spx.6m,turquant,group,spx:6m,28,-0.005543,0.887111,0.9971,noise,"明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%"
-turquant.university.spx.3m,turquant,group,spx:3m,38,0.000287,0.991201,0.9971,noise,"大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%"
-turquant.university.spx.6m,turquant,group,spx:6m,38,-0.002471,0.932107,0.9971,noise,"大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%"
-turketrics.laughter.spx.3m,turketrics,rank,spx:3m,37,-0.305891,0.068793,0.752397,weak,笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)
-turketrics.laughter.spx.6m,turketrics,rank,spx:6m,37,-0.266986,0.110989,0.752397,noise,笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)
-turketrics.words.spx.3m,turketrics,rank,spx:3m,37,-0.066856,0.70353,0.9971,noise,演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)
-turketrics.words.spx.6m,turketrics,rank,spx:6m,37,-0.118065,0.488651,0.9971,noise,演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)
-turketrics.laugh_density.spx.3m,turketrics,rank,spx:3m,37,-0.353485,0.035496,0.752397,fragile,每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)
-turketrics.laugh_density.spx.6m,turketrics,rank,spx:6m,37,-0.270033,0.111089,0.752397,noise,每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)
-turketrics.gobble.spx.3m,turketrics,group,spx:3m,37,-0.039778,0.121988,0.752397,noise,"有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%"
-turketrics.gobble.spx.6m,turketrics,group,spx:6m,37,-0.04743,0.092591,0.752397,weak,"有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%"
-turketrics.turkey_mentions.spx.3m,turketrics,rank,spx:3m,37,-0.045678,0.790021,0.9971,noise,turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)
-turketrics.turkey_mentions.spx.6m,turketrics,rank,spx:6m,37,-0.091117,0.585341,0.9971,noise,turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)
-turketrics.lead_days.spx.3m,turketrics,rank,spx:3m,37,-0.088868,0.60374,0.9971,noise,提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)
-turketrics.lead_days.spx.6m,turketrics,rank,spx:6m,37,-0.141455,0.393861,0.9971,noise,提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)
-politics.party.spx.3m,politics,group,spx:3m,39,-0.011825,0.607039,0.9971,noise,"共和黨 (19 年) 之後 標普 500 3 個月平均 +2.1%、上漲 68%; 民主黨 (20 年) 平均 +3.3%、上漲 65%, 差 -1.2%"
-politics.party.spx.6m,politics,group,spx:6m,39,-0.003982,0.873013,0.9971,noise,"共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%"
-politics.term_year_1.spx.3m,politics,group,spx:3m,39,-0.032182,0.211479,0.896422,noise,"第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%"
-politics.term_year_1.spx.6m,politics,group,spx:6m,39,-0.057265,0.046295,0.752397,fragile,"第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%"
-politics.term_year_2.spx.3m,politics,group,spx:3m,39,0.016523,0.547645,0.9971,noise,"第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%"
-politics.term_year_2.spx.6m,politics,group,spx:6m,39,0.038257,0.20328,0.896422,noise,"第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%"
-politics.term_year_3.spx.3m,politics,group,spx:3m,39,0.022963,0.375162,0.9971,noise,"第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%"
-politics.term_year_3.spx.6m,politics,group,spx:6m,39,-0.003806,0.891511,0.9971,noise,"第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%"
-politics.term_year_4.spx.3m,politics,group,spx:3m,39,-0.006165,0.818718,0.9971,noise,"第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%"
-politics.term_year_4.spx.6m,politics,group,spx:6m,39,0.025452,0.394161,0.9971,noise,"第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%"
-politics.election_year.spx.3m,politics,group,spx:3m,39,-0.006165,0.811319,0.9971,noise,"大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%"
-politics.election_year.spx.6m,politics,group,spx:6m,39,0.025452,0.387461,0.9971,noise,"大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%"
-calendar.late_thanksgiving.spx.3m,calendar,group,spx:3m,39,-0.03413,0.131487,0.752397,noise,"11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%"
-calendar.late_thanksgiving.spx.6m,calendar,group,spx:6m,39,-0.048829,0.054195,0.752397,weak,"11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%"
-kitchen.dinner_yoy.spx.3m,kitchen,rank,spx:3m,39,-0.016194,0.922808,0.9971,noise,晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)
-kitchen.dinner_yoy.spx.6m,kitchen,rank,spx:6m,39,0.031984,0.848515,0.9971,noise,晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)
-kitchen.gravy_spread.spx.3m,kitchen,rank,spx:3m,38,-0.025933,0.874613,0.9971,noise,晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)
-kitchen.gravy_spread.spx.6m,kitchen,rank,spx:6m,38,0.055258,0.748025,0.9971,noise,晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)
-kitchen.turkey_ppi_yoy.spx.3m,kitchen,rank,spx:3m,39,-0.080364,0.619438,0.9971,noise,PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)
-kitchen.turkey_ppi_yoy.spx.6m,kitchen,rank,spx:6m,39,0.043117,0.792321,0.9971,noise,PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.04 (n=39)
-kitchen.feed_ppi_yoy.spx.3m,kitchen,rank,spx:3m,38,-0.074078,0.655034,0.9971,noise,PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)
-kitchen.feed_ppi_yoy.spx.6m,kitchen,rank,spx:6m,38,-0.073859,0.663934,0.9971,noise,PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)
-kitchen.price_to_dinner.spx.3m,kitchen,rank,spx:3m,39,-0.299798,0.061894,0.752397,weak,P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)
-kitchen.price_to_dinner.spx.6m,kitchen,rank,spx:6m,39,-0.265385,0.09719,0.752397,weak,P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)
-macro.vix.spx.3m,macro,rank,spx:3m,36,-0.091634,0.59704,0.9971,noise,VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)
-macro.vix.spx.6m,macro,rank,spx:6m,36,0.010039,0.952605,0.9971,noise,VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)
-macro.curve_inverted.spx.3m,macro,group,spx:3m,39,-0.010881,0.772823,0.9971,noise,"倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%"
-macro.curve_inverted.spx.6m,macro,group,spx:6m,39,0.003127,0.941006,0.9971,noise,"倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%"
-macro.dgs10.spx.3m,macro,rank,spx:3m,39,0.192944,0.242676,0.915543,noise,殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)
-macro.dgs10.spx.6m,macro,rank,spx:6m,39,0.195374,0.234677,0.915543,noise,殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)
+gobblealpha.spx.3m,gobblealpha,baseline,spx:3m,39,0.00373,0.726927,0.9957,noise,"感恩節後 3 個月 平均 +2.7% (上漲 67% 的年份), 同年隨機一天買進平均 +2.4% (上漲 70%), GobbleAlpha +0.4%"
+gobblealpha.spx.6m,gobblealpha,baseline,spx:6m,39,0.010489,0.411359,0.9957,noise,"感恩節後 6 個月 平均 +5.8% (上漲 74% 的年份), 同年隨機一天買進平均 +4.8% (上漲 74%), GobbleAlpha +1.0%"
+gobblealpha.spx.12m,gobblealpha,baseline,spx:12m,39,-0.000663,0.976302,0.9957,noise,"感恩節後 12 個月 平均 +9.8% (上漲 79% 的年份), 同年隨機一天買進平均 +9.9% (上漲 79%), GobbleAlpha -0.1%"
+gobblealpha.nasdaq.tw,gobblealpha,baseline,nasdaq:tw,40,0.006013,0.049595,0.739809,fragile,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.7% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 57%), GobbleAlpha +0.6%"
+gobblealpha.nasdaq.1m,gobblealpha,baseline,nasdaq:1m,40,0.007333,0.432957,0.9957,noise,"感恩節後 1 個月 平均 +1.8% (上漲 72% 的年份), 同年隨機一天買進平均 +1.1% (上漲 63%), GobbleAlpha +0.7%"
+gobblealpha.nasdaq.3m,gobblealpha,baseline,nasdaq:3m,39,0.011554,0.444756,0.9957,noise,"感恩節後 3 個月 平均 +4.4% (上漲 74% 的年份), 同年隨機一天買進平均 +3.2% (上漲 68%), GobbleAlpha +1.2%"
+gobblealpha.nasdaq.6m,gobblealpha,baseline,nasdaq:6m,39,0.005674,0.765523,0.9957,noise,"感恩節後 6 個月 平均 +7.1% (上漲 77% 的年份), 同年隨機一天買進平均 +6.6% (上漲 72%), GobbleAlpha +0.6%"
+gobblealpha.nasdaq.12m,gobblealpha,baseline,nasdaq:12m,39,0.000162,0.987501,0.9957,noise,"感恩節後 12 個月 平均 +13.9% (上漲 79% 的年份), 同年隨機一天買進平均 +13.9% (上漲 78%), GobbleAlpha +0.0%"
+gobblealpha.dji.tw,gobblealpha,baseline,dji:tw,35,0.002449,0.313569,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 66% 的年份), 同年隨機一天買進平均 +0.1% (上漲 55%), GobbleAlpha +0.2%"
+gobblealpha.dji.1m,gobblealpha,baseline,dji:1m,35,0.005534,0.436156,0.9957,noise,"感恩節後 1 個月 平均 +1.3% (上漲 74% 的年份), 同年隨機一天買進平均 +0.7% (上漲 63%), GobbleAlpha +0.6%"
+gobblealpha.dji.3m,gobblealpha,baseline,dji:3m,34,-0.002009,0.833917,0.9957,noise,"感恩節後 3 個月 平均 +2.1% (上漲 71% 的年份), 同年隨機一天買進平均 +2.3% (上漲 68%), GobbleAlpha -0.2%"
+gobblealpha.dji.6m,gobblealpha,baseline,dji:6m,34,0.004202,0.739926,0.9957,noise,"感恩節後 6 個月 平均 +4.9% (上漲 71% 的年份), 同年隨機一天買進平均 +4.5% (上漲 73%), GobbleAlpha +0.4%"
+gobblealpha.dji.12m,gobblealpha,baseline,dji:12m,34,-0.006507,0.687331,0.9957,noise,"感恩節後 12 個月 平均 +8.7% (上漲 79% 的年份), 同年隨機一天買進平均 +9.4% (上漲 80%), GobbleAlpha -0.7%"
+gobblealpha.rut.tw,gobblealpha,baseline,rut:tw,40,0.00491,0.09839,0.739809,weak,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.6% (上漲 88% 的年份), 同年隨機一天買進平均 +0.1% (上漲 56%), GobbleAlpha +0.5%"
+gobblealpha.rut.1m,gobblealpha,baseline,rut:1m,40,0.012901,0.172983,0.809874,noise,"感恩節後 1 個月 平均 +1.9% (上漲 75% 的年份), 同年隨機一天買進平均 +0.7% (上漲 61%), GobbleAlpha +1.3%"
+gobblealpha.rut.3m,gobblealpha,baseline,rut:3m,39,0.020871,0.165983,0.809874,noise,"感恩節後 3 個月 平均 +4.5% (上漲 74% 的年份), 同年隨機一天買進平均 +2.5% (上漲 63%), GobbleAlpha +2.1%"
+gobblealpha.rut.6m,gobblealpha,baseline,rut:6m,39,0.017502,0.322568,0.9957,noise,"感恩節後 6 個月 平均 +6.8% (上漲 77% 的年份), 同年隨機一天買進平均 +5.1% (上漲 67%), GobbleAlpha +1.8%"
+gobblealpha.rut.12m,gobblealpha,baseline,rut:12m,39,-0.006284,0.780322,0.9957,noise,"感恩節後 12 個月 平均 +9.3% (上漲 72% 的年份), 同年隨機一天買進平均 +9.9% (上漲 71%), GobbleAlpha -0.6%"
+gobblealpha.hrl.tw,gobblealpha,baseline,hrl:tw,40,0.001911,0.569343,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 52% 的年份), 同年隨機一天買進平均 +0.1% (上漲 51%), GobbleAlpha +0.2%"
+gobblealpha.hrl.1m,gobblealpha,baseline,hrl:1m,40,0.014039,0.152785,0.79611,noise,"感恩節後 1 個月 平均 +2.4% (上漲 70% 的年份), 同年隨機一天買進平均 +1.0% (上漲 57%), GobbleAlpha +1.4%"
+gobblealpha.hrl.3m,gobblealpha,baseline,hrl:3m,39,0.018824,0.217778,0.897114,noise,"感恩節後 3 個月 平均 +4.9% (上漲 69% 的年份), 同年隨機一天買進平均 +3.0% (上漲 63%), GobbleAlpha +1.9%"
+gobblealpha.hrl.6m,gobblealpha,baseline,hrl:6m,39,-0.001761,0.923908,0.9957,noise,"感恩節後 6 個月 平均 +5.7% (上漲 72% 的年份), 同年隨機一天買進平均 +5.9% (上漲 65%), GobbleAlpha -0.2%"
+gobblealpha.hrl.12m,gobblealpha,baseline,hrl:12m,39,-0.001086,0.967103,0.9957,noise,"感恩節後 12 個月 平均 +11.5% (上漲 64% 的年份), 同年隨機一天買進平均 +11.7% (上漲 71%), GobbleAlpha -0.1%"
+gobblealpha.tsn.tw,gobblealpha,baseline,tsn:tw,40,0.003247,0.464354,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.5% (上漲 55% 的年份), 同年隨機一天買進平均 +0.2% (上漲 50%), GobbleAlpha +0.3%"
+gobblealpha.tsn.1m,gobblealpha,baseline,tsn:1m,40,-0.000674,0.962904,0.9957,noise,"感恩節後 1 個月 平均 +1.0% (上漲 62% 的年份), 同年隨機一天買進平均 +1.1% (上漲 55%), GobbleAlpha -0.1%"
+gobblealpha.tsn.3m,gobblealpha,baseline,tsn:3m,39,-0.002026,0.946305,0.9957,noise,"感恩節後 3 個月 平均 +2.8% (上漲 59% 的年份), 同年隨機一天買進平均 +3.0% (上漲 55%), GobbleAlpha -0.2%"
+gobblealpha.tsn.6m,gobblealpha,baseline,tsn:6m,39,0.054468,0.077592,0.739809,weak,"感恩節後 6 個月 平均 +11.5% (上漲 67% 的年份), 同年隨機一天買進平均 +6.0% (上漲 58%), GobbleAlpha +5.4%"
+gobblealpha.tsn.12m,gobblealpha,baseline,tsn:12m,39,-0.004802,0.90131,0.9957,noise,"感恩節後 12 個月 平均 +11.1% (上漲 64% 的年份), 同年隨機一天買進平均 +11.5% (上漲 63%), GobbleAlpha -0.5%"
+gobblealpha.gold.tw,gobblealpha,baseline,gold:tw,27,0.001876,0.538346,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.1% (上漲 54%), GobbleAlpha +0.2%"
+gobblealpha.gold.1m,gobblealpha,baseline,gold:1m,27,0.004361,0.612939,0.9957,noise,"感恩節後 1 個月 平均 +1.3% (上漲 63% 的年份), 同年隨機一天買進平均 +0.9% (上漲 56%), GobbleAlpha +0.4%"
+gobblealpha.gold.3m,gobblealpha,baseline,gold:3m,26,0.033055,0.012799,0.739809,fragile,"感恩節後 3 個月 平均 +6.3% (上漲 77% 的年份), 同年隨機一天買進平均 +3.0% (上漲 64%), GobbleAlpha +3.3%"
+gobblealpha.gold.6m,gobblealpha,baseline,gold:6m,26,0.015646,0.355364,0.9957,noise,"感恩節後 6 個月 平均 +7.8% (上漲 81% 的年份), 同年隨機一天買進平均 +6.2% (上漲 71%), GobbleAlpha +1.6%"
+gobblealpha.gold.12m,gobblealpha,baseline,gold:12m,26,-0.009572,0.662534,0.9957,noise,"感恩節後 12 個月 平均 +11.8% (上漲 69% 的年份), 同年隨機一天買進平均 +12.8% (上漲 75%), GobbleAlpha -1.0%"
+gobblealpha.oil.tw,gobblealpha,baseline,oil:tw,38,0.000999,0.90211,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +0.2% (上漲 55% 的年份), 同年隨機一天買進平均 +0.1% (上漲 53%), GobbleAlpha +0.1%"
+gobblealpha.oil.1m,gobblealpha,baseline,oil:1m,40,-0.026009,0.125987,0.739809,noise,"感恩節後 1 個月 平均 -1.7% (上漲 48% 的年份), 同年隨機一天買進平均 +0.9% (上漲 53%), GobbleAlpha -2.6%"
+gobblealpha.oil.3m,gobblealpha,baseline,oil:3m,39,-0.000939,0.9957,0.9957,noise,"感恩節後 3 個月 平均 +2.6% (上漲 64% 的年份), 同年隨機一天買進平均 +2.6% (上漲 55%), GobbleAlpha -0.1%"
+gobblealpha.oil.6m,gobblealpha,baseline,oil:6m,39,0.04956,0.154585,0.79611,noise,"感恩節後 6 個月 平均 +9.9% (上漲 67% 的年份), 同年隨機一天買進平均 +5.0% (上漲 54%), GobbleAlpha +5.0%"
+gobblealpha.oil.12m,gobblealpha,baseline,oil:12m,39,0.005248,0.863314,0.9957,noise,"感恩節後 12 個月 平均 +10.3% (上漲 54% 的年份), 同年隨機一天買進平均 +9.7% (上漲 55%), GobbleAlpha +0.5%"
+gobblealpha.btc.tw,gobblealpha,baseline,btc:tw,13,0.009787,0.531747,0.9957,noise,"感恩節後 感恩節週 (週二到黑色星期五) 平均 +1.4% (上漲 69% 的年份), 同年隨機一天買進平均 +0.4% (上漲 54%), GobbleAlpha +1.0%"
+gobblealpha.btc.1m,gobblealpha,baseline,btc:1m,13,0.044748,0.414759,0.9957,noise,"感恩節後 1 個月 平均 +9.1% (上漲 46% 的年份), 同年隨機一天買進平均 +4.6% (上漲 56%), GobbleAlpha +4.5%"
+gobblealpha.btc.3m,gobblealpha,baseline,btc:3m,12,0.025684,0.780122,0.9957,noise,"感恩節後 3 個月 平均 +21.4% (上漲 58% 的年份), 同年隨機一天買進平均 +18.8% (上漲 59%), GobbleAlpha +2.6%"
+gobblealpha.btc.6m,gobblealpha,baseline,btc:6m,12,-0.047267,0.874313,0.9957,noise,"感恩節後 6 個月 平均 +42.5% (上漲 67% 的年份), 同年隨機一天買進平均 +47.2% (上漲 65%), GobbleAlpha -4.7%"
+gobblealpha.btc.12m,gobblealpha,baseline,btc:12m,12,0.062494,0.756124,0.9957,noise,"感恩節後 12 個月 平均 +136.0% (上漲 58% 的年份), 同年隨機一天買進平均 +129.8% (上漲 70%), GobbleAlpha +6.2%"
+turquant.weight.spx.3m,turquant,rank,spx:3m,25,0.148842,0.466853,0.9957,noise,體重 (lb)與之後 標普 500 3 個月報酬的等級相關 rho = +0.15 (n=25)
+turquant.weight.spx.6m,turquant,rank,spx:6m,25,0.098065,0.633037,0.9957,noise,體重 (lb)與之後 標普 500 6 個月報酬的等級相關 rho = +0.10 (n=25)
+turquant.food_name.spx.3m,turquant,group,spx:3m,31,-0.006544,0.79972,0.9957,noise,"食物名字 (15 年) 之後 標普 500 3 個月平均 +1.5%、上漲 67%; 其他名字 (16 年) 平均 +2.2%、上漲 56%, 差 -0.7%"
+turquant.food_name.spx.6m,turquant,group,spx:6m,31,-0.020703,0.483852,0.9957,noise,"食物名字 (15 年) 之後 標普 500 6 個月平均 +3.8%、上漲 73%; 其他名字 (16 年) 平均 +5.9%、上漲 69%, 差 -2.1%"
+turquant.patriotic_name.spx.3m,turquant,group,spx:3m,31,0.010818,0.720728,0.9957,noise,"愛國名字 (7 年) 之後 標普 500 3 個月平均 +2.7%、上漲 43%; 其他名字 (24 年) 平均 +1.6%、上漲 67%, 差 +1.1%"
+turquant.patriotic_name.spx.6m,turquant,group,spx:6m,31,-0.016317,0.638336,0.9957,noise,"愛國名字 (7 年) 之後 標普 500 6 個月平均 +3.6%、上漲 57%; 其他名字 (24 年) 平均 +5.2%、上漲 75%, 差 -1.6%"
+turquant.unnamed.spx.3m,turquant,group,spx:3m,37,0.048203,0.086991,0.739809,weak,"無名火雞 (8 年) 之後 標普 500 3 個月平均 +6.2%、上漲 88%; 有名火雞 (29 年) 平均 +1.4%、上漲 59%, 差 +4.8%"
+turquant.unnamed.spx.6m,turquant,group,spx:6m,37,0.050757,0.10399,0.739809,noise,"無名火雞 (8 年) 之後 標普 500 6 個月平均 +9.5%、上漲 88%; 有名火雞 (29 年) 平均 +4.4%、上漲 69%, 差 +5.1%"
+turquant.name_length.spx.3m,turquant,rank,spx:3m,31,0.033667,0.859014,0.9957,noise,字母數與之後 標普 500 3 個月報酬的等級相關 rho = +0.03 (n=31)
+turquant.name_length.spx.6m,turquant,rank,spx:6m,31,-0.211294,0.243876,0.897114,noise,字母數與之後 標普 500 6 個月報酬的等級相關 rho = -0.21 (n=31)
+turquant.phrase_pair.spx.3m,turquant,group,spx:3m,25,0.010409,0.732227,0.9957,noise,"湊成詞組 (15 年) 之後 標普 500 3 個月平均 +1.8%、上漲 60%; 其他配對 (10 年) 平均 +0.8%、上漲 60%, 差 +1.0%"
+turquant.phrase_pair.spx.6m,turquant,group,spx:6m,25,-0.014502,0.664734,0.9957,noise,"湊成詞組 (15 年) 之後 標普 500 6 個月平均 +3.5%、上漲 73%; 其他配對 (10 年) 平均 +5.0%、上漲 70%, 差 -1.5%"
+turquant.minnesota.spx.3m,turquant,group,spx:3m,28,0.033043,0.266873,0.916265,noise,"明尼蘇達 (7 年) 之後 標普 500 3 個月平均 +5.1%、上漲 86%; 其他州 (21 年) 平均 +1.8%、上漲 62%, 差 +3.3%"
+turquant.minnesota.spx.6m,turquant,group,spx:6m,28,-0.005543,0.889311,0.9957,noise,"明尼蘇達 (7 年) 之後 標普 500 6 個月平均 +5.3%、上漲 57%; 其他州 (21 年) 平均 +5.9%、上漲 76%, 差 -0.6%"
+turquant.university.spx.3m,turquant,group,spx:3m,38,0.000287,0.992901,0.9957,noise,"大學 (9 年) 之後 標普 500 3 個月平均 +2.6%、上漲 67%; 非大學 (29 年) 平均 +2.6%、上漲 66%, 差 +0.0%"
+turquant.university.spx.6m,turquant,group,spx:6m,38,-0.002471,0.933507,0.9957,noise,"大學 (9 年) 之後 標普 500 6 個月平均 +5.3%、上漲 78%; 非大學 (29 年) 平均 +5.5%、上漲 72%, 差 -0.2%"
+turketrics.laughter.spx.3m,turketrics,rank,spx:3m,37,-0.305891,0.062494,0.739809,weak,笑聲次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.31 (n=37)
+turketrics.laughter.spx.6m,turketrics,rank,spx:6m,37,-0.266986,0.110489,0.739809,noise,笑聲次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)
+turketrics.words.spx.3m,turketrics,rank,spx:3m,37,-0.066856,0.69853,0.9957,noise,演講字數與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=37)
+turketrics.words.spx.6m,turketrics,rank,spx:6m,37,-0.118065,0.478452,0.9957,noise,演講字數與之後 標普 500 6 個月報酬的等級相關 rho = -0.12 (n=37)
+turketrics.laugh_density.spx.3m,turketrics,rank,spx:3m,37,-0.353485,0.031997,0.739809,fragile,每百字笑聲與之後 標普 500 3 個月報酬的等級相關 rho = -0.35 (n=37)
+turketrics.laugh_density.spx.6m,turketrics,rank,spx:6m,37,-0.270033,0.106089,0.739809,noise,每百字笑聲與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=37)
+turketrics.gobble.spx.3m,turketrics,group,spx:3m,37,-0.039778,0.123288,0.739809,noise,"有咯咯叫 (11 年) 之後 標普 500 3 個月平均 -0.4%、上漲 36%; 沒叫 (26 年) 平均 +3.6%、上漲 77%, 差 -4.0%"
+turketrics.gobble.spx.6m,turketrics,group,spx:6m,37,-0.04743,0.09579,0.739809,weak,"有咯咯叫 (11 年) 之後 標普 500 6 個月平均 +2.2%、上漲 55%; 沒叫 (26 年) 平均 +6.9%、上漲 81%, 差 -4.7%"
+turketrics.turkey_mentions.spx.3m,turketrics,rank,spx:3m,37,-0.045678,0.785721,0.9957,noise,turkey 次數與之後 標普 500 3 個月報酬的等級相關 rho = -0.05 (n=37)
+turketrics.turkey_mentions.spx.6m,turketrics,rank,spx:6m,37,-0.091117,0.588141,0.9957,noise,turkey 次數與之後 標普 500 6 個月報酬的等級相關 rho = -0.09 (n=37)
+turketrics.lead_days.spx.3m,turketrics,rank,spx:3m,37,-0.088868,0.60174,0.9957,noise,提前天數與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=37)
+turketrics.lead_days.spx.6m,turketrics,rank,spx:6m,37,-0.141455,0.407659,0.9957,noise,提前天數與之後 標普 500 6 個月報酬的等級相關 rho = -0.14 (n=37)
+politics.party.spx.3m,politics,group,spx:3m,39,-0.011825,0.60204,0.9957,noise,"共和黨 (19 年) 之後 標普 500 3 個月平均 +2.1%、上漲 68%; 民主黨 (20 年) 平均 +3.3%、上漲 65%, 差 -1.2%"
+politics.party.spx.6m,politics,group,spx:6m,39,-0.003982,0.879512,0.9957,noise,"共和黨 (19 年) 之後 標普 500 6 個月平均 +5.6%、上漲 79%; 民主黨 (20 年) 平均 +6.0%、上漲 70%, 差 -0.4%"
+politics.term_year_1.spx.3m,politics,group,spx:3m,39,-0.032182,0.207479,0.897114,noise,"第 1 年 (10 年) 之後 標普 500 3 個月平均 +0.3%、上漲 60%; 其他年 (29 年) 平均 +3.6%、上漲 69%, 差 -3.2%"
+politics.term_year_1.spx.6m,politics,group,spx:6m,39,-0.057265,0.049195,0.739809,fragile,"第 1 年 (10 年) 之後 標普 500 6 個月平均 +1.6%、上漲 50%; 其他年 (29 年) 平均 +7.3%、上漲 83%, 差 -5.7%"
+politics.term_year_2.spx.3m,politics,group,spx:3m,39,0.016523,0.539946,0.9957,noise,"第 2 年 (9 年) 之後 標普 500 3 個月平均 +4.0%、上漲 78%; 其他年 (30 年) 平均 +2.4%、上漲 63%, 差 +1.7%"
+politics.term_year_2.spx.6m,politics,group,spx:6m,39,0.038257,0.217778,0.897114,noise,"第 2 年 (9 年) 之後 標普 500 6 個月平均 +8.8%、上漲 100%; 其他年 (30 年) 平均 +4.9%、上漲 67%, 差 +3.8%"
+politics.term_year_3.spx.3m,politics,group,spx:3m,39,0.022963,0.385161,0.9957,noise,"第 3 年 (10 年) 之後 標普 500 3 個月平均 +4.4%、上漲 60%; 其他年 (29 年) 平均 +2.1%、上漲 69%, 差 +2.3%"
+politics.term_year_3.spx.6m,politics,group,spx:6m,39,-0.003806,0.89831,0.9957,noise,"第 3 年 (10 年) 之後 標普 500 6 個月平均 +5.5%、上漲 70%; 其他年 (29 年) 平均 +5.9%、上漲 76%, 差 -0.4%"
+politics.term_year_4.spx.3m,politics,group,spx:3m,39,-0.006165,0.811219,0.9957,noise,"第 4 年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他年 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%"
+politics.term_year_4.spx.6m,politics,group,spx:6m,39,0.025452,0.387961,0.9957,noise,"第 4 年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他年 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%"
+politics.election_year.spx.3m,politics,group,spx:3m,39,-0.006165,0.817218,0.9957,noise,"大選年 (10 年) 之後 標普 500 3 個月平均 +2.3%、上漲 70%; 其他 (29 年) 平均 +2.9%、上漲 66%, 差 -0.6%"
+politics.election_year.spx.6m,politics,group,spx:6m,39,0.025452,0.385461,0.9957,noise,"大選年 (10 年) 之後 標普 500 6 個月平均 +7.7%、上漲 80%; 其他 (29 年) 平均 +5.2%、上漲 72%, 差 +2.5%"
+calendar.late_thanksgiving.spx.3m,calendar,group,spx:3m,39,-0.03413,0.129287,0.739809,noise,"11/25-28 (22 年) 之後 標普 500 3 個月平均 +1.2%、上漲 64%; 11/22-24 (17 年) 平均 +4.7%、上漲 71%, 差 -3.4%"
+calendar.late_thanksgiving.spx.6m,calendar,group,spx:6m,39,-0.048829,0.055994,0.739809,weak,"11/25-28 (22 年) 之後 標普 500 6 個月平均 +3.7%、上漲 73%; 11/22-24 (17 年) 平均 +8.6%、上漲 76%, 差 -4.9%"
+kitchen.dinner_yoy.spx.3m,kitchen,rank,spx:3m,39,-0.016194,0.922808,0.9957,noise,晚餐成本年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.02 (n=39)
+kitchen.dinner_yoy.spx.6m,kitchen,rank,spx:6m,39,0.031984,0.849015,0.9957,noise,晚餐成本年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.03 (n=39)
+kitchen.gravy_spread.spx.3m,kitchen,rank,spx:3m,38,-0.025933,0.872313,0.9957,noise,晚餐通膨 - CPI 通膨與之後 標普 500 3 個月報酬的等級相關 rho = -0.03 (n=38)
+kitchen.gravy_spread.spx.6m,kitchen,rank,spx:6m,38,0.055258,0.738326,0.9957,noise,晚餐通膨 - CPI 通膨與之後 標普 500 6 個月報酬的等級相關 rho = +0.06 (n=38)
+kitchen.turkey_ppi_yoy.spx.3m,kitchen,rank,spx:3m,39,-0.080364,0.621438,0.9957,noise,PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.08 (n=39)
+kitchen.turkey_ppi_yoy.spx.6m,kitchen,rank,spx:6m,39,0.043117,0.79682,0.9957,noise,PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = +0.04 (n=39)
+kitchen.feed_ppi_yoy.spx.3m,kitchen,rank,spx:3m,38,-0.074078,0.663334,0.9957,noise,PPI 年增率與之後 標普 500 3 個月報酬的等級相關 rho = -0.07 (n=38)
+kitchen.feed_ppi_yoy.spx.6m,kitchen,rank,spx:6m,38,-0.073859,0.653835,0.9957,noise,PPI 年增率與之後 標普 500 6 個月報酬的等級相關 rho = -0.07 (n=38)
+kitchen.price_to_dinner.spx.3m,kitchen,rank,spx:3m,39,-0.299798,0.060294,0.739809,weak,P/D與之後 標普 500 3 個月報酬的等級相關 rho = -0.30 (n=39)
+kitchen.price_to_dinner.spx.6m,kitchen,rank,spx:6m,39,-0.265385,0.10139,0.739809,noise,P/D與之後 標普 500 6 個月報酬的等級相關 rho = -0.27 (n=39)
+macro.vix.spx.3m,macro,rank,spx:3m,36,-0.091634,0.593541,0.9957,noise,VIX與之後 標普 500 3 個月報酬的等級相關 rho = -0.09 (n=36)
+macro.vix.spx.6m,macro,rank,spx:6m,36,0.010039,0.953405,0.9957,noise,VIX與之後 標普 500 6 個月報酬的等級相關 rho = +0.01 (n=36)
+macro.curve_inverted.spx.3m,macro,group,spx:3m,39,-0.010881,0.773623,0.9957,noise,"倒掛 (4 年) 之後 標普 500 3 個月平均 +1.8%、上漲 50%; 正常 (35 年) 平均 +2.8%、上漲 69%, 差 -1.1%"
+macro.curve_inverted.spx.6m,macro,group,spx:6m,39,0.003127,0.938906,0.9957,noise,"倒掛 (4 年) 之後 標普 500 6 個月平均 +6.1%、上漲 75%; 正常 (35 年) 平均 +5.8%、上漲 74%, 差 +0.3%"
+macro.dgs10.spx.3m,macro,rank,spx:3m,39,0.192944,0.236576,0.897114,noise,殖利率 (%)與之後 標普 500 3 個月報酬的等級相關 rho = +0.19 (n=39)
+macro.dgs10.spx.6m,macro,rank,spx:6m,39,0.195374,0.230277,0.897114,noise,殖利率 (%)與之後 標普 500 6 個月報酬的等級相關 rho = +0.20 (n=39)
 trend.laughter,trend,trend,,37,0.820946,0.0001,0.000267,significant,笑聲次數與年份 rho = +0.82; 1989-2000 平均 2.92 → 2014-2025 平均 14.5
 trend.words,trend,trend,,37,0.619962,0.0001,0.000267,significant,演講字數與年份 rho = +0.62; 1989-2000 平均 762 → 2014-2025 平均 1.16e+03
-trend.laugh_density,trend,trend,,37,0.512091,0.0013,0.0026,significant,每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37
-trend.weight,trend,trend,,26,-0.243724,0.225377,0.257574,noise,體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7
-trend.lead_days,trend,trend,,38,0.080948,0.632637,0.632637,noise,提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42
-trend.food_names,trend,trend,,32,0.444247,0.011999,0.019198,significant,食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7
+trend.laugh_density,trend,trend,,37,0.512091,0.0016,0.0032,significant,每百字笑聲與年份 rho = +0.51; 1989-2000 平均 0.517 → 2014-2025 平均 1.37
+trend.weight,trend,trend,,26,-0.243724,0.233677,0.267059,noise,體重 (lb)與年份 rho = -0.24; 1994-2002 平均 48.5 → 2018-2026 平均 43.7
+trend.lead_days,trend,trend,,38,0.080948,0.629637,0.629637,noise,提前天數與年份 rho = +0.08; 1989-2000 平均 2.33 → 2015-2026 平均 2.42
+trend.food_names,trend,trend,,32,0.444247,0.011699,0.018718,significant,食物名字與年份 rho = +0.44; 1987-2004 平均 0.1 → 2017-2026 平均 0.7
 trend.university,trend,trend,,39,0.71481,0.0001,0.000267,significant,大學與年份 rho = +0.71; 1987-2000 平均 0 → 2014-2026 平均 0.769
-trend.turkey_mentions,trend,trend,,37,0.230893,0.171683,0.22891,noise,turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2
+trend.turkey_mentions,trend,trend,,37,0.230893,0.165283,0.220378,noise,turkey 次數與年份 rho = +0.23; 1989-2000 平均 9.75 → 2014-2025 平均 11.2
 spurious.laughter_spx,spurious,spurious,,37,0.677273,,,,"水準值相關 r = +0.68, 看似驚人; 改看逐年變化, 相關只剩 r = +0.13, 兩者都只是隨時間上升"
 spurious.weight_dinner,spurious,spurious,,26,-0.310248,,,,"水準值相關 r = -0.31, 看似驚人; 改看逐年變化, 相關只剩 r = -0.03, 兩者都只是隨時間上升"
 spurious.words_nasdaq,spurious,spurious,,37,0.592473,,,,"水準值相關 r = +0.59, 看似驚人; 改看逐年變化, 相關只剩 r = +0.23, 兩者都只是隨時間上升"
